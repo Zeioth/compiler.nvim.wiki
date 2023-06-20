@@ -1,6 +1,6 @@
 ## Hello world
-Create this Makefile in your working directory
-```
+Create a Makefile in your working directory and copy/paste this:
+```makefile
 all: hello
 
 hello:
