@@ -1,4 +1,4 @@
-In this section I'm gonna cover how to do use [compiler.nvim](https://github.com/Zeioth/Compiler.nvim) to run custom commands.
+In this section I'm gonna cover how to do use [compiler.nvim](https://github.com/Zeioth/Compiler.nvim) to setup a solution. Using a solution you can define the entry point, output, parameters of the program(s) of your project, and an executable to run after the compilation ends.
 
 ## Setting the entry point and output of your program(s)
 Create a `.solution` file in your working directory by using this template:
