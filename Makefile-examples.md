@@ -27,5 +27,5 @@ run_cmake:
 
 As you can see by leveraging Makefile, we can tell `Run Makefile` to run anything we want.
 
-## Contribute with your examples
+## ⭐ Contribute with your examples ⭐
 If you have examples for clang, or any other building tool, please, open an issue. I will write your example here.
