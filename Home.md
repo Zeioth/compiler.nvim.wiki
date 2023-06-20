@@ -5,3 +5,10 @@ Welcome to the Compiler.nvim wiki!
 ### [Solving the most common issues](https://github.com/Zeioth/Compiler.nvim/wiki/solving-the-most-common-issues)
 ### [Solution examples](https://github.com/Zeioth/Compiler.nvim/wiki/solution-examples)
 ### [Makefile examples](https://github.com/Zeioth/Compiler.nvim/wiki/makefile-examples)
+
+## More info
+
+### [Table of compilers](https://github.com/Zeioth/Compiler.nvim/wiki/table-of-compilers)
+### How to add/override languages (Coming soon)
+
+
