@@ -1,4 +1,4 @@
-These are the compilers that we used to compile every language. It is important to know this in case you are planning to pass parameters to the compiler in your `.solution` file.
+These are the compilers that we used to compile every language. It is important to know this in case you want to pass parameters to the compiler in your `.solution` file.
 
 | Language | Compiler |
 |--|--|
