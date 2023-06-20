@@ -1,4 +1,4 @@
-In this section I'm gonna cover how to do use Compiler.nvim to run custom commands by creating a `Makefile` in your working directory.
+In this section I'm gonna cover how to do use [Compiler.nvim](https://github.com/Zeioth/Compiler.nvim) to run custom commands by creating a `Makefile` in your working directory.
 
 ## Hello world
 Create a Makefile in your working directory and copy/paste this:
