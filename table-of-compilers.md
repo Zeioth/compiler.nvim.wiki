@@ -1,7 +1,9 @@
+These are the compilers that are used to compile every language. It is important to know this in case you are planning to pass parameters to the compiler in your solution.
+
 | Language | Compiler |
 |--|--|
 | c | gcc |
-| c++ | gcc |
+| c++ | g++ |
 | c# | |
 | rust | |
 | python | |
