@@ -1,4 +1,4 @@
-## Hello world example
+## Hello world
 Create this Makefile in your working directory
 ```
 all: hello
@@ -13,7 +13,7 @@ And this is the result
 ![screenshot_2023-06-20_18-27-21_842079606](https://github.com/Zeioth/Compiler.nvim/assets/3357792/c6f44f36-f3bf-485a-b493-9ecb2a7d9f4e)
 
 
-## Advanced stuff
+## Advanced example
 In this advanced example, we are are creating a `Makefile` in our working directory for a project that uses cmake.
 
 ``` makefile
