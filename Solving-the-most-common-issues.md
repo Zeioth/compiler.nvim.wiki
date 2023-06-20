@@ -1,7 +1,7 @@
 In this section I describe in which situation you should use every option of the compiler.
 
 ## Basic usage
-`Build and run program`, `Build program` and `Run program` are meant to be used when you are creating you are just testing the compiler, or creating your own project.
+`Build and run program`, `Build program` and `Run program` are meant to be used when you are just testing the compiler, or creating your own project.
 
 ## Solution usage
 `Build solution` Is meant to be used when you have many programs under your working directory, and want to compile and (optionally) run one of them. It is also meant to be used when you are working with an already existing project that do not respect the conventions for `entry_point` and `output` directories.
