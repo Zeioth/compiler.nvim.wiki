@@ -14,7 +14,7 @@ And this is the result
 
 
 ## Advanced stuff
-In this advanced example, we are are creating a `Makefile` in our working directory
+In this advanced example, we are are creating a `Makefile` in our working directory for a project that uses cmake.
 
 ``` makefile
 all: run_cmake
@@ -23,6 +23,4 @@ run_cmake:
   cmake -B build -DCMAKE_BUILD_TYPE=Debug -DCMAKE_EXPORT_COMPILE_COMMANDS=1 -DCMAKE_TOOLCHAIN_FILE=conan_toolchain.cmake . -GNinja
 ```
 
-This way we can compile using cmake, or any other bilding tool using `Run Makefile`. In fact using a Makefile you can run anything you want, including terminal commands.
-
-
+As you can see by using a Makefile, we can tell `Run Makefile` to do about anything we want. Even executing terminal commands.
