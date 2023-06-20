@@ -30,3 +30,17 @@ Where every [entry] represents a program to compile
 | executable | Path to a program to execute after the compilation finishes. | 
 
 Please, respect the syntax of the config file, as we intentionally do not parse errors in order to keep the compiler code simple.
+
+## Advanced example
+Here we are doing the same, but our solution compile multiple programs in parallel. One of them passes parameters to the compiler. Also the solution won't be executed afterwards, as it doesn't include the special section `[SOLUTION]` to specify the `executable` (see previous example).
+```
+[HELLO WORLD]
+entry_point = "/path/to/my/entry_point_file/main.c"
+output = "/path/where/the/program/will/be/written/hello_world"
+parameters = "-Wall"
+
+[HELLO CHURRO]
+entry_point = "/path/to/my/entry_point_file/main.c"
+output = "/path/where/the/program/will/be/written/hello_world"
+parameters = "-Wall"
+```
