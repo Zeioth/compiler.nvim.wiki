@@ -1,4 +1,19 @@
-## Using the Makefile to call cmake
+## Hello world example
+Create this Makefile in your working directory
+```
+all: hello
+
+hello:
+	echo "Hello, World"
+```
+When you open the compiler you will see the option to run it
+![screenshot_2023-06-20_18-22-36_209521395](https://github.com/Zeioth/Compiler.nvim/assets/3357792/20f1a524-7e2f-4ef6-97f6-34749921266f)
+
+And this is the result
+![screenshot_2023-06-20_18-27-21_842079606](https://github.com/Zeioth/Compiler.nvim/assets/3357792/c6f44f36-f3bf-485a-b493-9ecb2a7d9f4e)
+
+
+## Advanced stuff
 In this advanced example, we are are creating a `Makefile` in our working directory
 
 ``` makefile
@@ -10,4 +25,4 @@ run_cmake:
 
 This way we can compile using cmake, or any other bilding tool using `Run Makefile`. In fact using a Makefile you can run anything you want, including terminal commands.
 
-![screenshot_2023-06-20_18-22-36_209521395](https://github.com/Zeioth/Compiler.nvim/assets/3357792/20f1a524-7e2f-4ef6-97f6-34749921266f)
+
