@@ -10,4 +10,4 @@ These are the compilers that we used to compile every language. It is important 
 | java | |
 | make | make |
 
-If you want to use a different compiler, you can either fork the project and edit your language in `/compiler/languages/` or creating a `Makefile`.
+If you want to use a different compiler, you can fork the project and edit your language in `/compiler/languages/` or creating a `Makefile`.
