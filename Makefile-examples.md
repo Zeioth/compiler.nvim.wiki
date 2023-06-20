@@ -6,7 +6,7 @@ Create a Makefile in your working directory and copy/paste this:
 all: hello
 
 hello:
-	echo "Hello, World"
+  echo "Hello, World"
 ```
 When you open the compiler you will see the option to run it
 ![screenshot_2023-06-20_18-22-36_209521395](https://github.com/Zeioth/Compiler.nvim/assets/3357792/20f1a524-7e2f-4ef6-97f6-34749921266f)
