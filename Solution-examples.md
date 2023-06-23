@@ -1,6 +1,6 @@
 In this section I'm gonna cover how to do use [compiler.nvim](https://github.com/Zeioth/Compiler.nvim) to create a solution. Using a solution you can define the `entry_point` and `output` of the program(s) of your project. You can optionally define the `parameters` to pass to the compiler, and an `executable` to run after the compilation ends.
 
-## EXAMPLE 1 - Basic solution to set the entry point and output of your program(s)
+## BASICS - Crating a solution file
 Create a `.solution` file in your working directory by using this template:
 
 ```
@@ -31,8 +31,8 @@ Where every [entry] represents a program to compile
 
 Please, respect the syntax of the config file, as we intentionally do not parse errors in order to keep the compiler code simple.
 
-## EXAMPLE 2 - Building more than one program
-Here we are doing the same, but our solution compile multiple programs in parallel. One of them passes parameters to the compiler. Also the solution won't be executed afterwards, as it doesn't include the special section `[SOLUTION]` to specify the `executable` (see previous example).
+## EXAMPLE 1 - Building more than one program
+Here we are doing the same, but our solution compile multiple programs in parallel. One of them passes parameters to the compiler. Also the solution won't be executed afterwards, as it doesn't include the special section `[SOLUTION]` to specify the `executable` (see previous section).
 ```
 [HELLO WORLD]
 entry_point = "/path/to/my/entry_point_file/main.c"
@@ -45,7 +45,7 @@ output = "/path/where/the/program/will/be/written/hello_world"
 parameters = "-Wall"
 ```
 
-## EXAMPLE 3 - Running scripts
+## EXAMPLE 2 - Running scripts
 When creating a `.solution` file for an interpreted language like `shell`, `python`, `perl`, `javascript`, `lua`, do it this way:
 
 ```
