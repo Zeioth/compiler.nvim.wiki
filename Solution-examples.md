@@ -60,4 +60,4 @@ parameters="--cookie box --output yummy"
 
 By doing this, it is possible to pass parameters to your scripts. Interpreted languages don't need to be compiled, so anything you pass to `entry_point` will be executed directly. So please `don't` include the `[SOLUTION]`, `executable`, or `output` keywords when creating a solution file for an interpreted language. They will be ignored.
 
-Often, it will be more convenient for you to just run your script on the terminal. That's totally fine. Please use the tool that suits your personal needs better.
+**Disclaimer:** Often, it will be more convenient for you to just run your script on the terminal. That's totally fine. Please use the tool that suits your personal needs better.
