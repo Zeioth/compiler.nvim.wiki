@@ -1,6 +1,6 @@
 In this section I'm gonna cover how to do use [compiler.nvim](https://github.com/Zeioth/Compiler.nvim) to create a solution. Using a solution you can define the `entry_point` and `output` of the program(s) of your project. You can optionally define the `parameters` to pass to the compiler, and an `executable` to run after the compilation ends.
 
-## EXAMPLE 1 - Setting the entry point and output of your program(s)
+## EXAMPLE 1 - Basic solution to set the entry point and output of your program(s)
 Create a `.solution` file in your working directory by using this template:
 
 ```
