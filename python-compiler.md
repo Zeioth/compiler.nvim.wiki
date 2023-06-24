@@ -4,7 +4,7 @@ Python is treated the same way we treat the other compilers. With one big partic
 * Compiled to machine code
 * Compiled to bytecode
 
-Here I will describe how we do it internally:
+In this section I will describe how we do it internally.
 
 ## Interpreted
 This is how you would normally run a python program:
