@@ -1,4 +1,4 @@
-Python is treated the same way all other compilers. With one big particularity. Python can be:
+Python is treated the same way we treat the other compilers. With one big particularity. Python can be:
 
 * Interpreted
 * Compiled to machine code
