@@ -20,7 +20,7 @@ We use nuitka to compile the program to machine code. What nuitka does, is to co
 
 The way of running the resulting program is just
 
-    ./program
+    ./bin/program
 
 ## Compiled to bytecode
 We use the tool `pythoninstall` to convert the program to bytecode. This means your program can run in any machine that has the python interpreter, with a performance close to machine code. This way of compiling offers a portability as good as interpreted python, with a performance close to machine code. (similar to a java/C# program).
@@ -30,7 +30,7 @@ We use the tool `pythoninstall` to convert the program to bytecode. This means y
 
 Again, the way of running the resulting program is just:
 
-    ./program
+    ./bin/program
 
 ## Misc. considerations
-Note that if you pass parameters in your `.solution` file, you are targeting only one type of compilation (as every type of compilation use a different compiler). If you want to do crazy stuff like performig all types of compilation at the same time, fork the project and write your own python backend.
+Note that if you pass parameters in your `.solution` file, you are targeting only one type of compilation (as every type of compilation use a different compiler). If you want to do crazy stuff like performing all types of compilation at the same time, fork the project and write your own python backend.
