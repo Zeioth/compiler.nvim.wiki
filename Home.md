@@ -12,3 +12,6 @@ Welcome to the Compiler.nvim wiki!
 ### How to add/override languages (Coming soon)
 
 
+## How do every compiler work internally
+
+* python (https://github.com/Zeioth/Compiler.nvim/wiki/python-compiler)
