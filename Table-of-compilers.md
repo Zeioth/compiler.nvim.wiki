@@ -9,7 +9,7 @@ These are the compilers that we used to compile every language. It is important 
 | rust | `rustc` |
 | python | `python` (interpreted), `nuitka` (machine code), `pyinstaller` (bytecode) |
 | ruby | `ruby` (interpreted/bytecode), `rubyc` gem (machine code) |
-| asm x86-64 | `asm` & `mingw-w64` |
+| asm x86-64 | `asm` to compile and `mingw-w64` for the linker `ld` |
 | shell | `sh` |
 | make | `make` |
 
