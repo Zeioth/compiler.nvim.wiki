@@ -20,4 +20,4 @@ If you are on linux/WLS, you can install all the dependencies for compiler.nvim 
 
 `Work in progress`
 
-If you are on windows without WLS, then you will have to manually install the required compilers, which can be quite tricky.
+If you are on windows without WLS, then you will have to manually install the required compilers, which don't advise, as it can be quite tricky.
