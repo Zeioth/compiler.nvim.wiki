@@ -19,3 +19,5 @@ If you want to use a different compiler, you can fork the project and edit your 
 If you are on linux/WLS, you can install all the dependencies for compiler.nvim with the next command:
 
 `Work in progress`
+
+If you are on windows without WLS, then you will have to manually install the required compilers, which can be quite tricky.
