@@ -12,8 +12,9 @@ These are the compilers that we used to compile every language. It is important 
 | assembly | `asm` & `mingw-w64` |
 | make | make |
 
+
+If you want to use a different compiler, you can fork the project and edit your language in `/compiler/languages/` or creating a `Makefile`.
+
 If you are on linux/WLS, you can install all the dependencies for compiler.nvim with the next command:
 
 `Work in progress`
-
-If you want to use a different compiler, you can fork the project and edit your language in `/compiler/languages/` or creating a `Makefile`.
