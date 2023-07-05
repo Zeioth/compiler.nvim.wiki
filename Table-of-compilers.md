@@ -16,6 +16,8 @@ These are the compilers that we used to compile every language.
 
 If you want to use a different compiler, you can fork the project and edit your language in `/compiler/languages/` or creating a `Makefile`.
 
+## How to install the dependencies
+
 If you are on linux/WLS, you can install all the dependencies for compiler.nvim with the next command:
 
 `Work in progress`
