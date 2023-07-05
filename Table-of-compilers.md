@@ -12,7 +12,7 @@ These are the compilers that we used to compile every language. It is important 
 | assembly | `asm` & `mingw-w64` |
 | make | make |
 
-If you are on linux/WLS, you can install all the compilers required by compiler.nvim with the next command:
+If you are on linux/WLS, you can install all the dependencies for compiler.nvim with the next command:
 
 `Work in progress`
 
