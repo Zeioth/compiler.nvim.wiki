@@ -10,8 +10,8 @@ These are the compilers that we used to compile every language. It is important 
 | python | `python` (interpreted), `nuitka` (machine code), `pyinstaller` (bytecode) |
 | ruby | `ruby` (interpreted/bytecode), `rubyc` gem (machine code) |
 | assembly | `asm` & `mingw-w64` |
-| shell | sh |
-| make | make |
+| shell | `sh` |
+| make | `make` |
 
 
 If you want to use a different compiler, you can fork the project and edit your language in `/compiler/languages/` or creating a `Makefile`.
