@@ -20,11 +20,11 @@ If you want to use a different compiler, you can fork the project and edit your 
 
 If you are on linux/WLS, you can install all the dependencies for [compiler.nvim](https://github.com/Zeioth/compiler.nvim) with the next command:
 
-`
+```sh
 # This is WIP, please be patient
 
 sudo pacman -Syu \
 mono #csharp
-`
+```
 
 If you are on windows without WLS, then you will have to manually install the required compilers, which don't advise, as it can be quite tricky.
