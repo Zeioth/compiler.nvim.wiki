@@ -21,8 +21,8 @@ If you want to use a different compiler, you can fork the project and edit your 
 If you are on linux/WLS, you can install all the dependencies for [compiler.nvim](https://github.com/Zeioth/compiler.nvim) with the next command:
 
 ```sh
-# This is WIP, please be patient
-# This packages are for arch, during the next days I'll write them for ubuntu/WSL too.
+# This is WIP, please be patient.
+# During the next days I'll write them for ubuntu/WSL/arch.
 
 sudo pacman -Syu gcc mono
 ```
