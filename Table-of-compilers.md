@@ -23,7 +23,7 @@ If you are on linux/WLS, you can install all the dependencies for [compiler.nvim
 ```sh
 # This is WIP, please be patient
 
-sudo pacman -Syu mono
+sudo pacman -Syu gcc mono
 ```
 
 If you are on windows without WLS, then you will have to manually install the required compilers, which don't advise, as it can be quite tricky.
