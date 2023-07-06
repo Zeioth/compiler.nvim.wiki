@@ -22,6 +22,7 @@ If you are on linux/WLS, you can install all the dependencies for [compiler.nvim
 
 ```sh
 # This is WIP, please be patient
+# This packages are for arch, during the next days I'll write them by distro.
 
 sudo pacman -Syu gcc mono
 ```
