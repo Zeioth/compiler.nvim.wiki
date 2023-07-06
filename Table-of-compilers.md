@@ -24,7 +24,7 @@ If you are on linux/WLS, you can install all the dependencies for [compiler.nvim
 # This is WIP, please be patient.
 # During the next days I'll write them for ubuntu/WSL/arch.
 
-sudo pacman -Syu gcc mono
+sudo pacman -Syu gcc mono jdk-openjdk
 ```
 
 If you are on windows without WLS, then you will have to manually install the required compilers, which don't advise, as it can be quite tricky.
