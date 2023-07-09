@@ -62,7 +62,7 @@ By doing this, it is possible to pass parameters to your scripts. Interpreted la
 
 **Disclaimer:** Often, it will be more convenient for you to just run your script on the terminal. That's totally fine. Please use the tool that suits your personal needs better.
 
-## Trick - `Build solution without` creating a .solution file
+## Trick - `Build solution` without creating a .solution file
 compiler.nvim will search recursively through all directories in the working directory for all entry point for your current filetype. Then it will build all the entry point files it found. 
 
 For example, image you have a repo with 3 different C projects, and you select "Build solution" but you haven't created a `.solution` file. All the 3 projects will be built correctly anyway.
