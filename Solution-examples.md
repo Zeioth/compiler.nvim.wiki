@@ -46,7 +46,7 @@ parameters = "-Wall"
 ```
 
 ## EXAMPLE 2 - Running scripts
-When creating a `.solution` file for an interpreted language like `shell`, `python`, `perl`, `javascript`, `lua`, do it this way:
+When creating a `.solution` file for an interpreted language like `shell`, `python`, `ruby`, `perl`, `javascript`, `lua`, do it this way:
 
 ```
 [MY SCRIPT]
