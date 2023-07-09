@@ -15,5 +15,4 @@ Welcome to the Compiler.nvim wiki!
 ## How do every compiler work internally
 
 * [python](https://github.com/Zeioth/Compiler.nvim/wiki/python-compiler)
-* [ruby](https://github.com/Zeioth/Compiler.nvim/wiki/ruby-compiler)
 * [shell](https://github.com/Zeioth/Compiler.nvim/wiki/shell-interpreter)
