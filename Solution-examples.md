@@ -67,4 +67,4 @@ By doing this, it is possible to pass parameters to your scripts. Interpreted la
 
 For example: Image you have a repo with 3 different C projects, and you select "Build solution" but you haven't created a `.solution` file. All the 3 projects will be built correctly anyway.
 
-This is super convenient, as it will save you having to setup anything. The limitation is it won't run any program, as [compiler.nvim](https://github.com/Zeioth/compiler.nvim) has no way to know what's the main executable of your solution. To cover this case of use, create a `.solution` file.
+This is super convenient, as it will save you having to setup anything. The limitation is it won't run any program, as [compiler.nvim](https://github.com/Zeioth/compiler.nvim) has no way to determine what's the main executable of your solution. To cover this case of use, create a `.solution` file.
