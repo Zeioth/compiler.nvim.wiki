@@ -8,7 +8,7 @@ As you probably know, [compiler.nvim](https://github.com/Zeioth/compiler.nvim) i
 | java | `javac` |
 | rust | `rustc` |
 | python | `python` (interpreted), `nuitka` (machine code), `pyinstaller` (bytecode) |
-| ruby | `ruby` (interpreted/bytecode), `rubyc` gem (machine code) |
+| ruby | `ruby` |
 | asm x86-64 | `asm` to compile and `mingw-w64` to call the linker `ld` |
 | shell | `sh` |
 | make | `make` |
