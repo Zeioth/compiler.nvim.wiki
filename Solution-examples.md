@@ -65,7 +65,7 @@ By doing this, it is possible to pass parameters to your scripts. Interpreted la
 ## TIP - `Build solution` without creating a `.solution` file
 It is possible to build a solution without creating a `.solution` file.
 
-[compiler.nvim](https://github.com/Zeioth/compiler.nvim) will search recursively through all directories in the working directory for all the entry points with the same filetype as your current buffer. Then it will build all the entry point files it found. 
+[compiler.nvim](https://github.com/Zeioth/compiler.nvim) will search recursively on all folders under the current working directory for all the entry points with the same filetype as your current buffer. Then it will try to build all those entry point files.
 
 For example: Image you have a repo with 3 different C projects, and you select "Build solution" but you haven't created a `.solution` file. All the 3 projects will be built correctly anyway.
 
