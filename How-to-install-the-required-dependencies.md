@@ -9,7 +9,7 @@ If you are on Linux, MacOs, or Windows (WLS), you can install all the dependenci
 paru -Syu mingw-w64 mono jdk-openjdk rust nasm nuitka pyinstaller python ruby make
 ```
 
-### Ubuntu / WSL
+### Ubuntu / Windows WSL
 ```sh
 sudo apt update && 
 sudo apt install mingw-w64 mono-complete default-jdk nasm rustc python ruby make &&
