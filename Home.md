@@ -1,5 +1,9 @@
 Welcome to the Compiler.nvim wiki!
 
+## Basic setup
+
+### [How to install the required dependencies](https://github.com/Zeioth/Compiler.nvim/wiki/how-to-install-the-required-dependencies)
+
 ## Examples
 
 ### [Solving the most common issues](https://github.com/Zeioth/Compiler.nvim/wiki/solving-the-most-common-issues)
