@@ -37,4 +37,6 @@ pip install pyinstaller &&
 pip install nuitka
 ```
 
-If you are on windows but don't want to use WLS, then you will have to manually install the required compilers, which I don't advise, as it can be unnecessarily difficult.
+* If you are on a distro not listed here, you can still use [compiler.nvim](https://github.com/Zeioth/compiler.nvim), but you will have to search for the package equivalents of your distro. An easy way is to ask chatgpt to convert the package names to your distro.
+
+* If you are on windows but don't want to use WLS, then you will have to manually install the required compilers, which I don't advise, as it can be unnecessarily difficult.
