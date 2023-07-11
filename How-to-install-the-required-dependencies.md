@@ -6,10 +6,12 @@ If you are on Linux, MacOs, or Windows (WLS), you can install all the dependenci
 paru -Syu mingw-w64 mono jdk-openjdk rust nasm nuitka pyinstaller python ruby make
 ```
 
-### Evil corporation MacOS
+### Evil corporation Apple MacOS
+```sh
 brew install mingw-w64 mono openjdk rust nasm pyinstaller python make
+```
 
-### Ubuntu / Evil corporation Windows WSL
+### Ubuntu / Evil corporation Microsoft Windows (WSL)
 ```sh
 sudo apt update && 
 sudo apt install mingw-w64 mono-complete default-jdk nasm rustc python ruby make &&
