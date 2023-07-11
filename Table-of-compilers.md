@@ -25,7 +25,7 @@ If you are on linux/WLS, you can install all the dependencies for [compiler.nvim
 # During the next days I'll write them for ubuntu/WSL/arch.
 
 # Only on the AUR → pyinstaller
-paru -Syu mingw-w64 mono jdk-openjdk rust asm nuitka pyinstaller python ruby make
+paru -Syu mingw-w64 mono jdk-openjdk rust nasm nuitka pyinstaller python ruby make
 ```
 
 If you are on windows without WLS, then you will have to manually install the required compilers, which don't advise, as it can be quite tricky.
