@@ -1,4 +1,4 @@
-If you are on linux/WLS, you can install all the dependencies for [compiler.nvim](https://github.com/Zeioth/compiler.nvim) with the next command:
+If you are on Linux, MacOs, or Windows WLS, you can install all the dependencies for [compiler.nvim](https://github.com/Zeioth/compiler.nvim) with the next command:
 
 ### Arch linux
 ```sh
@@ -17,6 +17,8 @@ pip install pyinstaller &&
 pip install nuitka
 ```
 
-* If you are on a distro not listed here, you can still use [compiler.nvim](https://github.com/Zeioth/compiler.nvim), but you will have to search for the package equivalents of your distro. An easy way is to ask chatgpt to convert the package names to your distro.
+### More info
+* If you are on Windows but you don't want to use WLS, then you will have to manually install the required compilers, which I disencourage, as it can be unnecessarily tedious.
 
-* If you are on windows but don't want to use WLS, then you will have to manually install the required compilers, which I don't advise, as it can be unnecessarily difficult.
+* If you are on a Linux distro but it is not listed here, you can still use [compiler.nvim](https://github.com/Zeioth/compiler.nvim), but you will have to search for the package equivalents of your distro. An easy way to do this is to ask chatgpt or similar to convert the package names to your distro.
+
