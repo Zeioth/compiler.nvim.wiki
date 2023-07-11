@@ -2,7 +2,7 @@ If you are on Linux, MacOs, or Windows (WLS), you can install all the dependenci
 
 ### Arch linux
 ```sh
-# You can use any other AUR helper if you don't have paru
+# You can use any other AUR helper if you don't have paru.
 paru -Syu mingw-w64 mono jdk-openjdk rust nasm nuitka pyinstaller python ruby make
 ```
 
