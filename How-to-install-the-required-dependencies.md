@@ -8,7 +8,8 @@ paru -Syu mingw-w64 mono jdk-openjdk rust nasm nuitka pyinstaller python ruby ma
 
 ### Evil corporation Apple MacOS
 ```sh
-brew install mingw-w64 mono openjdk rust nasm pyinstaller python make
+brew install mingw-w64 mono openjdk rust nasm pyinstaller python make &&
+pip install nuitka
 ```
 
 ### Ubuntu / Evil corporation Microsoft Windows (WSL)
