@@ -31,7 +31,8 @@ paru -Syu mingw-w64 mono jdk-openjdk rust nasm nuitka pyinstaller python ruby ma
 
 ### Ubuntu / WSL
 ```sh
-sudo apt update && sudo apt install mingw-w64 mono-complete default-jdk nasm rustc python ruby make &&
+sudo apt update && 
+sudo apt install mingw-w64 mono-complete default-jdk nasm rustc python ruby make &&
 pip install pyinstaller &&
 pip install nuitka
 ```
