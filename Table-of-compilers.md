@@ -33,7 +33,7 @@ paru -Syu mingw-w64 mono jdk-openjdk rust nasm nuitka pyinstaller python ruby ma
 ```sh
 sudo apt update && sudo apt install mingw-w64 mono-complete default-jdk nasm rustc python ruby make &&
 pip install pyinstaller &&
-pip install pyinstaller &&
+pip install nuitka
 ```
 
 If you are on windows but don't want to use WLS, then you will have to manually install the required compilers, which I don't advise, as it can be unnecessarily difficult.
