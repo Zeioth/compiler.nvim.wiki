@@ -23,7 +23,7 @@ pip install nuitka
 
 ### Termux
 ``` sh
-# Currently WIP
+pkg install -y mingw-w64 mono openjdk-17 rust nasm nuitka pyinstaller python ruby make
 ```
 
 ### How can I check if I have all the dependencies?
