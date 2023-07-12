@@ -40,8 +40,8 @@ output = "/path/where/the/program/will/be/written/hello_world"
 parameters = "-Wall"
 
 [HELLO CHURRO]
-entry_point = "/path/to/my/entry_point_file/main.c"
-output = "/path/where/the/program/will/be/written/hello_world"
+entry_point = "/path/to/my/entry_point_file/main2.c"
+output = "/path/where/the/program/will/be/written/hello_world2"
 parameters = "-Wall"
 ```
 
