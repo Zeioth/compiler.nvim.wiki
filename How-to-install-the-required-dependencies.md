@@ -20,6 +20,14 @@ pip install pyinstaller &&
 pip install nuitka
 ```
 
+### How to check everything is working correctly
+You can check all the dependencies are correctly installed with the neovim command:
+
+```
+:lua require("compiler")
+:checkhealth compiler
+```
+
 ### More info
 * If you are on Windows but don't want to use WSL, you will need to manually install the required compilers. However, it is advised against doing so as it can be unnecessarily tedious.
 
