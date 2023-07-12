@@ -21,6 +21,11 @@ pip install pyinstaller &&
 pip install nuitka
 ```
 
+### Termux
+``` sh
+# Currently WIP
+```
+
 ### How can I check if I have all the dependencies?
 
 ```lua
