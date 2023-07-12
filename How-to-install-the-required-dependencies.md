@@ -21,7 +21,6 @@ pip install nuitka
 ```
 
 ### How can I check if I have all the dependencies correctly installed?
-With this neovim command
 
 ```
 :lua require("compiler")
