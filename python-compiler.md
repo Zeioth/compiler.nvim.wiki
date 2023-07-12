@@ -23,7 +23,7 @@ The way of running the resulting program is just
     ./bin/program
 
 ## Compiled to bytecode
-We use the tool `pythoninstall` to convert the program to bytecode. This means your program can run in any machine that has the python interpreter, with a performance close to machine code. This way of compiling offers a portability as good as interpreted python, with a performance close to machine code. (similar to a java/C# program).
+We use the tool `pythoninstall` to convert the program to bytecode. This means your program can run in any machine that has the python interpreter, with a performance close to machine code. This way of compiling offers a portability as good as interpreted python, with a performance close to machine code. (Similar to a java/C# program).
 
     # Internally we do
     pyinstaller main.py
