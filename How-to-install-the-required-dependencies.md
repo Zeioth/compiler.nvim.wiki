@@ -1,5 +1,12 @@
 If you are on Linux, MacOs, or Windows (WLS), you can install all the dependencies for [compiler.nvim](https://github.com/Zeioth/compiler.nvim) with the next command.
 
+### How can I check what dependencies I need?
+
+```
+:lua require("compiler")
+:checkhealth compiler
+```
+
 ### Arch linux
 ```sh
 # You can use any AUR helper
@@ -20,12 +27,7 @@ pip install pyinstaller &&
 pip install nuitka
 ```
 
-### How can I check if I have all the dependencies correctly installed?
 
-```
-:lua require("compiler")
-:checkhealth compiler
-```
 
 ### More info
 * If you are on Windows but don't want to use WSL, you will need to manually install the required compilers. However, it is advised against doing so as it can be unnecessarily tedious.
