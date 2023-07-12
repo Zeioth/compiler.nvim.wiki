@@ -3,7 +3,7 @@ If you are on Linux, MacOs, or Windows (WLS), you can install all the dependenci
 ### How can I check what dependencies I need?
 
 ```
-:lua require("compiler")
+:lua require("compiler") -- To ensure compiler.nvim is loaded
 :checkhealth compiler
 ```
 
