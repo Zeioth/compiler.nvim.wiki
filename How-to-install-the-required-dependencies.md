@@ -20,7 +20,7 @@ pip install pyinstaller &&
 pip install nuitka
 ```
 
-### How to check everything is working correctly
+### How can I check if I have all the dependencies correctly installed?
 You can check all the dependencies are correctly installed with the neovim command:
 
 ```
