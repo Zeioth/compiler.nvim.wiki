@@ -6,7 +6,7 @@ Welcome to the Compiler.nvim wiki!
 
 ## Examples
 
-### [When to use every option](https://github.com/Zeioth/Compiler.nvim/wiki/when-to-use-every-options)
+### [When to use every option](https://github.com/Zeioth/compiler.nvim/wiki/When-to-use-every-option)
 ### [Solution examples](https://github.com/Zeioth/Compiler.nvim/wiki/solution-examples)
 ### [Makefile examples](https://github.com/Zeioth/Compiler.nvim/wiki/makefile-examples)
 
