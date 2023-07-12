@@ -1,6 +1,6 @@
 If you are on Linux, MacOs, or Windows (WLS), you can install all the dependencies for [compiler.nvim](https://github.com/Zeioth/compiler.nvim) with the next command.
 
-### How can if I have all the dependencies?
+### How can I check if I have all the dependencies?
 
 ```lua
 :lua require("compiler") -- To ensure compiler.nvim is loaded
