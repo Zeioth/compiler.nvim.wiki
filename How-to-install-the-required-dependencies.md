@@ -21,7 +21,7 @@ pip install pyinstaller &&
 pip install nuitka
 ```
 
-### Android (Termux)
+### Termux (Android)
 ``` sh
 pkg install -y mingw-w64 mono openjdk-17 rust nasm nuitka pyinstaller python ruby make
 ```
