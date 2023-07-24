@@ -62,8 +62,8 @@ By doing this, it is possible to pass parameters to your scripts. Interpreted la
 
 **Disclaimer:** Often, it will be more convenient for you to just run your script on the terminal. That's totally fine. Please use the tool that suits your personal needs better.
 
-## EXAMPLE 3 - Passing arguments
-Let's take our first example, but this time we are gonna pass the argument `-Wall` to the compiler, and `--MyCoolArgument` to the executable of the solution.
+## EXAMPLE 3 - Passing parameters
+Let's take our first example, but this time we are gonna pass the parameter `-Wall` to the compiler, and `--MyCoolParameter` to the executable of the solution.
 
 ```
 [HELLO WORLD]
@@ -74,6 +74,15 @@ parameters = "-Wall"
 [SOLUTION]
 executable = "/program/to/execute/after/the/solution/has/compiled/this_is_my_program --MyCoolArgument=42"
 ```
+
+On an interpreted language, you would do the same, but parameters are for the interpreter, and you would pass your program parameters directly on the entry point
+
+```
+[MY SCRIPT]
+entry_point="/path/to/my/entry_point_file/my_script.sh --some-argument=cool"
+parameters=-c "bash -c "
+```
+[Compiler.nvim](https://github.com/Zeioth/compiler.nvim) default interpreter is `sh`. By passing the parameter `-c` we can run a command. In this case we are using `bash -c` to run our entry point with the `bash` interpreter.
 
 ## TIP - `Build solution` without creating a `.solution` file
 It is possible to build a solution without creating a `.solution` file.
