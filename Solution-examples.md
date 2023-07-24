@@ -65,6 +65,7 @@ By doing this, it is possible to pass parameters to your scripts. Interpreted la
 ## EXAMPLE 3 - Passing arguments
 Let's take our first example, but this time we are gonna pass the argument `-Wall` to the compiler, and `--MyCoolArgument` to the executable of the solution.
 
+```
 [HELLO WORLD]
 entry_point = "/path/to/my/entry_point_file/main.c"
 output = "/path/where/the/program/will/be/written/hello_world"
@@ -72,6 +73,7 @@ parameters = "-Wall"
 
 [SOLUTION]
 executable = "/program/to/execute/after/the/solution/has/compiled/this_is_my_program --MyCoolArgument=42"
+```
 
 ## TIP - `Build solution` without creating a `.solution` file
 It is possible to build a solution without creating a `.solution` file.
