@@ -10,7 +10,7 @@ output = "/path/where/the/program/will/be/written/hello_world"
 parameters = ""
 
 [SOLUTION]
-executable = "/program/to/execute/after/the/solution/has/compiled/this_is_my_program"
+executable = "/program/to/execute/after/the/solution/has/compiled/this_is_my_program --thisIsMyProgramArgument=42"
 ```
 
 Where every [entry] represents a program to compile
@@ -50,12 +50,12 @@ When creating a `.solution` file for an interpreted language like `shell`, `pyth
 
 ```
 [MY SCRIPT]
-entry_point="/path/to/my/entry_point_file/my_script.sh"
-parameters="--wookie"
+entry_point="/path/to/my/entry_point_file/my_script.sh --some-argument=cool"
+parameters=""
 
 [MY OTHER COOL SCRIPT]
-entry_point="/path/to/my/entry_point_file/other_script.sh"
-parameters="--cookie box --output yummy"
+entry_point="/path/to/my/entry_point_file/other_script.sh --cookie box --output yummy"
+parameters=""
 ```
 
 By doing this, it is possible to pass parameters to your scripts. Interpreted languages don't need to be compiled, so anything you pass to `entry_point` will be executed directly. So please `don't` include the `[SOLUTION]`, `executable`, or `output` keywords when creating a solution file for an interpreted language.
