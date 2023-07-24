@@ -63,7 +63,7 @@ By doing this, it is possible to pass parameters to your scripts. Interpreted la
 **Disclaimer:** Often, it will be more convenient for you to just run your script on the terminal. That's totally fine. Please use the tool that suits your personal needs better.
 
 ## EXAMPLE 3 - Passing parameters
-Let's take our first example, but this time we are gonna pass the parameter `-Wall` to the compiler, and `--MyCoolParameter` to the executable of the solution.
+This time we are gonna pass the parameter `-Wall` to the compiler, and `--MyCoolParameter` to the executable of the solution.
 
 ```
 [HELLO WORLD]
@@ -75,14 +75,14 @@ parameters = "-Wall"
 executable = "/program/to/execute/after/the/solution/has/compiled/this_is_my_program --MyCoolArgument=42"
 ```
 
-If you are on an interpreted language, you would do the same, but parameters are for the interpreter, and you would pass your program parameters directly on the entry point
+If you are on an interpreted language, you would do the same, but parameters are for the interpreter, and program parameters are passed directly to the entry point
 
 ```
 [MY SCRIPT]
 entry_point="/path/to/my/entry_point_file/my_script.sh --some-argument=cool"
 parameters="bash"
 ```
-As you can see, on shell, by passing "bash " we can decide what interpreter is gonna run the script. If you don't specify it, it will use your default interpreter. For other interpreted languages like `lua`, `perl`, or `ruby`, parameters will be passed directly to their respective interpreter.
+As you can see, by passing `"bash"` we are deciding what interpreter is gonna run the script. If you don't specify it, it will use your default interpreter. For other interpreted languages like `lua`, `perl`, or `ruby`, parameters will be passed directly to their default interpreter.
 
 ## TIP - `Build solution` without creating a `.solution` file
 It is possible to build a solution without creating a `.solution` file.
