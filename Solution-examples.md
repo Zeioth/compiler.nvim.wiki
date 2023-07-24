@@ -80,9 +80,9 @@ If you are on an interpreted language, you would do the same, but parameters are
 ```
 [MY SCRIPT]
 entry_point="/path/to/my/entry_point_file/my_script.sh --some-argument=cool"
-parameters=-c "bash -c "
+parameters="bash"
 ```
-[Compiler.nvim](https://github.com/Zeioth/compiler.nvim) default interpreter is `sh`. By passing the parameter `-c` we can run a command. In this case we are using `bash -c` to run our entry point with the `bash` interpreter.
+As you can see, on shell, by passing "bash " we can decide what interpreter is gonna run the script. If you don't specify it, it will use your default interpreter. For other interpreted languages like `lua`, `perl`, or `ruby`, parameters will be passed directly to their respective interpreter.
 
 ## TIP - `Build solution` without creating a `.solution` file
 It is possible to build a solution without creating a `.solution` file.
