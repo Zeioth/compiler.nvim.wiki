@@ -7,4 +7,4 @@ In this section I describe in which situation you should use every option of the
 `Build solution` Is meant to be used when you have many programs under your working directory, and want to compile them all and (optionally) run one of them. It is also meant to be used when you are working with an already existing project that do not respect the conventions for `entry_point` and `output` directories.
 
 ## Makefile usage
-Use it when the basic usage or a solution don't cover your case of use. Remarkably, you can use it to call any building system or external command you want. [Learn more about how to use a Makefile here](https://github.com/Zeioth/Compiler.nvim/wiki/makefile-examples).
+Use it when the basic usage or a solution don't cover your case of use. You can use it to call any building system or external command you want. [Learn more about how to use a Makefile here](https://github.com/Zeioth/Compiler.nvim/wiki/makefile-examples).
