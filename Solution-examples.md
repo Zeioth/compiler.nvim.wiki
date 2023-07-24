@@ -62,7 +62,7 @@ By doing this, it is possible to pass parameters to your scripts. Interpreted la
 
 **Disclaimer:** Often, it will be more convenient for you to just run your script on the terminal. That's totally fine. Please use the tool that suits your personal needs better.
 
-## EXAMPLE 3 - Passing parameters (Very advanced)
+## EXAMPLE 3 - Passing parameters
 This time we are gonna pass the parameter `-Wall` to the `c` compiler, and `--MyCoolParameter` to the executable of the solution when compiling our HELLO WORLD project.
 
 ```
