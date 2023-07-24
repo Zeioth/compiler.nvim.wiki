@@ -75,7 +75,7 @@ parameters = "-Wall"
 executable = "/program/to/execute/after/the/solution/has/compiled/this_is_my_program --MyCoolArgument=42"
 ```
 
-On an interpreted language, you would do the same, but parameters are for the interpreter, and you would pass your program parameters directly on the entry point
+If you are on an interpreted language, you would do the same, but parameters are for the interpreter, and you would pass your program parameters directly on the entry point
 
 ```
 [MY SCRIPT]
