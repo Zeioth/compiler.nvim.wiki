@@ -87,8 +87,8 @@ As you can see, by passing `"bash"` we are deciding what interpreter is gonna ru
 ## TIP - `Build solution` without creating a `.solution` file
 It is possible to build a solution without creating a `.solution` file.
 
-[compiler.nvim](https://github.com/Zeioth/compiler.nvim) will search recursively on all folders under the current working directory for all the entry point files with the same filetype as your current buffer. Then it will try to build all those entry point files.
+[compiler.nvim](https://github.com/Zeioth/compiler.nvim) will search recursively on all folders under the current working directory for all the conventional entry point files with the same filetype as your current buffer. Then it will try to build all those entry point files.
 
-For example: Imagine you have a repo with 3 different C projects, and you select "Build solution" but you haven't created a `.solution` file. All the 3 projects will be built correctly anyway (as long as they have a conventional entry point file).
+For example: Imagine you have a repo with 3 different C projects, and you select "Build solution" but you haven't created a `.solution` file. All the 3 projects will be built correctly anyway.
 
 This is super convenient, as it will save you having to setup anything. The limitation is it won't run any program, as [compiler.nvim](https://github.com/Zeioth/compiler.nvim) has no way to determine what's the main executable of your solution. To cover this case of use, create a `.solution` file.
