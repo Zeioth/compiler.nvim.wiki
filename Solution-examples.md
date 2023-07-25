@@ -50,12 +50,12 @@ When creating a `.solution` file for an interpreted language like `shell`, `pyth
 
 ```
 [MY SCRIPT]
-entry_point="/path/to/my/entry_point_file/my_script.sh --some-argument=cool"
-parameters=""
+entry_point = "/path/to/my/entry_point_file/my_script.sh --some-argument=cool"
+parameters = ""
 
 [MY OTHER COOL SCRIPT]
-entry_point="/path/to/my/entry_point_file/other_script.sh --cookie box --output yummy"
-parameters=""
+entry_point = "/path/to/my/entry_point_file/other_script.sh --cookie box --output yummy"
+parameters = ""
 ```
 
 By doing this, it is possible to pass parameters to your scripts. Interpreted languages don't need to be compiled, so anything you pass to `entry_point` will be executed directly. So please `don't` include the `[SOLUTION]`, `executable`, or `output` keywords when creating a solution file for an interpreted language.
@@ -79,8 +79,8 @@ If you are on an interpreted language, you would do the same, but parameters are
 
 ```
 [MY SCRIPT]
-entry_point="/path/to/my/entry_point_file/my_script.sh --some-argument=cool"
-parameters="bash"
+entry_point = "/path/to/my/entry_point_file/my_script.sh --some-argument=cool"
+parameters = "bash"
 ```
 As you can see, by passing `"bash"` we are deciding what interpreter is gonna run the script. If you don't specify it, it will use your default interpreter. For other interpreted languages like `lua`, `perl`, `ruby`... parameters will be passed directly to their default interpreter.
 
