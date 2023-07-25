@@ -5,12 +5,12 @@ Create a `.solution` file in your working directory by using this template:
 
 ```
 [HELLO WORLD]
-entry_point = "/path/to/my/entry_point_file/main.c"
-output = "/path/where/the/program/will/be/written/hello_world"
-parameters = ""
+entry_point="/path/to/my/entry_point_file/main.c"
+output="/path/where/the/program/will/be/written/hello_world"
+parameters=""
 
 [SOLUTION]
-executable = "/program/to/execute/after/the/solution/has/compiled/this_is_my_program"
+executable="/program/to/execute/after/the/solution/has/compiled/this_is_my_program"
 ```
 
 Where every [entry] represents a program to compile
@@ -35,14 +35,14 @@ Please, respect the syntax of the config file, as we intentionally do not parse 
 Here we are doing the same, but our solution compile multiple programs in parallel. One of them passes parameters to the compiler. Also the solution won't be executed afterwards, as it doesn't include the special section `[SOLUTION]` to specify the `executable` (see previous section).
 ```
 [HELLO WORLD]
-entry_point = "/path/to/my/entry_point_file/main.c"
-output = "/path/where/the/program/will/be/written/hello_world"
-parameters = "-Wall"
+entry_point="/path/to/my/entry_point_file/main.c"
+output="/path/where/the/program/will/be/written/hello_world"
+parameters="-Wall"
 
 [HELLO CHURRO]
-entry_point = "/path/to/my/entry_point_file/main2.c"
-output = "/path/where/the/program/will/be/written/hello_world2"
-parameters = "-Wall"
+entry_point="/path/to/my/entry_point_file/main2.c"
+output="/path/where/the/program/will/be/written/hello_world2"
+parameters="-Wall"
 ```
 
 ## EXAMPLE 2 - Solution for an interpreted language
@@ -50,12 +50,12 @@ When creating a `.solution` file for an interpreted language like `shell`, `pyth
 
 ```
 [MY SCRIPT]
-entry_point = "/path/to/my/entry_point_file/my_script.sh --some-argument=cool"
-parameters = ""
+entry_point="/path/to/my/entry_point_file/my_script.sh --some-argument=cool"
+parameters=""
 
 [MY OTHER COOL SCRIPT]
-entry_point = "/path/to/my/entry_point_file/other_script.sh --cookie box --output yummy"
-parameters = ""
+entry_point="/path/to/my/entry_point_file/other_script.sh --cookie box --output yummy"
+parameters=""
 ```
 
 By doing this, it is possible to pass parameters to your scripts. Interpreted languages don't need to be compiled, so anything you pass to `entry_point` will be executed directly. So please `don't` include the `[SOLUTION]`, `executable`, or `output` keywords when creating a solution file for an interpreted language.
@@ -67,20 +67,20 @@ This time we are gonna pass the parameter `-Wall` to the `c` compiler, and `--My
 
 ```
 [HELLO WORLD]
-entry_point = "/path/to/my/entry_point_file/main.c"
-output = "/path/where/the/program/will/be/written/hello_world"
-parameters = "-Wall"
+entry_point="/path/to/my/entry_point_file/main.c"
+output="/path/where/the/program/will/be/written/hello_world"
+parameters="-Wall"
 
 [SOLUTION]
-executable = "/program/to/execute/after/the/solution/has/compiled/this_is_my_program --MyCoolArgument=42"
+executable="/program/to/execute/after/the/solution/has/compiled/this_is_my_program --MyCoolArgument=42"
 ```
 
 If you are on an interpreted language, you would do the same, but parameters are for the interpreter, and program parameters are passed directly to the entry point
 
 ```
 [MY SCRIPT]
-entry_point = "/path/to/my/entry_point_file/my_script.sh --some-argument=cool"
-parameters = "bash"
+entry_point="/path/to/my/entry_point_file/my_script.sh --some-argument=cool"
+parameters="bash"
 ```
 As you can see, by passing `"bash"` we are deciding what interpreter is gonna run the script. If you don't specify it, it will use your default interpreter. For other interpreted languages like `lua`, `perl`, `ruby`... parameters will be passed directly to their default interpreter.
 
