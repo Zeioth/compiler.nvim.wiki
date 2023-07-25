@@ -37,7 +37,7 @@ run_cmake:
   cmake -B build -DCMAKE_BUILD_TYPE=Debug -DCMAKE_EXPORT_COMPILE_COMMANDS=1 -DCMAKE_TOOLCHAIN_FILE=conan_toolchain.cmake . -GNinja
 
 other_command:
-  some_other_command
+  mycode
 ```
 
 To do so, we use the command `:make other_command`
