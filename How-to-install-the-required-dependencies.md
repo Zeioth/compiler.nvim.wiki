@@ -4,26 +4,26 @@ If you are on Linux, MacOs, or Windows (WLS), you can install all the dependenci
 ### Arch linux
 ```sh
 # You can use any AUR helper
-paru -Syu mingw-w64 mono jdk-openjdk rust nasm nuitka pyinstaller python ruby make
+paru -Syu mingw-w64 mono jdk-openjdk rust go nasm nuitka pyinstaller python ruby perl lua make
 ```
 
 ### Evil corporation Apple MacOS
 ```sh
-brew install mingw-w64 mono openjdk rust nasm pyinstaller python make &&
+brew install mingw-w64 mono openjdk rust go nasm pyinstaller python perl lua make &&
 pip install nuitka
 ```
 
 ### Ubuntu / Evil corporation Microsoft Windows (WSL)
 ```sh
 sudo apt update && 
-sudo apt install mingw-w64 mono-complete default-jdk nasm rustc python ruby make &&
+sudo apt install mingw-w64 mono-complete default-jdk nasm rustc golang-go python ruby perl lua5.3 make &&
 pip install pyinstaller &&
 pip install nuitka
 ```
 
 ### Termux (Android)
 ``` sh
-pkg install -y mingw-w64 mono openjdk-17 rust nasm nuitka pyinstaller python ruby make
+pkg install -y mingw-w64 mono openjdk-17 rust golang nasm nuitka pyinstaller python ruby perl lua make
 ```
 
 ### How can I check if I have all the dependencies?
