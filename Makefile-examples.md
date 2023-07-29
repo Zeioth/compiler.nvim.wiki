@@ -32,6 +32,6 @@ other_command:
 This is not directly supported by compiler.nvim. But you can still do it by using the neovim command `:make other_command`
 
 ## Building systems support
-Let me be clear: Compiler.nvim do NOT support building systems.
+**Let me be clear**: Compiler.nvim do **NOT** support building systems.
 
 If you need to use a building system like `cmake`, `cargo`, `maven`, or any other, you must run them from the terminal, or using another neovim plugin specifically designed for this purpose. Which at the moment of writing this lines, do not exist yet.
