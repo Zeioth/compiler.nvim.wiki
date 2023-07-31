@@ -1,6 +1,6 @@
 With [compiler.nvim](https://github.com/Zeioth/compiler.nvim) you can (optionally) compile your programs in debug mode to debug them with `DAP`. 
 
-To do so, you must pass a special parameter to the compiler. This parameter will be different depending of the language you are using, because every language uses a different compiler. Normally the parameter is `-debug` or similar.
+To do so, you must pass a special parameter to the compiler. This parameter will be different depending of the language you are using (because every language uses a different compiler). Normally this parameter is `-debug` or similar.
 
 Here you can find details about how do it for every language:
 
