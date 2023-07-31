@@ -1,1 +1,1 @@
-a
+It is possible to compile your program to debug it with DAP. Here I describe how to do it for every language.
