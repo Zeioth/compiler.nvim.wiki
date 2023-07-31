@@ -10,7 +10,7 @@ output="/path/where/the/program/will/be/written/hello_world"
 parameters="-debug"
 ```
 
-If it has worked, after compiling your program you will se the file `<your_executable_name>.dpb` beside your executable.
+If it has worked, after compiling your program you will se the file `<your_executable_name>.pdb` beside your executable.
 
 ## How to setup DAP to debug with C#
 Please note that this section has nothing to do with [compiler.nvim](https://github.com/Zeioth/compiler.nvim). I'm documenting the process to make your life easier. To debug C# with DAP you need to
