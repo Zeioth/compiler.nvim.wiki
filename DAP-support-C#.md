@@ -47,3 +47,8 @@ Compile your program, add a breakpoint to your code, and then run `DAP`. You wil
 ![screenshot_2023-08-01_00-12-29_277199356](https://github.com/Zeioth/compiler.nvim/assets/3357792/19d50509-ad82-4f20-ae0d-327c51e1443c)
 
 Congratulations, now you can compile and debug C#.
+
+## Troubleshooting
+If find an issue while configuring DAP, try:
+
+`:DapSetLogLevel trace` and `:DapShowLog`. Here you will find the reason why it's not working.
