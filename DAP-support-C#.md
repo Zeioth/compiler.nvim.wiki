@@ -1,7 +1,7 @@
 
 
 ## How to compile your C# program to debug it with DAP
-After compiling your C# project, you can use DAP to debug it. To do so, create a `.profile` file in your working directory. Then pass the `-debug` parameter to the compier like this
+After compiling your C# project, you can use DAP to debug it. To do so, create a `.profile` file in your working directory. Then pass the `-debug` parameter to the compiler like this
 
 ```
 [HELLO WORLD]
@@ -10,7 +10,7 @@ output="/path/where/the/program/will/be/written/hello_world"
 parameters="-debug"
 ```
 
-If it has worked, after compiling your program you will se the file `Program.dpb` beside your executable.
+If it has worked, after compiling your program you will se the file `<your_executable_name>.dpb` beside your executable.
 
 ## How to setup DAP to debug with C#
 Please note that this section has nothing to do with [compiler.nvim](https://github.com/Zeioth/compiler.nvim). I'm documenting the process to make your life easier. To debug C# with DAP you need to
