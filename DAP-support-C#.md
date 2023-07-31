@@ -1,7 +1,7 @@
 
 
 ## How to compile your C# program to debug it with DAP
-Create a `.profile` file in your working directory. Then pass the `-debug` parameter to the compiler like this
+Create a `.solution` file in your working directory. Then pass the `-debug` parameter to the compiler like this
 
 ```
 [HELLO WORLD]
