@@ -13,6 +13,7 @@ Welcome to the Compiler.nvim wiki!
 ## More info
 
 ### [Table of compilers](https://github.com/Zeioth/Compiler.nvim/wiki/table-of-compilers)
+### [How to compile for DAP](https://github.com/Zeioth/Compiler.nvim/wiki/DAP-support)
 ### Commands used by every compiler (coming soon)
 ### How to add/override languages (Coming soon)
 
