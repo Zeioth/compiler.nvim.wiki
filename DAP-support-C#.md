@@ -49,6 +49,6 @@ Compile your program, add a breakpoint to your code, and then run `DAP`. You wil
 Congratulations, now you can compile and debug C#.
 
 ## Troubleshooting
-If find an issue while configuring DAP, try:
+If you find any issue while configuring DAP, try:
 
 `:DapSetLogLevel trace` and `:DapShowLog`. Here you will find the reason why it's not working.
