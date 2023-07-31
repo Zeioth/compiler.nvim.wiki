@@ -42,11 +42,11 @@ Please note that this section has nothing to do with [compiler.nvim](https://git
 But instead of version `7.0.9`, use the `Microsoft.NETCore.App` version you have installed in your system. On Arch Linux you can check it on the directory `/usr/share/dotnet/shared/Microsoft.NETCore.App/` to discover it.
 
 ## How to check if everything works
-Compile your program, add a breakpoint to your code, and then run `DAP`. You will see something like this.
+Compile your program, add a break point to your code, and then run `DAP`. You will see something like this.
 
 ![screenshot_2023-08-01_00-12-29_277199356](https://github.com/Zeioth/compiler.nvim/assets/3357792/19d50509-ad82-4f20-ae0d-327c51e1443c)
 
 Congratulations, now you can compile and debug C#.
 
 ## Troubleshooting
-If you find any issue while configuring DAP, do `:DapSetLogLevel trace` and `:DapShowLog` to find the reason.
+If you find any issue while configuring DAP, run `:DapSetLogLevel trace` and `:DapShowLog` to find the reason.
