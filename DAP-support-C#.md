@@ -10,14 +10,14 @@ output="/path/where/the/program/will/be/written/hello_world"
 parameters="-debug"
 ```
 
-After compiling your program you will see the file `<your_executable_name>.pdb` beside your executable. This proves you are compiling in debug mode.
+After compiling your program you will see the file `<your_exe_name>.pdb` beside your executable. This proves you are compiling in debug mode.
 
 ## How to setup DAP to debug with C#
 Please note that this section has nothing to do with [compiler.nvim](https://github.com/Zeioth/compiler.nvim). I'm documenting this to make your life easier. To debug C# with DAP you have to:
 
 * Install the package `netcoredbg` in your system
 * [Setup `DAP` for C#](https://aaronbos.dev/posts/debugging-csharp-neovim-nvim-dap)
-* Create the file `<your_executable_name>.runtimeconfig.json` in your executable directory. For example if your program is `Program.exe`, call it `Program.runtimeconfig.json`.
+* Create the file `<your_exe_name>.runtimeconfig.json` in your executable directory. For example if your program is `Program.exe`, call it `Program.runtimeconfig.json`.
 
 ``` json
 {
