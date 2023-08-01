@@ -17,7 +17,7 @@ Please note that this section has nothing to do with [compiler.nvim](https://git
 
 * Install the package `netcoredbg` in your system
 * [Setup `DAP` for C#](https://aaronbos.dev/posts/debugging-csharp-neovim-nvim-dap)
-* Create the next file in the directory of your executable
+* Create the file `<your_executable_name>.runtimeconfig.json` in your executable directory. For example if your program is `Program.exe`, call it `Program.runtimeconfig.json`.
 
 ``` json
 {
