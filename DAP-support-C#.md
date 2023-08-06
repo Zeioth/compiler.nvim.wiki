@@ -1,5 +1,5 @@
 ## The easy way: Using dotnet
-This is only available if your project has a `.csproj` file. Compiling with the options `Build and run dotnet` or `Build dotnet` will automatically generate a `.exe` in debug mode, and the necessary `runtimeconfig.json` file. So the only thing you have to do to open it with `DAP` is selecting the `.exe`. 
+This is only available if your project has a `.csproj` file. Compiling with the options `Build and run dotnet` or `Build dotnet` will automatically generate a `.exe` in debug mode, and the necessary `runtimeconfig.json` file. So the only thing you have to do to open it with `DAP` is selecting the generated `.dll` file.
 
 For more info on this step [see DAP wiki](https://github.com/mfussenegger/nvim-dap/wiki/Debug-Adapter-installation#dotnet).
 
@@ -52,4 +52,4 @@ Compile your program, add a break point to your code, and then run `DAP`. You wi
 Congratulations, now you can compile and debug C#.
 
 ## Troubleshooting
-If you find any issue while configuring DAP, run `:DapSetLogLevel trace` and `:DapShowLog` to find the reason.
+* If you find any issue while configuring DAP, run `:DapSetLogLevel trace` and `:DapShowLog` to find the reason.
