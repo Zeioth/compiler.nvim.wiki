@@ -1,4 +1,4 @@
-C# can be compiled in two ways:
+`C#` can be compiled in two ways:
 
 ## By default
 If your project doesn't have a `.csproj` file, use the options `Build & run`, `Build`, or `Run`, and `C#` will be compiled with the command `csc` (the C# compiler).
