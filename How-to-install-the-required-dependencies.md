@@ -16,14 +16,20 @@ pip install nuitka
 ### Ubuntu / Evil corporation Microsoft Windows (WSL)
 ```sh
 sudo apt update && 
-sudo apt install mingw-w64 mono-complete default-jdk nasm rustc golang-go python ruby perl lua5.3 make &&
+sudo apt install mingw-w64 dotnet-sdk-7.0 default-jdk nasm rustc golang-go python ruby perl lua5.3 make &&
 pip install pyinstaller &&
 pip install nuitka
+
+# Extra step: 
+# To install dotnet-sdk on Ubuntu you have to manually install their public key like this
+wget https://packages.microsoft.com/config/ubuntu/$(lsb_release -rs)/packages-microsoft-prod.deb -O packages-microsoft-prod.deb
+sudo dpkg -i packages-microsoft-prod.deb
+sudo apt-get update && sudo apt-get install -y dotnet-sdk-7.0
 ```
 
 ### Termux (Android)
 ``` sh
-pkg install -y mingw-w64 mono openjdk-17 rust golang nasm nuitka pyinstaller python ruby perl lua make
+pkg install -y mingw-w64 dotnet-sdk openjdk-17 rust golang nasm nuitka pyinstaller python ruby perl lua make
 ```
 
 ### How can I check if I have all the dependencies?
