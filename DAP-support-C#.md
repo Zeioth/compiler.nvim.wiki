@@ -1,5 +1,7 @@
 ## NEW: The easy way using dotnet
-This is only available if your project has a `.csproj` file. Compiling with the options `Build and run dotnet` or `Build dotnet` will automatically generate a `.exe` in debug mode, and the necessary `runtimeconfig.json` file. So the only thing you have to do to open it with `DAP` is selecting the `.exe`. For more info on this step [see here](#how-to-setup-dap-to-debug-with-c).
+This is only available if your project has a `.csproj` file. Compiling with the options `Build and run dotnet` or `Build dotnet` will automatically generate a `.exe` in debug mode, and the necessary `runtimeconfig.json` file. So the only thing you have to do to open it with `DAP` is selecting the `.exe`. 
+
+For more info on this step [see here](#how-to-setup-dap-to-debug-with-c).
 
 ## Compiling C# in debug
 Create a `.solution` file in your working directory. Then pass the `-debug` parameter to the compiler like this
