@@ -3,7 +3,7 @@ This is only available if your project has a `.csproj` file. Compiling with the 
 
 For more info on this step [see DAP wiki](https://github.com/mfussenegger/nvim-dap/wiki/Debug-Adapter-installation#dotnet).
 
-## Compiling C# in debug
+## Compiling C# in debug for non dotnet C# projects
 Create a `.solution` file in your working directory. Then pass the `-debug` parameter to the compiler like this
 
 ```
