@@ -12,5 +12,4 @@ In case you need to add nuget packages to your project, or other advanced operat
 
 ![screenshot_2023-08-06_18-35-27_936653487](https://github.com/Zeioth/compiler.nvim/assets/3357792/c29eca9b-c32a-4719-ab6e-30e9ec082b67)
 
-Be aware by default C# compiler do not make the executable distributeable. If you want to distribute your program, you will have to run `dotnet publish` on the terminal. You will find the resulting `.exe` under 
-`./bin/net7.0/publish`
+Be aware by default `dotnet` do not make the executable distributeable. If you want to distribute your program to be able to run it in a different machine, you will have to run `dotnet publish` on the terminal. Then you will find the resulting `.exe` under `./bin/net7.0/publish`
