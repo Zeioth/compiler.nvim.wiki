@@ -1,6 +1,7 @@
+## NEW: The easy way (dotnet)
+Compiling with the options `Build and run dotnet` or `Build dotnet` will automatically generate a `.exe` in debug mode, and the necessary `runtimeconfig.json` file. So if your C# project has a `.csproj` file, this would be the easy way. The only thing left to do if opening `DAP` and selecting the `.exe` (as described below).
 
-
-## Compiling C# in debug mode
+## Compiling C# in debug
 Create a `.solution` file in your working directory. Then pass the `-debug` parameter to the compiler like this
 
 ```
