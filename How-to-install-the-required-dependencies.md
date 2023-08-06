@@ -4,19 +4,19 @@ If you are on Linux, MacOs, or Windows (WLS), you can install all the dependenci
 ### Arch linux
 ```sh
 # You can use any AUR helper
-paru -Syu mingw-w64 dotnet dotnet-sdk jdk-openjdk rust go nasm nuitka pyinstaller python ruby perl lua make
+paru -Syu mingw-w64 dotnet dotnet-sdk mono jdk-openjdk rust go nasm nuitka pyinstaller python ruby perl lua make
 ```
 
 ### Evil corporation Apple MacOS
 ```sh
-brew install mingw-w64 dotnet openjdk rust go nasm pyinstaller python perl lua make &&
+brew install mingw-w64 dotnet mono openjdk rust go nasm pyinstaller python perl lua make &&
 pip install nuitka
 ```
 
 ### Ubuntu / Evil corporation Microsoft Windows (WSL)
 ```sh
 sudo apt update && 
-sudo apt install mingw-w64 dotnet-sdk-7.0 default-jdk nasm rustc golang-go python ruby perl lua5.3 make &&
+sudo apt install mingw-w64 dotnet-sdk-7.0 mono-complete default-jdk nasm rustc golang-go python ruby perl lua5.3 make &&
 pip install pyinstaller &&
 pip install nuitka
 
@@ -27,7 +27,7 @@ sudo apt-get update && sudo apt-get install -y dotnet-sdk-7.0
 
 ### Termux (Android)
 ``` sh
-pkg install -y mingw-w64 dotnet-sdk openjdk-17 rust golang nasm nuitka pyinstaller python ruby perl lua make
+pkg install -y mingw-w64 dotnet-sdk mono openjdk-17 rust golang nasm nuitka pyinstaller python ruby perl lua make
 ```
 
 ### How can I check if I have all the dependencies?
