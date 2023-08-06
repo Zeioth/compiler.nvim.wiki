@@ -4,7 +4,7 @@ If you are on Linux, MacOs, or Windows (WLS), you can install all the dependenci
 ### Arch linux
 ```sh
 # You can use any AUR helper
-paru -Syu mingw-w64 mono jdk-openjdk rust go nasm nuitka pyinstaller python ruby perl lua make
+paru -Syu mingw-w64 dotnet dotnet-sdk jdk-openjdk rust go nasm nuitka pyinstaller python ruby perl lua make
 ```
 
 ### Evil corporation Apple MacOS
