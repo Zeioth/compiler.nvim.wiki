@@ -9,7 +9,7 @@ paru -Syu mingw-w64 dotnet dotnet-sdk jdk-openjdk rust go nasm nuitka pyinstalle
 
 ### Evil corporation Apple MacOS
 ```sh
-brew install mingw-w64 mono openjdk rust go nasm pyinstaller python perl lua make &&
+brew install mingw-w64 dotnet openjdk rust go nasm pyinstaller python perl lua make &&
 pip install nuitka
 ```
 
