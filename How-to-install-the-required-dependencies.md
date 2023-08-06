@@ -20,8 +20,7 @@ sudo apt install mingw-w64 dotnet-sdk-7.0 default-jdk nasm rustc golang-go pytho
 pip install pyinstaller &&
 pip install nuitka
 
-# Extra step: 
-# To install dotnet-sdk on Ubuntu you have to manually install their public key like this
+# Installing dotnet-sdk on ubuntu require these extra steps
 wget https://packages.microsoft.com/config/ubuntu/$(lsb_release -rs)/packages-microsoft-prod.deb -O packages-microsoft-prod.deb && sudo dpkg -i packages-microsoft-prod.deb && rm packages-microsoft-prod.deb
 sudo apt-get update && sudo apt-get install -y dotnet-sdk-7.0
 ```
