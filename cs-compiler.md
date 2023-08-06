@@ -1,6 +1,6 @@
 `C#` can be compiled in two different ways.
 
-## The normal way
+## The generic way
 If your project doesn't have a `.csproj` file, use the options `Build & run`, `Build`, or `Run`, and `C#` will be compiled using the command `csc` (c sharp compiler).
 
 ## The .NET way
