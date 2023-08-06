@@ -42,7 +42,7 @@ Please note that this section has nothing to do with [compiler.nvim](https://git
 }
 ```
 
-But instead of version `7.0.9`, use the `Microsoft.NETCore.App` version you have installed in your system. On Arch Linux you can check it on the directory `/usr/share/dotnet/shared/Microsoft.NETCore.App/` to discover it.
+But instead of version `7.0.9`, use the `Microsoft.NETCore.App` version you have installed in your system. On Arch Linux you can check the directory `/usr/share/dotnet/shared/Microsoft.NETCore.App/` to discover it.
 
 ## How to check if everything works
 Compile your program, add a break point to your code, and then run `DAP`. You will see something like this.
