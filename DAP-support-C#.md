@@ -1,7 +1,7 @@
 ## The easy way: Using dotnet
 This is only available if your project has a `.csproj` file. Compiling with the options `Build and run dotnet` or `Build dotnet` will automatically generate the necessary `runtimeconfig.json` file. So the only thing you have to insert a breakpoint, open `DAP`, go to your executable directory and select the `.dll` file that has been generated there.
 
-For more info about configuring DAP [read its wiki](https://github.com/mfussenegger/nvim-dap/wiki/Debug-Adapter-installation#dotnet).
+For more info [read DAP wiki](https://github.com/mfussenegger/nvim-dap/wiki/Debug-Adapter-installation#dotnet).
 
 ## Alternative: For regular C# projects
 Create a `.solution` file in your working directory. Then pass the `-debug` parameter to the compiler like this
