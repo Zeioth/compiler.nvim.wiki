@@ -6,8 +6,8 @@ If your project doesn't have a `.csproj` file, use the options `Build & run`, `B
 ## The dotnet way
 If your project has a `.csproj` file, use the options `Build & run dotfile` or `Build dotfile`, and `C#` will be compiled using the command `dotnet` (which also uses `csc` underhood, actually).
 
-`dotnet` automatically install the necessary `nugget` packages for you. So you don't need to do anything.
+`dotnet` automatically install the necessary `nuget` packages for you. So you don't need to do anything.
 
-In case you need to add nugget packages to your project, or other advanced operations, use the command `dotnet --help` on the terminal.
+In case you need to add nuget packages to your project, or other advanced operations, use the command `dotnet --help` on the terminal.
 
 ![screenshot_2023-08-06_18-35-27_936653487](https://github.com/Zeioth/compiler.nvim/assets/3357792/c29eca9b-c32a-4719-ab6e-30e9ec082b67)
