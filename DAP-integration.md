@@ -4,4 +4,5 @@ To do so, you must pass a special parameter to the compiler. This parameter will
 
 Here you can find details about how do it for every language:
 
-* [C#](https://github.com/Zeioth/compiler.nvim/wiki/DAP-support-C%23)
+* [c#](https://github.com/Zeioth/compiler.nvim/wiki/DAP-support-C%23)
+* [python#](https://github.com/Zeioth/compiler.nvim/wiki/DAP-support-python)
