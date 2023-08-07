@@ -1,6 +1,6 @@
 Nothing special needs to be done for python.
 
-## How to configure Mason
+## How to configure DAP for python
 Please note that this section has nothing to do with [compiler.nvim](https://github.com/Zeioth/compiler.nvim). I'm documenting this to make your life easier. To debug python with DAP you have to:
 
 * Install pydebug using Mason, or manually with: `:MasonInstall debugpy@1.6.7`. 
