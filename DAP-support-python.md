@@ -6,7 +6,7 @@ Please note that this section has nothing to do with [compiler.nvim](https://git
 * Install pydebug using Mason, or manually with: `:MasonInstall debugpy@1.6.7`. 
 * Add the python adapter and configuration to dap like this
 
-```
+```lua
 -- Python
 dap.adapters.python = {
   type = 'executable',
