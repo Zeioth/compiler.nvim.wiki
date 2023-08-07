@@ -7,20 +7,20 @@ Please note that this section has nothing to do with [compiler.nvim](https://git
 * Add the python adapter and configuration to dap like this
 
 ```
-      -- Python
-      dap.adapters.python = {
-          type = 'executable',
-          command = vim.fn.stdpath('data')..'/mason/packages/debugpy/venv/bin/python',
-          args = { '-m', 'debugpy.adapter' },
-      }
-      dap.configurations.python = {
-        {
-          type = "python",
-          request = "launch",
-          name = "Launch file",
-          program = "${file}", -- This configuration will launch the current file if used.
-        },
-      }
+-- Python
+dap.adapters.python = {
+  type = 'executable',
+  command = vim.fn.stdpath('data')..'/mason/packages/debugpy/venv/bin/python',
+  args = { '-m', 'debugpy.adapter' },
+}
+dap.configurations.python = {
+  {
+    type = "python",
+    request = "launch",
+    name = "Launch file",
+    program = "${file}", -- This configuration will launch the current file if used.
+  },
+}
 ```
 
 All there is left to do is adding a breakpoint to your code, and run `:DapContinue`
