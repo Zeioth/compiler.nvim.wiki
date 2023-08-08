@@ -2,7 +2,7 @@ Create a `.solution` file in your working directory. Then pass the `-g` paramete
 
 ```
 [HELLO WORLD]
-entry_point="/path/to/my/entry_point_file/main.rs"
+entry_point="/path/to/my/entry_point_file/main.cpp"
 output="/path/where/the/program/will/be/written/hello_world"
 parameters="-g"
 ```
