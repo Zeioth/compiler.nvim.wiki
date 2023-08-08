@@ -5,7 +5,7 @@ To do so, you must pass a special parameter to the compiler. This parameter will
 Here you can find details about how do it for every language:
 
 * [c](https://github.com/Zeioth/compiler.nvim/wiki/DAP-support-c)
-* [c++](https://github.com/Zeioth/compiler.nvim/wiki/DAP-support-c++)
+* [c++](https://github.com/Zeioth/compiler.nvim/wiki/DAP-support-cpp)
 * [c#](https://github.com/Zeioth/compiler.nvim/wiki/DAP-support-C%23)
 * [python](https://github.com/Zeioth/compiler.nvim/wiki/DAP-support-python)
 * [rust](https://github.com/Zeioth/compiler.nvim/wiki/DAP-support-rust)
