@@ -1,4 +1,4 @@
-Nothing special needs to be done to debug python programs.
+Nothing special needs to be done to debug shell programs.
 
 ## How to configure DAP for python
 Please note that this section has nothing to do with [compiler.nvim](https://github.com/Zeioth/compiler.nvim). I'm documenting this to make your life easier. To debug shell with DAP you have to:
