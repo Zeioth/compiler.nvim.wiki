@@ -9,8 +9,8 @@ parameters="-g"
 
 That will tell the compiler to compile in debug mode.
 
-## How to setup DAP to debug with C#
-Please note that this section has nothing to do with [compiler.nvim](https://github.com/Zeioth/compiler.nvim). I'm documenting this to make your life easier. To debug C# with DAP you have to:
+## How to setup DAP to debug with Rust
+Please note that this section has nothing to do with [compiler.nvim](https://github.com/Zeioth/compiler.nvim). I'm documenting this to make your life easier. To debug Rust with DAP you have to:
 
 * Install the package `lldb` in your system
 * [Setup `DAP` for rust](https://github.com/mfussenegger/nvim-dap/wiki/Debug-Adapter-installation#ccrust-via-lldb-vscode)
