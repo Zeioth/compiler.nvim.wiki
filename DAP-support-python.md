@@ -28,4 +28,6 @@ dap.configurations.python = {
 All there is left to do is adding a breakpoint to your code, and run `:DapContinue`
 ![screenshot_2023-08-07_20-43-39_375625350](https://github.com/Zeioth/compiler.nvim/assets/3357792/42f445a3-6939-448e-8ede-98915e712846)
 
-Note that mason installs pydebug for you using pip. You don't need to do it manually.
+## Important for you to know
+* Note that mason installs the debugger for you. You don't need to install any system dependency.
+* If you find any issue while configuring DAP, run `:DapSetLogLevel trace` and `:DapShowLog` to find the reason.
