@@ -1,3 +1,6 @@
+In order to debug your programs, you have to compile them in debug mode as described next
+
+## Compiling C in debug mode
 Create a `.solution` file in your working directory. Then pass the `-g` parameter to the compiler like this
 
 ```
