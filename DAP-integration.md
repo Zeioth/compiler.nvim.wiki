@@ -6,3 +6,4 @@ Here you can find details about how do it for every language:
 
 * [c#](https://github.com/Zeioth/compiler.nvim/wiki/DAP-support-C%23)
 * [python](https://github.com/Zeioth/compiler.nvim/wiki/DAP-support-python)
+* [rust](https://github.com/Zeioth/compiler.nvim/wiki/DAP-support-python)
