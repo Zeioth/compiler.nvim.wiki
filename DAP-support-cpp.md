@@ -26,7 +26,7 @@ dap.adapters.lldb = {
   command = '/usr/bin/lldb-vscode', -- path of your netcoredbg executable
   name = 'lldb'
 }
-dap.configurations.c = {
+dap.configurations.cpp = {
   {
     name = 'Launch',
     type = 'lldb',
