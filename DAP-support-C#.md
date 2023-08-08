@@ -8,7 +8,7 @@ Create a `.solution` file in your working directory. Then pass the `-debug` para
 
 ```
 [HELLO WORLD]
-entry_point="/path/to/my/entry_point_file/main.c"
+entry_point="/path/to/my/entry_point_file/main.cs"
 output="/path/where/the/program/will/be/written/hello_world"
 parameters="-debug"
 ```
