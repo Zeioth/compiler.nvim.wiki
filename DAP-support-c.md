@@ -12,7 +12,7 @@ That will tell the compiler to compile in debug mode.
 ## How to setup DAP to debug with C
 Please note that this section has nothing to do with [compiler.nvim](https://github.com/Zeioth/compiler.nvim). I'm documenting this to make your life easier. To debug C with DAP you have to:
 
-* Install the package `lldb` in your system
+* Install the `codelldb` adapter using `mason-dap`.
 * [Setup `DAP` for C](https://github.com/mfussenegger/nvim-dap/wiki/Debug-Adapter-installation#ccrust-via-lldb-vscode)
 
 Here you have an example of how to configure DAP for C
@@ -21,10 +21,14 @@ Here you have an example of how to configure DAP for C
 local dap = require("dap")
 
 -- C
-dap.adapters.lldb = {
-  type = 'executable',
-  command = '/usr/bin/lldb-vscode', -- path of your netcoredbg executable
-  name = 'lldb'
+dap.adapters.codelldb = {
+  type = 'server',
+  port = "${port}",
+  executable = {
+    command = vim.fn.stdpath('data')..'/mason/bin/codelldb',
+    args = {"--port", "${port}"},
+    detached = function() if vim.fn.has('win32') == 1 then return false else return true end end,
+  }
 }
 dap.configurations.c = {
   {
