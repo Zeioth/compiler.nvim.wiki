@@ -49,3 +49,7 @@ dap.configurations.cpp = {
 Compile your program with `Build solution`, add a break point to your code, and then run `DAP`. You will see something like this.
 
 ![screenshot_2023-08-08_02-49-29_370220856](https://github.com/Zeioth/compiler.nvim/assets/3357792/e4ff3548-2a8a-48b4-9eba-a8655b066764)
+
+## Important for you to know
+* Note that mason installs the debugger for you. You don't need to install any system dependency.
+* If you find any issue while configuring DAP, run `:DapSetLogLevel trace` and `:DapShowLog` to find the reason.
