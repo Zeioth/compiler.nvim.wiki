@@ -8,5 +8,6 @@ Here you can find details about how do it for every language:
 * [c++](https://github.com/Zeioth/compiler.nvim/wiki/DAP-support-cpp)
 * [c#](https://github.com/Zeioth/compiler.nvim/wiki/DAP-support-C%23)
 * [python](https://github.com/Zeioth/compiler.nvim/wiki/DAP-support-python)
+* [lua](https://github.com/Zeioth/compiler.nvim/wiki/DAP-support-lua)
 * [rust](https://github.com/Zeioth/compiler.nvim/wiki/DAP-support-rust)
 * [shell](https://github.com/Zeioth/compiler.nvim/wiki/DAP-support-shell)
