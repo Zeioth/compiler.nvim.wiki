@@ -41,5 +41,6 @@ dap.configurations.sh = {
 All there is left to do is adding a breakpoint to your code, and run `:DapContinue`
 ![screenshot_2023-08-08_17-27-28_480044851](https://github.com/Zeioth/compiler.nvim/assets/3357792/5fa1bbae-892e-461b-9875-66fbaa666531)
 
-
-Note that mason installs the debugger for you. You don't need to install any system dependency.
+## Important for you to know
+* Note that mason installs the debugger for you. You don't need to install any system dependency.
+* If you find any issue while configuring DAP, run `:DapSetLogLevel trace` and `:DapShowLog` to find the reason.
