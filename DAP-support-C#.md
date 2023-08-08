@@ -1,3 +1,5 @@
+In order to debug your programs, you have to compile them in debug mode as described next
+
 ## The easy way: Using dotnet
 This is only available if your project has a `.csproj` file. Compiling with the options `Build and run dotnet` or `Build dotnet` will automatically generate the necessary `runtimeconfig.json` file. So the only thing you have to do is to insert a breakpoint on neovim, open `DAP`, and select the `.dll` file that has been generated along with your `.exe`.
 
