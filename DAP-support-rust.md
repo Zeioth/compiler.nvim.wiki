@@ -71,5 +71,6 @@ Compile your program with `Build solution`, add a break point to your code, and 
 
 Congratulations, now you can compile and debug Rust.
 
-## Troubleshooting
+## Important for you to know
+* Note that mason installs the debugger for you. You don't need to install any system dependency.
 * If you find any issue while configuring DAP, run `:DapSetLogLevel trace` and `:DapShowLog` to find the reason.
