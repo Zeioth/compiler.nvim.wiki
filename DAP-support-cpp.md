@@ -44,4 +44,4 @@ dap.configurations.cpp = {
 ## How to check if everything works
 Compile your program with `Build solution`, add a break point to your code, and then run `DAP`. You will see something like this.
 
-![screenshot_2023-08-08_02-33-14_125206035](h![screenshot_2023-08-08_02-45-21_084814406](https://github.com/Zeioth/compiler.nvim/assets/3357792/2f6cf332-5843-4e52-bd8c-a7fb37f6af12)
+![screenshot_2023-08-08_02-49-29_370220856](https://github.com/Zeioth/compiler.nvim/assets/3357792/e4ff3548-2a8a-48b4-9eba-a8655b066764)
