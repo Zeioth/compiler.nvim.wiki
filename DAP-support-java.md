@@ -15,7 +15,7 @@ Please note that this section has nothing to do with [compiler.nvim](https://git
 --
 -- YOU MUST:
 -- * Install the system dependency 'jdtls' in your operative system.
--- * Set the right path of your  jdtls executable below in 'cmd'.
+-- * Set the right path of your jdtls executable below in 'cmd'.
 --
 -- IF STILL FAILS CHECK:
 -- * You have installed 'java-debug-adapter' on mason.
