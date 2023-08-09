@@ -3,7 +3,7 @@ Nothing special needs to be done for java.
 ## How to configure DAP for java
 Please note that this section has nothing to do with [compiler.nvim](https://github.com/Zeioth/compiler.nvim). I'm documenting this to make your life easier. To debug java with DAP you have to:
 
-* Install `java-debug-adapter` using Mason.
+* Install `java-debug-adapter` and `java-test` using Mason.
 * Install the system dependency `jdtls`.
 * Then inside the root directory of your nvim config directory you must create `/ftplugin/java.lua` and paste this
 
