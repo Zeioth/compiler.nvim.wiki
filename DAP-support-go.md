@@ -17,7 +17,7 @@ local dap = require("dap")
 -- * You have the system dependency 'dlv'.
 -- * You have initialized your module with 'go mod init module_name'.
 -- * You :cd your project before running DAP.
--- note that no mason package is required.
+-- note that no mason package or nvim plugin is required.
 dap.adapters.delve = {
   type = 'server',
   port = '${port}',
