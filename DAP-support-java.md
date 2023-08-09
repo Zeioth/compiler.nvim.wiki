@@ -20,8 +20,6 @@ Please note that this section has nothing to do with [compiler.nvim](https://git
 -- IF STILL FAILS CHECK:
 -- * You have installed 'java-debug-adapter' on mason.
 -- * The path of "bundles" if correct.
--- * Give enough time for jdtls to load your project, or you will see the alert:
---   "No configuration found for java"
 
 local config = {
     cmd = {'/usr/bin/jdtls'},
