@@ -11,4 +11,5 @@ Here you can find details about how do it for every language:
 * [python](https://github.com/Zeioth/compiler.nvim/wiki/DAP-support-python)
 * [lua](https://github.com/Zeioth/compiler.nvim/wiki/DAP-support-lua)
 * [rust](https://github.com/Zeioth/compiler.nvim/wiki/DAP-support-rust)
+* [go](https://github.com/Zeioth/compiler.nvim/wiki/DAP-support-go)
 * [shell](https://github.com/Zeioth/compiler.nvim/wiki/DAP-support-shell)
