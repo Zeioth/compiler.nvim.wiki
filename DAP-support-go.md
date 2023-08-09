@@ -3,9 +3,9 @@ Nothing special needs to be done for Go.
 ## How to setup DAP to debug with Go
 Please note that this section has nothing to do with [compiler.nvim](https://github.com/Zeioth/compiler.nvim). I'm documenting this to make your life easier. To debug Go with DAP you have to:
 
-* You have the system dependency 'dlv'.
-* You have initialized your project with 'go mod init module_name'.
-* You :cd your project before running DAP.
+* Have the system dependency `dlv`.
+* Have initialized your module with `go mod init module_name`.
+* `:cd` your project before running DAP.
 
 Here you have an example of how to configure DAP for go
 
@@ -15,7 +15,7 @@ local dap = require("dap")
 -- Go
 -- Requires:
 -- * You have the system dependency 'dlv'.
--- * You have initialized your project with 'go mod init module_name'.
+-- * You have initialized your module with 'go mod init module_name'.
 -- * You :cd your project before running DAP.
 -- note that no mason package is required.
 dap.adapters.delve = {
