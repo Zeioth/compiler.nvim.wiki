@@ -44,7 +44,7 @@ dap.configurations.go = {
 ```
 
 ## How to check if everything works
-You don't need to manually compile the program before calling `DAP`. `dlv` will do it automatically. Just run `:DapContinue` and you will see
+Just insert a breakpoint, run `:DapContinue` and you will see something like
 
 ![screenshot_2023-08-10_00-42-37_531868897](https://github.com/Zeioth/compiler.nvim/assets/3357792/f0c5c38d-79a4-463b-9a1d-c10afc7b02a7)
 
@@ -53,4 +53,5 @@ Congratulations, now you can compile and debug Go.
 ## Important for you to know
 * You don't need any mason package.
 * You don't need any plugin.
+* You don't need to manually compile the program before calling `DAP`. `dlv` will do it automatically for you. 
 * If you find any issue while configuring DAP, run `:DapSetLogLevel trace` and `:DapShowLog` to find the reason.
