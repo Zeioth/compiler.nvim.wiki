@@ -38,7 +38,5 @@ pkg install -y mingw-w64 dotnet-sdk mono openjdk-17 rust golang nasm nuitka pyin
 ```
 
 ### More info
-* If you are on Windows but don't want to use WSL, you will need to manually install the required compilers. However, it is advised against doing so as it can be unnecessarily tedious.
-
 * If you are on a Linux distro but it is not listed here, you can still use [compiler.nvim](https://github.com/Zeioth/compiler.nvim), but you will have to search for the package equivalents of your distro. An easy way to do this is to ask chatgpt or similar to convert the package names to your distro.
 
