@@ -20,9 +20,7 @@ Please note that this section has nothing to do with [compiler.nvim](https://git
 -- IF STILL FAILS CHECK:
 -- * You have installed 'java-debug-adapter' on mason.
 -- * The path of "bundles" if correct.
---
--- IF STILL FAILS CHECK:
--- * Give enough time for LSP to load 100%, or you will see the alert:
+-- * Give enough time for jdtls to load your project, or you will see the alert:
 --   "No configuration found for java"
 
 local config = {
