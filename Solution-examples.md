@@ -95,7 +95,7 @@ parameters="-L/my/project/dependencies -l:*.so"
 ```
 
 Please note that:
-* You are passing the dependencies directly to the compiler, so the parameter you need to pass will be different depending the compiler. You can check the compiler your current language use [here](https://github.com/Zeioth/Compiler.nvim/wiki/table-of-compilers).
+* You are passing the dependencies directly to the compiler, so the parameter you need to pass will be different depending the language. You can check the compiler your current language use [here](https://github.com/Zeioth/Compiler.nvim/wiki/table-of-compilers).
 * Dependencies will normally have the format `.so` or `.dll` and are treated in a different way than your normal program source files by the compiler.
 * Real world projects will often use a `building system` (cmake, cargo, maven...), or a dotnet project file like `.csproj` to manage dependencies. If that's the case, use it instead of [compiler.nvim](https://github.com/Zeioth/Compiler.nvim).
 
