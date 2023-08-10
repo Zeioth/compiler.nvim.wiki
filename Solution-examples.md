@@ -84,6 +84,18 @@ parameters="bash"
 ```
 As you can see, by passing `"bash"` we are deciding what interpreter is gonna run the script. If you don't specify it, it will use your default interpreter. For other interpreted languages like `lua`, `perl`, `ruby`... parameters will be passed directly to their default interpreter.
 
+## EXAMPLE 4 - Passing dependencies to the compiler (dll, .o...)
+We've already seen how one can pass parameters to the compiler. The same way, we can pass dependencies. In this example we are passing all C dependencies in the ./dependencies directory
+
+```
+[HELLO WORLD]
+entry_point="/path/to/my/entry_point_file/main.c"
+output="/path/where/the/program/will/be/written/hello_world"
+parameters="-L/my/project/dependencies -l:*.so"
+```
+
+Note this is only necessary for dependencies, and not for your normal program source files. Also note you are passing them directly to the compiler, so the parameter you need to pass will be different depending the compiler. You can check the compiler used by every language [here](https://github.com/Zeioth/Compiler.nvim/wiki/table-of-compilers).
+
 ## TIP - `Build solution` without creating a `.solution` file
 It is possible to build a solution without creating a `.solution` file.
 
