@@ -85,7 +85,7 @@ parameters="bash"
 As you can see, by passing `"bash"` we are deciding what interpreter is gonna run the script. If you don't specify it, it will use your default interpreter. For other interpreted languages like `lua`, `perl`, `ruby`... parameters will be passed directly to their default interpreter.
 
 ## EXAMPLE 4 - Passing dependencies
-We've already seen how to pass parameters to the compiler. The same way, you can pass dependencies. In this example we are passing all C dependencies in the ./dependencies directory
+In this example we are passing all C dependencies in the ./dependencies directory
 
 ```
 [HELLO WORLD]
