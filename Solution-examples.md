@@ -85,7 +85,7 @@ parameters="bash"
 As you can see, by passing `"bash"` we are deciding what interpreter is gonna run the script. If you don't specify it, it will use your default interpreter. For other interpreted languages like `lua`, `perl`, `ruby`... parameters will be passed directly to their default interpreter.
 
 ## EXAMPLE 4 - Passing dependencies
-We've already seen how one can pass parameters to the compiler. The same way, we can pass dependencies. In this example we are passing all C dependencies in the ./dependencies directory
+We've already seen how to pass parameters to the compiler. The same way, you can pass dependencies. In this example we are passing all C dependencies in the ./dependencies directory
 
 ```
 [HELLO WORLD]
@@ -95,9 +95,9 @@ parameters="-L/my/project/dependencies -l:*.so"
 ```
 
 Please note that:
-* You are passing the dependencies directly to the compiler, so the parameter you need to pass will be different depending the compiler. You can check the compiler used by every language [here](https://github.com/Zeioth/Compiler.nvim/wiki/table-of-compilers).
-* Dependencies normally have the format `.so` or `.dll` and are treated by the compiler in a different way than your normal program source files.
-* This feature is only useful for yourself to test small projects. Real world projects will normally use a `building system` (cmake, cargo, maven...), or a dotnet project file like `.csproj` to manage dependencies.
+* You are passing the dependencies directly to the compiler, so the parameter you need to pass will be different depending the compiler. You can check the compiler your current language use [here](https://github.com/Zeioth/Compiler.nvim/wiki/table-of-compilers).
+* Dependencies will normally have the format `.so` or `.dll` and are treated in a different way than your normal program source files by the compiler.
+* Real world projects will often use a `building system` (cmake, cargo, maven...), or a dotnet project file like `.csproj` to manage dependencies. If that's the case, use it instead of [compiler.nvim](https://github.com/Zeioth/Compiler.nvim).
 
 
 ## TIP - `Build solution` without creating a `.solution` file
