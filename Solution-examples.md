@@ -1,4 +1,4 @@
-In this section I'm gonna cover how to do use [compiler.nvim](https://github.com/Zeioth/Compiler.nvim) to create a solution. Using a solution you can define the `entry_point` and `output` of the program(s) of your project. You can optionally define the `parameters` to pass to the compiler, and an `executable` to run after the compilation ends.
+In this section I'm gonna cover how to do use [compiler.nvim](https://github.com/Zeioth/Compiler.nvim) to create a solution. Using a solution you can define the `entry_point` and `output` of the program(s) of your project. You can optionally define the `arguments` to pass to the compiler, and an `executable` to run after the compilation ends.
 
 ## BASICS - Crating a solution file
 Create a `.solution` file in your working directory by using this template:
@@ -7,7 +7,7 @@ Create a `.solution` file in your working directory by using this template:
 [HELLO WORLD]
 entry_point="/path/to/my/entry_point_file/main.c"
 output="/path/where/the/program/will/be/written/hello_world"
-parameters=""
+arguments=""
 
 [SOLUTION]
 executable="/program/to/execute/after/the/solution/has/compiled/this_is_my_program"
@@ -20,7 +20,7 @@ Where every [entry] represents a program to compile
 | [entry] | Anything inside the brackets will be ignored. Write anything you want to easily identify your program.  |
 | entry_point | Path of the file containint the entry point of the program.  | 
 | output | Path where the compiled program will be written. | 
-| parameters | Are optional parameters to pass to the compiler. If you don't need them you can delete this option or leave it as emtpy string if you want. | 
+| arguments | Are optional arguments to pass to the compiler. If you don't need them you can delete this option or leave it as emtpy string if you want. | 
 
 [SOLUTION] represents the executable to run after all programs in the solution have compiled. This section is optional and can be deleted safely.
 
@@ -32,17 +32,17 @@ Where every [entry] represents a program to compile
 Please, respect the syntax of the config file, as we intentionally do not parse errors in order to keep the compiler code simple.
 
 ## EXAMPLE 1 - Building more than one program
-Here we are doing the same, but our solution compile multiple programs in parallel. One of them passes parameters to the compiler. Also the solution won't be executed afterwards, as it doesn't include the special section `[SOLUTION]` to specify the `executable` (see previous section).
+Here we are doing the same, but our solution compile multiple programs in parallel. One of them passes arguments to the compiler. Also the solution won't be executed afterwards, as it doesn't include the special section `[SOLUTION]` to specify the `executable` (see previous section).
 ```
 [HELLO WORLD]
 entry_point="/path/to/my/entry_point_file/main.c"
 output="/path/where/the/program/will/be/written/hello_world"
-parameters="-Wall"
+arguments="-Wall"
 
 [HELLO CHURRO]
 entry_point="/path/to/my/entry_point_file/main2.c"
 output="/path/where/the/program/will/be/written/hello_world2"
-parameters="-Wall"
+arguments="-Wall"
 ```
 
 ## EXAMPLE 2 - Solution for an interpreted language
@@ -51,38 +51,38 @@ When creating a `.solution` file for an interpreted language like `shell`, `pyth
 ```
 [MY SCRIPT]
 entry_point="/path/to/my/entry_point_file/my_script.sh --some-argument=cool"
-parameters=""
+arguments=""
 
 [MY OTHER COOL SCRIPT]
 entry_point="/path/to/my/entry_point_file/other_script.sh --cookie box --output yummy"
-parameters=""
+arguments=""
 ```
 
-By doing this, it is possible to pass parameters to your scripts. Interpreted languages don't need to be compiled, so anything you pass to `entry_point` will be executed directly. So please `don't` include the `[SOLUTION]`, `executable`, or `output` keywords when creating a solution file for an interpreted language.
+By doing this, it is possible to pass arguments to your scripts. Interpreted languages don't need to be compiled, so anything you pass to `entry_point` will be executed directly. So please `don't` include the `[SOLUTION]`, `executable`, or `output` keywords when creating a solution file for an interpreted language.
 
 **Disclaimer:** Often, it will be more convenient for you to just run your script on the terminal. That's totally fine. Please use the tool that suits your personal needs better.
 
-## EXAMPLE 3 - Passing parameters
-This time we are gonna pass the parameter `-Wall` to the `c` compiler, and `--MyCoolParameter` to the executable of the solution when compiling our `[HELLO WORLD]` project.
+## EXAMPLE 3 - Passing arguments
+This time we are gonna pass the argument `-Wall` to the `c` compiler, and `--MyCoolArgument` to the executable of the solution when compiling our `[HELLO WORLD]` project.
 
 ```
 [HELLO WORLD]
 entry_point="/path/to/my/entry_point_file/main.c"
 output="/path/where/the/program/will/be/written/hello_world"
-parameters="-Wall"
+arguments="-Wall"
 
 [SOLUTION]
 executable="/program/to/execute/after/the/solution/has/compiled/this_is_my_program --MyCoolArgument=42"
 ```
 
-If you are on an interpreted language, you would do the same, but parameters are for the interpreter, and program parameters are passed directly to the entry point
+If you are on an interpreted language, you would do the same, but arguments are for the interpreter, and program arguments are passed directly to the entry point
 
 ```
 [MY SCRIPT]
 entry_point="/path/to/my/entry_point_file/my_script.sh --some-argument=cool"
-parameters="bash"
+arguments="bash"
 ```
-As you can see, by passing `"bash"` we are deciding what interpreter is gonna run the script. If you don't specify it, it will use your default interpreter. For other interpreted languages like `lua`, `perl`, `ruby`... parameters will be passed directly to their default interpreter.
+As you can see, by passing `"bash"` we are deciding what interpreter is gonna run the script. If you don't specify it, it will use your default interpreter. For other interpreted languages like `lua`, `perl`, `ruby`... arguments will be passed directly to their default interpreter.
 
 ## EXAMPLE 4 - Passing dependencies
 In this example we are passing all C dependencies in the ./dependencies directory
@@ -91,11 +91,11 @@ In this example we are passing all C dependencies in the ./dependencies director
 [HELLO WORLD]
 entry_point="/path/to/my/entry_point_file/main.c"
 output="/path/where/the/program/will/be/written/hello_world"
-parameters="-L/my/project/dependencies -l:*.so"
+arguments="-L/my/project/dependencies -l:*.so"
 ```
 
 Please note that:
-* You are passing the dependencies directly to the compiler, so the parameter you need to pass will be different depending the language. You can check the compiler your current language use [here](https://github.com/Zeioth/Compiler.nvim/wiki/table-of-compilers).
+* You are passing the dependencies directly to the compiler, so the argument you need to pass will be different depending the language. You can check the compiler your current language use [here](https://github.com/Zeioth/Compiler.nvim/wiki/table-of-compilers).
 * Dependencies will normally have the format `.so` or `.dll` and are treated in a different way than your normal program source files by the compiler.
 * Real world projects will often use a `building system` (cmake, cargo, maven...), or a dotnet project file like `.csproj` to manage dependencies. If that's the case, use it instead of [compiler.nvim](https://github.com/Zeioth/Compiler.nvim).
 
