@@ -53,5 +53,5 @@ Congratulations, now you can compile and debug Go.
 ## Important for you to know
 * You don't need any mason package.
 * You don't need any plugin.
-* You don't need to manually compile the program before calling `DAP`. `dlv` will do it automatically for you. 
+* You don't need to manually compile the program in debug mode before calling `DAP`. `dlv` do it automatically for you. 
 * If you find any issue while configuring DAP, run `:DapSetLogLevel trace` and `:DapShowLog` to find the reason.
