@@ -16,6 +16,6 @@ As you probably know, [compiler.nvim](https://github.com/Zeioth/compiler.nvim) i
 | shell | `sh` | `""` |
 | make | `make` | `""` |
 
-This information is important so you can pass your own arguments to the compiler using a `.solution` file if you decide to do so, instead of using the default ones.
+This information is important so you can pass your own arguments to the compiler using a `.solution` file if you decide to do so, instead of using the default arguments.
 
 If you want to use a different compiler, you can fork the project and edit your language in `/compiler/languages/` or creating a `Makefile`.
