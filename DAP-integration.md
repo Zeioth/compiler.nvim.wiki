@@ -3,8 +3,8 @@ By default [compiler.nvim](https://github.com/Zeioth/compiler.nvim) compile your
 But there are 3 important thing for you to know:
 
 * `Build & run`, and `Build` compile in debug mode by default.
-* But if you create a `.solution` file in your project, that will ovewrite the default compiler arguments with your own. So if you want to compile in debug mode in that scenario, you will have to manually pass the argument (as explained in every language section here).
-* If you want to compile in production mode, create a ".solution" file. This will overwrite the compiler `parameters` with your own values. For more details see [solution](https://github.com/Zeioth/Compiler.nvim/wiki/solution-examples).
+* But if you create a `.solution` file in your project, that will overwrite the default compiler arguments with your own. So if you want to compile in debug mode in that scenario, you will have to manually pass the argument (as explained in every language section here).
+* If you want to compile in production mode, create a `.solution` file. This will overwrite the compiler `parameters` with your own values. For more details see [solution](https://github.com/Zeioth/Compiler.nvim/wiki/solution-examples).
 
 
 Here you can find details about how configure DAP for every language:
