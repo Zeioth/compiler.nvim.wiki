@@ -1,4 +1,4 @@
-The default arguments we pass to the compiler of every language are `show warnings` and `compile in debug mode`, so you can [debug the resulting executable using DAP](https://github.com/Zeioth/Compiler.nvim/wiki/DAP-integration) if you want.
+The default arguments we pass to the compiler of every language are `show warnings` and `compile in debug mode`. We do this so you can [debug the resulting executable using DAP](https://github.com/Zeioth/Compiler.nvim/wiki/DAP-integration) if you want.
 
 | Language | Compiler | Default arguments we pass |
 |--|--|--|
