@@ -10,11 +10,9 @@ Welcome to the Compiler.nvim wiki!
 * [Solution examples](https://github.com/Zeioth/Compiler.nvim/wiki/solution-examples)
 * [Makefile examples](https://github.com/Zeioth/Compiler.nvim/wiki/makefile-examples)
 
-## Aditional info info
+## Aditional info
 
 * [Table of compilers](https://github.com/Zeioth/Compiler.nvim/wiki/table-of-compilers)
-* Commands used by every compiler (coming soon)
-* How to add/override languages (Coming soon)
 
 ## Integration with other plugins
 
