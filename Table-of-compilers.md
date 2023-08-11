@@ -10,11 +10,11 @@ Aditionally, the default arguments we pass to all languages are `show warnings` 
 | java | `javac` | `-Xlint:all` |
 | rust | `rustc` | `-D warnings -g` |
 | go | `go build` | `-a -gcflags='-N -l'` |
+| asm x86-64 | `nasm` to compile and `mingw-w64` to call the linker `ld` | `-g` |
 | python | `python` (interpreted), `nuitka` (machine code), `pyinstaller` (bytecode) | `""` (interpreted), `--warn-implicit-exceptions --warn-unusual-code` (machine code), `--log-level WARN --python-option W` (bytecode) |
 | ruby | `ruby` | `""` |
 | lua | `lua` | `""` |
 | perl | `perl` | `""` |
-| asm x86-64 | `nasm` to compile and `mingw-w64` to call the linker `ld` | `-g` |
 | shell | `sh` | `""` |
 | make | `make` | `""` |
 
