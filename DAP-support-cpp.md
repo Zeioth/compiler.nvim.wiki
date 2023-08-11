@@ -54,5 +54,6 @@ Compile your program with `Build solution`, add a break point to your code, and 
 ![screenshot_2023-08-08_02-49-29_370220856](https://github.com/Zeioth/compiler.nvim/assets/3357792/e4ff3548-2a8a-48b4-9eba-a8655b066764)
 
 ## Important for you to know
+* Passing `parameters` in a `.solution` file is not required anymore, as [Compiler.nvim](https://github.com/Zeioth/compiler.nvim) now passes the `-g` parameter to the C compiler (`g++`) to enable debug mode by default. But if you use a `.solution` in your project you will still have to do it manually, as doing that will overwrite the default compiler parameters.
 * Note that mason installs the debugger for you. You don't need to install any system dependency.
 * If you find any issue while configuring DAP, run `:DapSetLogLevel trace` and `:DapShowLog` to find the reason.
