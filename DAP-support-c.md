@@ -54,5 +54,5 @@ Compile your program with `Build solution`, add a break point to your code, and 
 ![screenshot_2023-08-08_02-45-21_084814406](https://github.com/Zeioth/compiler.nvim/assets/3357792/0bf3d722-5fdf-45d2-ae02-3444a2f78543)
 
 ## Important for you to know
-* Passing `parameters` in a `.solution` file is not required anymore, as [Compiler.nvim](https://github.com/Zeioth/compiler.nvim) now passes the `-g` parameter to the C compiler (`gcc`) by default. But if you use a .solution you will still have to do it manually, as doing that will ovewrite the default parameters.
+* Passing `parameters` in a `.solution` file is not required anymore, as [Compiler.nvim](https://github.com/Zeioth/compiler.nvim) now passes the `-g` parameter to the C compiler (`gcc`) by default to enable debug mode. But if you use a .solution you will still have to do it manually, as doing that will ovewrite the default parameters.
 * If you find any issue while configuring DAP, run `:DapSetLogLevel trace` and `:DapShowLog` to find the reason.
