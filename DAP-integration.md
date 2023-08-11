@@ -1,6 +1,4 @@
-By default [compiler.nvim](https://github.com/Zeioth/compiler.nvim) compile your programs in debug mode. You don't need to do anything special to debug them with `DAP`.
-
-But here you have additional details for every language:
+By default [compiler.nvim](https://github.com/Zeioth/compiler.nvim) compile your programs in debug mode. You don't need to do anything special to debug them with `DAP
 
 * [c](https://github.com/Zeioth/compiler.nvim/wiki/DAP-support-c)
 * [c++](https://github.com/Zeioth/compiler.nvim/wiki/DAP-support-cpp)
