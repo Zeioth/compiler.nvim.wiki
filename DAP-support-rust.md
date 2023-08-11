@@ -77,3 +77,4 @@ Congratulations, now you can compile and debug Rust.
 ## Important for you to know
 * Note that mason installs the debugger for you. You don't need to install any system dependency.
 * If you find any issue while configuring DAP, run `:DapSetLogLevel trace` and `:DapShowLog` to find the reason.
+* **Update 11/08/2023:** Passing `parameters` in a `.solution` file is not required anymore, as by default [Compiler.nvim](https://github.com/Zeioth/compiler.nvim) now passes the `-g` parameter to the rust compiler (`rustc`) to enable debug mode. But if you create a `.solution` file in your project you will still have to set the parameter manually, as that will overwrite the default compiler parameters with your own.
