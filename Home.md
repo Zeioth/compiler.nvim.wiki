@@ -13,6 +13,7 @@ Welcome to the Compiler.nvim wiki!
 ## Aditional info
 
 * [Table of compilers](https://github.com/Zeioth/Compiler.nvim/wiki/table-of-compilers)
+* [Table of default arguments](https://github.com/Zeioth/Compiler.nvim/wiki/table-of-default-arguments)
 
 ## Integration with other plugins
 
