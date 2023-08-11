@@ -1,6 +1,6 @@
 As you probably know, [compiler.nvim](https://github.com/Zeioth/compiler.nvim) is just a user interface that calls the right compiler depending the filetype of the buffer you are editing. This means you will need to have the actual compiler installed on your system to be able to compile. These are the compilers we use to compile every language.
 
-Aditionally, the default arguments we pass to all languages are just `show warnings` and `compile in debug mode`, so you can [debug the resulting executable using DAP](https://github.com/Zeioth/Compiler.nvim/wiki/DAP-integration) if you want.
+Aditionally, the default arguments we pass to all languages are `show warnings` and `compile in debug mode`, so you can [debug the resulting executable using DAP](https://github.com/Zeioth/Compiler.nvim/wiki/DAP-integration) if you want.
 
 | Language | Compiler | Default arguments |
 |--|--|--|
