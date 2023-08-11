@@ -2,7 +2,7 @@ As you probably know, [compiler.nvim](https://github.com/Zeioth/compiler.nvim) i
 
 Aditionally, the default arguments we pass to all languages are `show warnings` and `compile in debug mode`, so you can [debug the resulting executable using DAP](https://github.com/Zeioth/Compiler.nvim/wiki/DAP-integration) if you want.
 
-| Language | Compiler | Default arguments |
+| Language | Compiler | Default arguments we pass |
 |--|--|--|
 | c | `gcc` | `-Wall -g` |
 | c++ | `g++` | `-Wall -g` |
