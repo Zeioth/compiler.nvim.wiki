@@ -1,6 +1,6 @@
 As you probably know, [compiler.nvim](https://github.com/Zeioth/compiler.nvim) is just a user interface that calls the right compiler depending the filetype of the buffer you are editing. This means you will need to have the actual compiler installed on your system to be able to compile. These are the compilers we use to compile every language:
 
-| Language | Compiler | Default arguments |
+| Language | Compiler | Default arguments (show warnings + enable debug mode) |
 |--|--|--|
 | c | `gcc` | `-Wall -g` |
 | c++ | `g++` | `-Wall -g` |
@@ -19,6 +19,3 @@ As you probably know, [compiler.nvim](https://github.com/Zeioth/compiler.nvim) i
 This information is important so you can pass your own arguments to the compiler using a `.solution` file if you decide to do so, instead of using the default ones.
 
 If you want to use a different compiler, you can fork the project and edit your language in `/compiler/languages/` or creating a `Makefile`.
-
-# Important for you to know
-* The default arguments we use are just `show warnings` and `enable debug mode`, which is the behavior most users expect by default.
