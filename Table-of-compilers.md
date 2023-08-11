@@ -2,12 +2,12 @@ As you probably know, [compiler.nvim](https://github.com/Zeioth/compiler.nvim) i
 
 | Language | Compiler | Default arguments |
 |--|--|--|
-| c | `gcc` | -Wall -g |
-| c++ | `g++` | -Wall -g |
-| c# | `csc` | -warn:4 /debug |
-| java | `javac` | -Xlint:all |
-| rust | `rustc` | -D warnings -g |
-| go | `go build` | -a -gcflags='-N -l' |
+| c | `gcc` | `-Wall -g` |
+| c++ | `g++` | `-Wall -g` |
+| c# | `csc` | `-warn:4 /debug` |
+| java | `javac` | `-Xlint:all` |
+| rust | `rustc` | `-D warnings -g` |
+| go | `go build` | -a -gcflags='-N -l'` |
 | python | `python` (interpreted), `nuitka` (machine code), `pyinstaller` (bytecode) | `""` (interpreted), `--warn-implicit-exceptions --warn-unusual-code` (machine code), `--log-level WARN --python-option W` (bytecode) |
 | ruby | `ruby` | `""` |
 | lua | `lua` | `""` |
