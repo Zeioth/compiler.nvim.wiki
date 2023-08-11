@@ -6,7 +6,7 @@ This is only available if your project has a `.csproj` file. Compiling with the 
 For more info [read DAP wiki](https://github.com/mfussenegger/nvim-dap/wiki/Debug-Adapter-installation#dotnet).
 
 ## Alternative: For regular C# projects
-Create a `.solution` file in your working directory. Then pass the `-debug` parameter to the compiler like this
+Create a `.solution` file in your working directory. Then pass the `-debug` argument to the compiler like this
 
 ```
 [HELLO WORLD]
@@ -56,4 +56,4 @@ Congratulations, now you can compile and debug C#.
 ## Important for you to know
 * Note that mason installs the debugger for you. You don't need to install any system dependency.
 * If you find any issue while configuring DAP, run `:DapSetLogLevel trace` and `:DapShowLog` to find the reason.
-* **Update 11/08/2023:** Passing `arguments` in a `.solution` file is not required anymore, as by default [Compiler.nvim](https://github.com/Zeioth/compiler.nvim) now passes the `/debug` parameter to the C compiler (`csc`) to enable debug mode. But if you create a `.solution` file in your project you will still have to set the parameter manually, as that will overwrite the default compiler arguments with your own.
+* **Update 11/08/2023:** Passing `arguments` in a `.solution` file is not required anymore, as by default [Compiler.nvim](https://github.com/Zeioth/compiler.nvim) now passes the `/debug` argument to the C compiler (`csc`) to enable debug mode. But if you create a `.solution` file in your project you will still have to set the argument manually, as that will overwrite the default compiler arguments with your own.
