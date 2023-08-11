@@ -16,4 +16,4 @@ The default arguments we pass to the compiler of every language are `show warnin
 | shell | `sh` | `""` |
 | make | `make` | `""` |
 
-This information is important so you can pass your own arguments to the compiler using a `.solution` file if you decide to do so, instead of using the default arguments.
+This information is important so you can pass your own arguments to the compiler using a `.solution`. Doing so, you can use `arguments` to override them with your own, or omit that field to use the default ones.
