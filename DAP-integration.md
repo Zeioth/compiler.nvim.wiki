@@ -1,8 +1,13 @@
-By default [compiler.nvim](https://github.com/Zeioth/compiler.nvim) will compile your programs in debug mode, so you can use them  with `DAP`.
+By default [compiler.nvim](https://github.com/Zeioth/compiler.nvim) will compile your programs in debug mode. You don't need to do anything special to debug them with `DAP`.
 
-Alternatively, you can still compile in production mode if you want by creating a ".solution" file. This will overwrite the compiler `parameters` with your own values. For more details see [solution](https://github.com/Zeioth/Compiler.nvim/wiki/solution-examples).
+But there are 3 important thing for you to know:
 
-Here you can find details about how do it for every language:
+* `Build & run`, and `Build` compile in debug mode by default.
+* But if you create a `.solution` file in your project, that will ovewrite the default compiler arguments with your own. So if you want to compile in debug mode in that scenario, you will have to manually pass the argument (as explained in every language section here).
+* If you want to compile in production mode, create a ".solution" file. This will overwrite the compiler `parameters` with your own values. For more details see [solution](https://github.com/Zeioth/Compiler.nvim/wiki/solution-examples).
+
+
+Here you can find details about how configure DAP for every language:
 
 * [c](https://github.com/Zeioth/compiler.nvim/wiki/DAP-support-c)
 * [c++](https://github.com/Zeioth/compiler.nvim/wiki/DAP-support-cpp)
@@ -13,3 +18,5 @@ Here you can find details about how do it for every language:
 * [rust](https://github.com/Zeioth/compiler.nvim/wiki/DAP-support-rust)
 * [go](https://github.com/Zeioth/compiler.nvim/wiki/DAP-support-go)
 * [shell](https://github.com/Zeioth/compiler.nvim/wiki/DAP-support-shell)
+
+I recommend you to check the [DAP official docs](https://github.com/mfussenegger/nvim-dap/wiki/Debug-Adapter-installation) too.
