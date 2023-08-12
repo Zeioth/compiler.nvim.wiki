@@ -36,10 +36,8 @@ require('jdtls').start_or_attach(config)
 -- Give enough time for jdt to fully load the project, or it will fail with
 -- "No LSP client found"
 local timer = 2500
-local test = nil
 for i = 0, 12, 1 do
   vim.defer_fn(function() test = require('jdtls.dap').setup_dap_main_class_configs()
-    print(test)
     end, timer)
   timer = timer + 2500
 end
