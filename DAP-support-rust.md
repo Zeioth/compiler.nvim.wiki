@@ -5,9 +5,9 @@ Create a `.solution.toml` file in your working directory. Then pass the `-g` arg
 
 ```toml
 [HelloWorld]
-entry_point="/path/to/my/entry_point_file/main.rs"
-output="/path/where/the/program/will/be/written/hello_world"
-arguments="-g"
+entry_point = "/path/to/my/entry_point_file/main.rs"
+output = "/path/where/the/program/will/be/written/hello_world"
+arguments = "-g"
 ```
 
 That will tell the compiler to compile in debug mode.
