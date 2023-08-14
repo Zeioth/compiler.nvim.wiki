@@ -11,7 +11,7 @@ output = "/path/where/the/program/will/be/written/hello_world"
 arguments = ""
 
 [Solution]
-executable = "/program/to/execute/after/the/solution/has/compiled/this_is_my_program"
+executable = "/program/to/execute/after/the/solution/has/compiled/my_program"
 ```
 
 Where every [entry] represents a program to compile
@@ -73,7 +73,7 @@ output = "/path/where/the/program/will/be/written/hello_world"
 arguments = "-Wall"
 
 [Solution]
-executable = "/program/to/execute/after/the/solution/has/compiled/this_is_my_program --MyCoolArgument=42"
+executable = "/program/to/execute/after/the/solution/has/compiled/my_program --MyCoolArgument=42"
 ```
 
 If you are on an interpreted language, you would do the same, but arguments are for the interpreter, and program arguments are passed directly to the entry point
