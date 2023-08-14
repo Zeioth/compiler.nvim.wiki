@@ -1,7 +1,7 @@
 Nothing special needs to be done for lua.
 
-## How to configure DAP for python
-Please note that this section has nothing to do with [compiler.nvim](https://github.com/Zeioth/compiler.nvim). I'm documenting this to make your life easier. To debug python with DAP you have to:
+## How to configure DAP for lua
+Please note that this section has nothing to do with [compiler.nvim](https://github.com/Zeioth/compiler.nvim). I'm documenting this to make your life easier. To debug lua with DAP you have to:
 
 * Install the plugin `[one-small-step-for-vimkind](https://github.com/jbyuki/one-small-step-for-vimkind)` and add it as dependency of `DAP`.
 * That installs the adapter, so you don't need to do it through `mason dap`.
