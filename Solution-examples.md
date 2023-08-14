@@ -30,7 +30,7 @@ Where every [entry] represents a program to compile
 | [SOLUTION] | Anything inside the brackets will be ignored. But keeping the the default name [SOLUTION] is recommended. |
 | executable | Path to a program to execute after the compilation finishes. | 
 
-As you can see we use a more permissive version of `.toml` for our config files. Please, respect the syntax of the config file, as we intentionally do not parse errors in order to keep the compiler code simple.
+As you can see we use `.toml` for our config files. Please, respect the syntax of the config file, as we intentionally do not parse errors in order to keep the compiler code simple.
 
 ## EXAMPLE 1 - Building more than one program
 Here we are doing the same, but our solution compile multiple programs in parallel. One of them passes arguments to the compiler. Also the solution won't be executed afterwards, as it doesn't include the special section `[SOLUTION]` to specify the `executable` (see previous section).
