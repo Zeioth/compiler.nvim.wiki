@@ -4,13 +4,13 @@ In this section I'm gonna cover how to do use [compiler.nvim](https://github.com
 Create a `.solution` file in your working directory by using this template:
 
 ```toml
-[HELLO WORLD]
-entry_point="/path/to/my/entry_point_file/main.c"
-output="/path/where/the/program/will/be/written/hello_world"
-arguments=""
+[HelloWorld]
+entry_point = "/path/to/my/entry_point_file/main.c"
+output = "/path/where/the/program/will/be/written/hello_world"
+arguments = ""
 
-[SOLUTION]
-executable="/program/to/execute/after/the/solution/has/compiled/this_is_my_program"
+[Solution]
+executable = "/program/to/execute/after/the/solution/has/compiled/this_is_my_program"
 ```
 
 Where every [entry] represents a program to compile
@@ -34,12 +34,12 @@ Please, respect the syntax of the config file, as we intentionally do not parse 
 ## EXAMPLE 1 - Building more than one program
 Here we are doing the same, but our solution compile multiple programs in parallel. One of them passes arguments to the compiler. Also the solution won't be executed afterwards, as it doesn't include the special section `[SOLUTION]` to specify the `executable` (see previous section).
 ```toml
-[HELLO WORLD]
+[HelloWorld]
 entry_point="/path/to/my/entry_point_file/main.c"
 output="/path/where/the/program/will/be/written/hello_world"
 arguments="-Wall"
 
-[HELLO CHURRO]
+[HelloChurro]
 entry_point="/path/to/my/entry_point_file/main2.c"
 output="/path/where/the/program/will/be/written/hello_world2"
 arguments="-Wall"
@@ -49,11 +49,11 @@ arguments="-Wall"
 When creating a `.solution` file for an interpreted language like `shell`, `python`, `ruby`, `perl`, `javascript`, `lua`, do it this way:
 
 ```toml
-[MY SCRIPT]
+[MyScript]
 entry_point="/path/to/my/entry_point_file/my_script.sh --some-argument=cool"
 arguments=""
 
-[MY OTHER COOL SCRIPT]
+[MyOtherCoolScript]
 entry_point="/path/to/my/entry_point_file/other_script.sh --cookie box --output yummy"
 arguments=""
 ```
@@ -66,19 +66,19 @@ By doing this, it is possible to pass arguments to your scripts. Interpreted lan
 This time we are gonna pass the argument `-Wall` to the `c` compiler, and `--MyCoolArgument` to the executable of the solution when compiling our `[HELLO WORLD]` project.
 
 ```toml
-[HELLO WORLD]
+[HelloWorld]
 entry_point="/path/to/my/entry_point_file/main.c"
 output="/path/where/the/program/will/be/written/hello_world"
 arguments="-Wall"
 
-[SOLUTION]
+[Solution]
 executable="/program/to/execute/after/the/solution/has/compiled/this_is_my_program --MyCoolArgument=42"
 ```
 
 If you are on an interpreted language, you would do the same, but arguments are for the interpreter, and program arguments are passed directly to the entry point
 
 ```toml
-[MY SCRIPT]
+[MyScript]
 entry_point="/path/to/my/entry_point_file/my_script.sh --some-argument=cool"
 arguments="bash"
 ```
@@ -88,7 +88,7 @@ As you can see, by passing `"bash"` we are deciding what interpreter is gonna ru
 In this example we are passing all C dependencies in the ./dependencies directory
 
 ```toml
-[HELLO WORLD]
+[HelloWorld]
 entry_point="/path/to/my/entry_point_file/main.c"
 output="/path/where/the/program/will/be/written/hello_world"
 arguments="-L/my/project/dependencies -l:*.so"
