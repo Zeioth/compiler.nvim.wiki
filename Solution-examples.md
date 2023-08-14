@@ -35,14 +35,14 @@ Please, respect the syntax of the config file, as we intentionally do not parse 
 Here we are doing the same, but our solution compile multiple programs in parallel. One of them passes arguments to the compiler. Also the solution won't be executed afterwards, as it doesn't include the special section `[SOLUTION]` to specify the `executable` (see previous section).
 ```toml
 [HelloWorld]
-entry_point="/path/to/my/entry_point_file/main.c"
-output="/path/where/the/program/will/be/written/hello_world"
-arguments="-Wall"
+entry_point = "/path/to/my/entry_point_file/main.c"
+output = "/path/where/the/program/will/be/written/hello_world"
+arguments = "-Wall"
 
 [HelloChurro]
-entry_point="/path/to/my/entry_point_file/main2.c"
-output="/path/where/the/program/will/be/written/hello_world2"
-arguments="-Wall"
+entry_point = "/path/to/my/entry_point_file/main2.c"
+output = "/path/where/the/program/will/be/written/hello_world2"
+arguments = "-Wall"
 ```
 
 ## EXAMPLE 2 - Solution for an interpreted language
@@ -50,12 +50,12 @@ When creating a `.solution` file for an interpreted language like `shell`, `pyth
 
 ```toml
 [MyScript]
-entry_point="/path/to/my/entry_point_file/my_script.sh --some-argument=cool"
-arguments=""
+entry_point = "/path/to/my/entry_point_file/my_script.sh --some-argument=cool"
+arguments = ""
 
 [MyOtherCoolScript]
-entry_point="/path/to/my/entry_point_file/other_script.sh --cookie box --output yummy"
-arguments=""
+entry_point = "/path/to/my/entry_point_file/other_script.sh --cookie box --output yummy"
+arguments = ""
 ```
 
 By doing this, it is possible to pass arguments to your scripts. Interpreted languages don't need to be compiled, so anything you pass to `entry_point` will be executed directly. So please `don't` include the `[SOLUTION]`, `executable`, or `output` keywords when creating a solution file for an interpreted language.
@@ -67,20 +67,20 @@ This time we are gonna pass the argument `-Wall` to the `c` compiler, and `--MyC
 
 ```toml
 [HelloWorld]
-entry_point="/path/to/my/entry_point_file/main.c"
-output="/path/where/the/program/will/be/written/hello_world"
-arguments="-Wall"
+entry_point = "/path/to/my/entry_point_file/main.c"
+output = "/path/where/the/program/will/be/written/hello_world"
+arguments = "-Wall"
 
 [Solution]
-executable="/program/to/execute/after/the/solution/has/compiled/this_is_my_program --MyCoolArgument=42"
+executable = "/program/to/execute/after/the/solution/has/compiled/this_is_my_program --MyCoolArgument=42"
 ```
 
 If you are on an interpreted language, you would do the same, but arguments are for the interpreter, and program arguments are passed directly to the entry point
 
 ```toml
 [MyScript]
-entry_point="/path/to/my/entry_point_file/my_script.sh --some-argument=cool"
-arguments="bash"
+entry_point = "/path/to/my/entry_point_file/my_script.sh --some-argument=cool"
+arguments = "bash"
 ```
 As you can see, by passing `"bash"` we are deciding what interpreter is gonna run the script. If you don't specify it, it will use your default interpreter. For other interpreted languages like `lua`, `perl`, `ruby`... arguments will be passed directly to their default interpreter.
 
@@ -89,9 +89,9 @@ In this example we are passing all C dependencies in the ./dependencies director
 
 ```toml
 [HelloWorld]
-entry_point="/path/to/my/entry_point_file/main.c"
-output="/path/where/the/program/will/be/written/hello_world"
-arguments="-L/my/project/dependencies -l:*.so"
+entry_point = "/path/to/my/entry_point_file/main.c"
+output = "/path/where/the/program/will/be/written/hello_world"
+arguments = "-L/my/project/dependencies -l:*.so"
 ```
 
 Please note that:
