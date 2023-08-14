@@ -1,7 +1,7 @@
 In this section I'm gonna cover how to do use [compiler.nvim](https://github.com/Zeioth/Compiler.nvim) to create a solution. Using a solution you can define the `entry_point` and `output` of the program(s) of your project. You can optionally define the `arguments` to pass to the compiler, and an `executable` to run after the compilation ends.
 
 ## BASICS - Crating a solution file
-Create a `.solution` file in your working directory by using this template:
+Create a `.solution.toml` file in your working directory by using this template:
 
 ```toml
 # Optional comments
@@ -47,7 +47,7 @@ arguments = "-Wall"
 ```
 
 ## EXAMPLE 2 - Solution for an interpreted language
-When creating a `.solution` file for an interpreted language like `shell`, `python`, `ruby`, `perl`, `javascript`, `lua`, do it this way:
+When creating a `.solution.toml` file for an interpreted language like `shell`, `python`, `ruby`, `perl`, `javascript`, `lua`, do it this way:
 
 ```toml
 [MyScript]
@@ -101,11 +101,11 @@ Please note that:
 * Real world projects will often use a `building system` (cmake, cargo, maven...), or a dotnet project file like `.csproj` to manage dependencies. If that's the case, use it instead of [compiler.nvim](https://github.com/Zeioth/Compiler.nvim).
 
 
-## TIP - `Build solution` without creating a `.solution` file
-It is possible to build a solution without creating a `.solution` file.
+## TIP - `Build solution` without creating a `.solution.toml` file
+It is possible to build a solution without creating a `.solution.toml` file.
 
 [compiler.nvim](https://github.com/Zeioth/compiler.nvim) will search recursively on all folders under the current working directory for all the conventional entry point files with the same filetype as your current buffer. Then it will try to build all those entry point files.
 
-For example: Imagine you have a repo with 3 different C projects, and you select "Build solution" but you haven't created a `.solution` file. All the 3 projects will be built correctly anyway.
+For example: Imagine you have a repo with 3 different C projects, and you select "Build solution" but you haven't created a `.solution.toml` file. All the 3 projects will be built correctly anyway.
 
-This is super convenient, as it will save you having to setup anything. The limitation is it won't run any program, as [compiler.nvim](https://github.com/Zeioth/compiler.nvim) has no way to determine what's the main executable of your solution. To cover this case of use, create a `.solution` file.
+This is super convenient, as it will save you having to setup anything. The limitation is it won't run any program, as [compiler.nvim](https://github.com/Zeioth/compiler.nvim) has no way to determine what's the main executable of your solution. To cover this case of use, create a `.solution.toml` file.
