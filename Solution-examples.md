@@ -33,7 +33,7 @@ Please, respect the syntax of the config file, as we intentionally do not parse 
 
 ## EXAMPLE 1 - Building more than one program
 Here we are doing the same, but our solution compile multiple programs in parallel. One of them passes arguments to the compiler. Also the solution won't be executed afterwards, as it doesn't include the special section `[SOLUTION]` to specify the `executable` (see previous section).
-```
+```toml
 [HELLO WORLD]
 entry_point="/path/to/my/entry_point_file/main.c"
 output="/path/where/the/program/will/be/written/hello_world"
@@ -48,7 +48,7 @@ arguments="-Wall"
 ## EXAMPLE 2 - Solution for an interpreted language
 When creating a `.solution` file for an interpreted language like `shell`, `python`, `ruby`, `perl`, `javascript`, `lua`, do it this way:
 
-```
+```toml
 [MY SCRIPT]
 entry_point="/path/to/my/entry_point_file/my_script.sh --some-argument=cool"
 arguments=""
@@ -65,7 +65,7 @@ By doing this, it is possible to pass arguments to your scripts. Interpreted lan
 ## EXAMPLE 3 - Passing arguments
 This time we are gonna pass the argument `-Wall` to the `c` compiler, and `--MyCoolArgument` to the executable of the solution when compiling our `[HELLO WORLD]` project.
 
-```
+```toml
 [HELLO WORLD]
 entry_point="/path/to/my/entry_point_file/main.c"
 output="/path/where/the/program/will/be/written/hello_world"
@@ -77,7 +77,7 @@ executable="/program/to/execute/after/the/solution/has/compiled/this_is_my_progr
 
 If you are on an interpreted language, you would do the same, but arguments are for the interpreter, and program arguments are passed directly to the entry point
 
-```
+```toml
 [MY SCRIPT]
 entry_point="/path/to/my/entry_point_file/my_script.sh --some-argument=cool"
 arguments="bash"
@@ -87,7 +87,7 @@ As you can see, by passing `"bash"` we are deciding what interpreter is gonna ru
 ## EXAMPLE 4 - Passing dependencies
 In this example we are passing all C dependencies in the ./dependencies directory
 
-```
+```toml
 [HELLO WORLD]
 entry_point="/path/to/my/entry_point_file/main.c"
 output="/path/where/the/program/will/be/written/hello_world"
