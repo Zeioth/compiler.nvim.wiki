@@ -3,7 +3,7 @@ In this section I'm gonna cover how to do use [compiler.nvim](https://github.com
 ## BASICS - Crating a solution file
 Create a `.solution` file in your working directory by using this template:
 
-```
+```toml
 [HELLO WORLD]
 entry_point="/path/to/my/entry_point_file/main.c"
 output="/path/where/the/program/will/be/written/hello_world"
