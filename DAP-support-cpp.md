@@ -1,13 +1,13 @@
 In order to debug your programs, you have to compile them in debug mode as described next
 
 ## Compiling C++ in debug mode
-Create a `.solution` file in your working directory. Then pass the `-g` argument to the compiler like this
+Create a `.solution.toml` file in your working directory. Then pass the `-g` argument to the compiler like this
 
-```
-[HELLO WORLD]
-entry_point="/path/to/my/entry_point_file/main.cpp"
-output="/path/where/the/program/will/be/written/hello_world"
-arguments="-g"
+```toml
+[HelloWorld]
+entry_point = "/path/to/my/entry_point_file/main.cpp"
+output = "/path/where/the/program/will/be/written/hello_world"
+arguments = "-g"
 ```
 
 That will tell the compiler to compile in debug mode.
@@ -56,4 +56,4 @@ Compile your program with `Build solution`, add a break point to your code, and 
 ## Important for you to know
 * Note that mason installs the debugger for you. You don't need to install any system dependency.
 * If you find any issue while configuring DAP, run `:DapSetLogLevel trace` and `:DapShowLog` to find the reason.
-* **Update 11/08/2023:** Passing `arguments` in a `.solution` file is not required anymore, as by default [Compiler.nvim](https://github.com/Zeioth/compiler.nvim) now passes the `-g` argument to the C++ compiler (`g++`) to enable debug mode. But if you create a `.solution` file in your project you will still have to set the argument manually, as that will overwrite the default compiler arguments with your own.
+* **Update 11/08/2023:** Passing `arguments` in a `.solution.toml` file is not required anymore, as by default [Compiler.nvim](https://github.com/Zeioth/compiler.nvim) now passes the `-g` argument to the C++ compiler (`g++`) to enable debug mode. But if you create a `.solution.toml` file in your project you will still have to set the argument manually, as that will overwrite the default compiler arguments with your own.
