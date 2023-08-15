@@ -36,4 +36,4 @@ We do it by using the neovim command `:make other_command`. As this is not direc
 
 If you need to use a building system like `cmake` or `maven`, then you must run them from the terminal, or using another neovim plugin specifically designed for this purpose. Which at the moment of writing this lines, do not exist yet.
 
-**Update 15/08/2023:** We now support the building systems `dotnet` for `C#`, `cargo build` for `rust` and `go build` for `go`. This has been possible because these systems provide a deterministic way to run the executable they create, which is not the case for `cmake` and `maven`.
+**Update 15/08/2023:** We now support the building systems `dotnet build` for `C#`, `cargo build` for `rust` and `go build` for `go`. This has been possible because these systems provide a deterministic way to run the executable they create, which is not the case for `cmake` and `maven`.
