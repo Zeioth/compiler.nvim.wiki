@@ -18,3 +18,4 @@ Welcome to the Compiler.nvim wiki!
 ## Integration with other plugins
 
 * [DAP integration](https://github.com/Zeioth/Compiler.nvim/wiki/DAP-integration)
+* [LuaSnip](https://github.com/Zeioth/Compiler.nvim/wiki/DAP-integration)
