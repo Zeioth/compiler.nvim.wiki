@@ -78,3 +78,4 @@ Congratulations, now you can compile and debug Rust.
 * Note that mason installs the debugger for you. You don't need to install any system dependency.
 * If you find any issue while configuring DAP, run `:DapSetLogLevel trace` and `:DapShowLog` to find the reason.
 * **Update 11/08/2023:** Passing `arguments` in a `.solution.toml` file is not required anymore, as by default [Compiler.nvim](https://github.com/Zeioth/compiler.nvim) now passes the `-g` argument to the rust compiler (`rustc`) to enable debug mode. But if you create a `.solution.toml` file in your project you will still have to set the argument manually, as that will overwrite the default compiler arguments with your own.
+* **Update 15/08/20223:** We now allow building with cargo. To enable debug mode you must do it in your Cargo file [this way](https://stackoverflow.com/questions/38803760/how-to-get-a-release-build-with-debugging-information-when-using-cargo).
