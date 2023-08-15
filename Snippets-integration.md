@@ -1,4 +1,4 @@
-If you are using LuaSnip or any other snippets engine, you can install the snippets library [NormalSnippets](https://github.com/NormalNvim/NormalSnippets) to have auto completion when creating a `.solution.toml` file
+If you use [LuaSnip](https://github.com/L3MON4D3/LuaSnip) or any other engine, you can install the snippets library [NormalSnippets](https://github.com/NormalNvim/NormalSnippets) to have auto completion when creating a `.solution.toml` file
 
 ```lua
   -- Lazy package manager example:
