@@ -1,4 +1,4 @@
-In this section I'm gonna cover how to use [compiler.nvim](https://github.com/Zeioth/Compiler.nvim) `solution.toml` files. Using a solution you can define the `entry_point` and `output` of the program(s) of your project. You can optionally define the `arguments` to pass to the compiler, and an `executable` to run after the compilation ends.
+In this section I'm gonna cover how to use [compiler.nvim](https://github.com/Zeioth/Compiler.nvim) `.solution.toml` files. Using a solution you can define the `entry_point` and `output` of the program(s) of your project. You can optionally define the `arguments` to pass to the compiler, and an `executable` to run after the compilation ends.
 
 ## BASICS - Crating a solution file
 Create a `.solution.toml` file in your working directory by using this template:
