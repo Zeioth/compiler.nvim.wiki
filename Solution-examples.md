@@ -114,7 +114,7 @@ This is super convenient, as it will save you having to setup anything. The limi
 If you use `Build solution` on `C#` or `java`, by default the field `executable` will use the JIT virtual machine (`mono` or `java`) to run your program. But some times you might want to run something without the VM. You can do it like: 
 
 ```toml
-executable = " > /dev/null 2>&1; /path/to/my/program"
+executable = "> /dev/null 2>&1; /path/to/my/program"
 ```
 
 This only applies to `C#` and `java`: All other languages will always run `executable` directly on the terminal.
