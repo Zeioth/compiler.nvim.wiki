@@ -111,7 +111,7 @@ For example: Imagine you have a repo with 3 different C projects, and you select
 This is super convenient, as it will save you having to setup anything. The limitation is it won't run any program, as [compiler.nvim](https://github.com/Zeioth/compiler.nvim) has no way to determine what's the main executable of your solution. To cover this case of use, create a `.solution.toml` file.
 
 ## Border cases
-If you use `Build solution` on `C#` or `java`, by default the field `executable` will run using the JIT virtual machine of the language, (`mono` or `java`). But in some cases, you might want to run an external executable directly on the terminal without the virtual machine. If that's your case, you can do it like: 
+If you use `Build solution` on `C#` or `java`, by default the field `executable` will use the JIT virtual machine of the language, (`mono` or `java`) to run the executable. But some times, you might want to run an external executable directly on the terminal without the virtual machine. If that's your case, you can do it like: 
 
 ```toml
 executable = " > /dev/null 2>&1; /path/to/my/program"
