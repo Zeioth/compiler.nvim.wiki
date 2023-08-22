@@ -109,3 +109,12 @@ It is possible to build a solution without creating a `.solution.toml` file.
 For example: Imagine you have a repo with 3 different C projects, and you select "Build solution" but you haven't created a `.solution.toml` file. All the 3 projects will be built correctly anyway.
 
 This is super convenient, as it will save you having to setup anything. The limitation is it won't run any program, as [compiler.nvim](https://github.com/Zeioth/compiler.nvim) has no way to determine what's the main executable of your solution. To cover this case of use, create a `.solution.toml` file.
+
+## Border cases
+If you use `Build solution` on `C#` or `java`, the field `executable` will run using the JIT virtual machine of the language, (`mono` or `java`). But in some cases, you might want to run an external executable without using the virtual machine. You can do it like: 
+
+```toml
+executable = " > /dev/null 2>&1; /path/to/my/program"
+```
+
+Please Note this is only necessary for `C#` and `java`: All other languages will always run `executable` directly on the terminal.
