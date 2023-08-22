@@ -19,7 +19,7 @@ Where every [entry] represents a program to compile
 | option | Description |
 |--|--|
 | [entry] | Anything inside the brackets will be ignored. Write anything you want to easily identify your program.  |
-| entry_point | Path of the file containint the entry point of the program.  | 
+| entry_point | Path of the file containing the entry point of the program.  | 
 | output | Path where the compiled program will be written. | 
 | arguments | Are optional arguments to pass to the compiler. If you don't need them you can delete this option (to use the [default arguments](https://github.com/Zeioth/Compiler.nvim/wiki/table-of-default-arguments)) or leave it as emtpy string to use none. | 
 
