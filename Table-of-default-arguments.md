@@ -16,4 +16,4 @@ The default arguments we pass to the compiler of every language are `show warnin
 | shell | `sh` | `""` |
 | make | `make` | `""` |
 
-This information is important so you can pass your own arguments to the compiler using a `.solution.toml` file. 
+This information is important so you can pass your own arguments to the compiler using a `.solution.toml` file.
