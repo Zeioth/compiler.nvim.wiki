@@ -14,7 +14,7 @@ Please note that this section has nothing to do with [compiler.nvim](https://git
 ## How to check if everything works
 Compile your program with `Build dotnet`, add a break point to your code, and then run `DAP`. You will see something like this.
 
-![screenshot_2023-08-01_00-12-29_277199356](https://github.com/Zeioth/compiler.nvim/assets/3357792/19d50509-ad82-4f20-ae0d-327c51e1443c)
+![screenshot_2023-08-24_07-15-09_302654364](https://github.com/Zeioth/compiler.nvim/assets/3357792/9dfdca7f-c361-424a-95b5-9c0c05cc9d6f)
 
 Congratulations, now you can compile and debug F#.
 
