@@ -1,4 +1,4 @@
-You MUST have a `.fsproj` project file in your current working directory in order for the F# dotnet compiler to work correctly. The available options for the F# compiler are
+You MUST have a `.fsproj` project file in your current working directory in order for the F# compiler to work correctly. The available options for the F# compiler are
 
 ## Dotnet run this file on REPL
 This option will open the interactive F# REPL for the current file.
