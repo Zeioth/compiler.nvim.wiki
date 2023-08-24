@@ -6,7 +6,7 @@ This option will open the interactive F# REPL for the current file.
 ## Dotnet build and run
 Compile and run your the project `.fsproj` file on the terminal.
 
-## Dotnet run
+## Dotnet build
 Run the previously compiled F# program on the terminal.
 
 ## Considerations
