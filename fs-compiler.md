@@ -1,4 +1,4 @@
-You MUST have `.fsproj` in your current working directory in order for the F# compiler to work correctly. The available options for F# are
+You MUST have `.fsproj` in your current working directory in order for the F# dotnet compiler to work correctly. The available options for F# are
 
 ## Run this file (interpreted)
 This option will open the interactive F# REPL for the current file.
