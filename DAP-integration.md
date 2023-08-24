@@ -3,6 +3,7 @@ By default [compiler.nvim](https://github.com/Zeioth/compiler.nvim) compile your
 * [c](https://github.com/Zeioth/compiler.nvim/wiki/DAP-support-c)
 * [c++](https://github.com/Zeioth/compiler.nvim/wiki/DAP-support-cpp)
 * [c#](https://github.com/Zeioth/compiler.nvim/wiki/DAP-support-C%23)
+* [F#](https://github.com/Zeioth/compiler.nvim/wiki/DAP-support-fsharp)
 * [java](https://github.com/Zeioth/compiler.nvim/wiki/DAP-support-java)
 * [python](https://github.com/Zeioth/compiler.nvim/wiki/DAP-support-python)
 * [lua](https://github.com/Zeioth/compiler.nvim/wiki/DAP-support-lua)
