@@ -11,6 +11,7 @@ The default arguments we pass to the compiler of every language are `show warnin
 | rust | `rustc` | `-D warnings -g` |
 | go | `go build` | `-a -gcflags='-N -l'` |
 | asm x86-64 | `nasm` to compile and `mingw-w64` to call the linker `ld` | `-g` |
+| r | `Rscript` | `""` |
 | python | `python` (interpreted), `nuitka` (machine code), `pyinstaller` (bytecode) | `""` (interpreted), `--warn-implicit-exceptions --warn-unusual-code` (machine code), `--log-level WARN --python-option W` (bytecode) |
 | ruby | `ruby` | `""` |
 | lua | `lua` | `""` |
