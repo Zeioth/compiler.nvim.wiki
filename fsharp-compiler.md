@@ -1,8 +1,9 @@
 You MUST have a `.fsproj` project file in your current working directory in order for the F# compiler to work correctly. The available options for the F# compiler are
 
-* `Dotnet run this file on REPL`
+
 * `Dotnet build and run`
 * `Dotnet build`
+* `Dotnet run REPL`
 
 ![screenshot_2023-08-24_08-15-42_453035885](https://github.com/Zeioth/compiler.nvim/assets/3357792/b0d874a9-434e-409a-9c79-689214f96c35)
 
