@@ -3,11 +3,11 @@ You MUST have a `.fsproj` project file in your current working directory in orde
 
 * `Dotnet build and run`
 * `Dotnet build`
-* `Dotnet run REPL`
+* `Run REPL`
 
 ![screenshot_2023-08-24_08-15-42_453035885](https://github.com/Zeioth/compiler.nvim/assets/3357792/b0d874a9-434e-409a-9c79-689214f96c35)
 
-Example of using `Dotnet run this file on REPL`:
+Example of using `Run REPL`:
 
 ![screenshot_2023-08-24_08-23-00_656700441](https://github.com/Zeioth/compiler.nvim/assets/3357792/484aa9ab-9564-4837-9500-0a5be648374a)
 
