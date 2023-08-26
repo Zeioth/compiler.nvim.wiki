@@ -49,8 +49,10 @@ dap.configurations.dart = {
 Just insert a breakpoint, run `:DapContinue` and you will see something like
 
 ![screenshot_2023-08-26_11-36-48_831911888](https://github.com/Zeioth/compiler.nvim/assets/3357792/cb9d8d98-b489-4920-bc27-4682df899bf0)
-![screenshot_2023-08-26_11-07-34_089917097](https://github.com/Zeioth/compiler.nvim/assets/3357792/0228daf4-d8c7-4c8b-b373-bbc613c0b272)
+Example of debugging dart
 ![screenshot_2023-08-26_11-18-25_746930892](https://github.com/Zeioth/compiler.nvim/assets/3357792/f1f8bc84-2ce2-40c4-9805-0ff064f33ccb)
+Example of debugging flutter
+![screenshot_2023-08-26_11-07-34_089917097](https://github.com/Zeioth/compiler.nvim/assets/3357792/0228daf4-d8c7-4c8b-b373-bbc613c0b272)
 
 Congratulations, now you can compile and debug Dart/Flutter.
 
