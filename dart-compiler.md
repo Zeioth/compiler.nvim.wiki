@@ -7,8 +7,7 @@ The dart compiler and the flutter compiler are the same one.
 * Flutter can `Run program (flutter)`. This is the main option you are gonna use during development.
 * You can also `Build for linux (flutter)`, `Build for android (flutter)`, `Build for ios (flutter)`, and `Build for web (flutter)`.
 
-
-## How to compile flutter
+## Considerations when compiling flutter
 To be able to compile flutter you must
 
 * Initialize your application with `flutter create`
@@ -17,5 +16,5 @@ To be able to compile flutter you must
 
 Now you can run `Run program (flutter)`
 
-## Important to know
-Flutter won't allow you compiling for ios unless you use a evil corporation apple machine.
+## Considerations when targeting evil corp. apple
+Flutter won't allow you compiling for ios unless you use a evil corp. apple machine.
