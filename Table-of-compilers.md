@@ -12,11 +12,11 @@ As you probably know, [compiler.nvim](https://github.com/Zeioth/compiler.nvim) i
 | go | `go build` |
 | asm x86-64 | `nasm` to compile and `mingw-w64` to call the linker `ld` | `-g` |
 | r | `Rscript` |
-| python | `python` |
+| python | `python` (interpreted), `nuitka3` (machine code), `pyinstaller` (bytecode)|
 | ruby | `ruby` |
 | lua | `lua` |
 | perl | `perl` |
-| dart | `dart` |
+| dart | `dart` (`flutter`, for flutter) |.
 | shell | `sh` |
 | make | `make` |
 
