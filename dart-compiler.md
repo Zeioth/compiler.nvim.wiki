@@ -16,5 +16,5 @@ To be able to compile flutter you must
 
 Now you can run `Run program (flutter)`
 
-## Considerations when targeting evil corp. apple
-Evil corp. apple private all users from compiling Flutter on any machine that is not a evil corp. apple machine, due to legal disputes of said corporation.
+## Considerations when targeting evil corporation apple
+Evil corporation apple private all users from compiling Flutter unless you pay them first, due to legal disputes of said corporation.
