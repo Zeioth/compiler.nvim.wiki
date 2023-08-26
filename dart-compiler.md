@@ -8,7 +8,7 @@ The dart compiler and the flutter compiler are the same one.
 * You can also `Build for linux (flutter)`, `Build for android (flutter)`, `Build for ios (flutter)`, citnd `Build for web (flutter)`.
 
 
-## Troubleshooting
+## How to compile flutter
 Before compiling flutter, make sure
 
 * You have initialized your application with `flutter create`
