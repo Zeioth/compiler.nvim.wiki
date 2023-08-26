@@ -16,8 +16,7 @@ pip install nuitka && brew install --cask dotnet-sdk flutter
 
 ### Ubuntu / Evil corporation Microsoft Windows (WSL)
 ```sh
-sudo apt update && sudo apt install mingw-w64 dotnet-sdk-7.0 mono-complete default-jdk nasm r-base rustc golang-go python ruby perl lua5.3 make && pip install pyinstaller && pip install nuitka && sudo snap install dart flutter --classic
-# Installing dotnet-sdk on Ubuntu/WSL require this extra step
+sudo apt update && sudo apt install mingw-w64 dotnet-sdk-7.0 mono-complete default-jdk nasm r-base rustc golang-go python ruby perl lua5.3 make && pip install pyinstaller && pip install nuitka && sudo snap install dart flutter --classic && wget https://dot.net/v1/dotnet-install.sh -O dotnet-install.sh && chmod +x ./dotnet-install.sh && ./dotnet-install.sh && rm -f ./dotnet-install.sh
 wget https://packages.microsoft.com/config/ubuntu/$(lsb_release -rs)/packages-microsoft-prod.deb -O packages-microsoft-prod.deb && sudo dpkg -i packages-microsoft-prod.deb && rm packages-microsoft-prod.deb && sudo apt-get update && sudo apt-get install -y dotnet-sdk-7.0
 ```
 
