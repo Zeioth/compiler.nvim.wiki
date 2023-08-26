@@ -10,6 +10,7 @@ By default [compiler.nvim](https://github.com/Zeioth/compiler.nvim) compile your
 * [rust](https://github.com/Zeioth/compiler.nvim/wiki/DAP-support-rust)
 * [go](https://github.com/Zeioth/compiler.nvim/wiki/DAP-support-go)
 * [dart](https://github.com/Zeioth/compiler.nvim/wiki/DAP-support-dart)
+* [flutter](https://github.com/Zeioth/compiler.nvim/wiki/DAP-support-dart)
 * [shell](https://github.com/Zeioth/compiler.nvim/wiki/DAP-support-shell)
 
 It's also recommended checking the [DAP official docs](https://github.com/mfussenegger/nvim-dap/wiki/Debug-Adapter-installation).
