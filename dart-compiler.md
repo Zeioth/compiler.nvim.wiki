@@ -1,7 +1,7 @@
 [Compiler.nvim](https://github.com/Zeioth/compiler.nvim) uses the same adapter for Dart/Flutter.
 
 ## Dart
-`Dart` can be `interpreted` or `compiled`
+`Dart` can be `interpreted` or `compiled` to machine code.
 
 ## Flutter
 * Flutter can `Run program (flutter)`. This is the main option you are gonna use during development.
