@@ -4,7 +4,7 @@
 `Dart` can be `interpreted` or `compiled` to machine code.
 
 ## Flutter
-* Flutter can `Run program (flutter)`. This is the main option you are gonna use during development.
+* Flutter can `Run program (flutter)`. This is the main option you are gonna be using during development.
 * You can also `Build for linux (flutter)`, `Build for android (flutter)`, `Build for ios (flutter)`, and `Build for web (flutter)`.
 
 ![screenshot_2023-08-26_11-46-28_521334878](https://github.com/Zeioth/compiler.nvim/assets/3357792/90edae06-5d12-43ed-a79d-4d0e9b1b43b8)
