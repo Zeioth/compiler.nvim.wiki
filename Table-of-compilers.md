@@ -16,7 +16,7 @@ As you probably know, [compiler.nvim](https://github.com/Zeioth/compiler.nvim) i
 | ruby | `ruby` |
 | lua | `lua` |
 | perl | `perl` |
-| dart | `dart` (`flutter`, for flutter) |.
+| dart | `dart` or `flutter` |.
 | shell | `sh` |
 | make | `make` |
 
