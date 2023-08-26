@@ -35,7 +35,7 @@ sudo snap install dart flutter --classic
 ``` sh
 pkg install -y mingw-w64 dotnet-sdk mono openjdk-17 rust golang nasm r nuitka pyinstaller python ruby perl lua dart flutter make
 
-# Note: If a package is not available on the termux repos, you will have to install it manually (or ignore it, if you need it).
+# Note: If a package is not available on the termux repos, you will have to install it manually (or ignore it, if you need it).  This is likely too happen with flutter and dotnet.
 ```
 
 ### How can I check if I have all the dependencies?
