@@ -1,16 +1,19 @@
 [Compiler.nvim](https://github.com/Zeioth/compiler.nvim) uses the same adapter for Dart/Flutter.
 
 ## Dart
-`Dart` can be `interpreted` or `compiled`.
+`Dart` can be `interpreted` or `compiled`
 
 ## Flutter
 * Flutter can `Run program (flutter)`. This is the main option you are gonna use during development.
 * You can also `Build for linux (flutter)`, `Build for android (flutter)`, `Build for ios (flutter)`, and `Build for web (flutter)`.
 
+![screenshot_2023-08-26_11-46-28_521334878](https://github.com/Zeioth/compiler.nvim/assets/3357792/90edae06-5d12-43ed-a79d-4d0e9b1b43b8)
+
+
 ## Considerations when compiling flutter
 To be able to compile flutter you must
 
-* Initialize your application with `flutter create`
+* Initialize your application with `flutter create .`
 * Make sure you have `project_dir/pubspec.yaml`
 * Make sure your flutter code is inside `project_dir/lib/`
 
