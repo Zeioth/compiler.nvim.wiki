@@ -16,11 +16,5 @@ To be able to compile flutter you must
 
 Now you can run `Run program (flutter)`.
 
-## Where are the output files
-We follow Google conventions for Dart/Flutter project structure.
-
-* When you run build on flutter, the output files will be on `./build`.
-* When you compile dart, the output files will be on `./bin`.
-
 ## Considerations when targeting evil corporation apple
 Evil corporation apple private all users from compiling Flutter unless you pay them first, due to legal disputes of said corporation.
