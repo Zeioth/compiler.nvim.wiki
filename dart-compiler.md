@@ -17,4 +17,4 @@ To be able to compile flutter you must
 Now you can run `Run program (flutter)`
 
 ## Considerations when targeting evil corp. apple
-Flutter won't allow you compiling for ios unless you use a evil corp. apple machine due to legal disputes of said corporation.
+Evil corp. apple private all users from compiling Flutter on any machine that is not a evil corp. apple machine, due to legal disputes of said corporation.
