@@ -1,6 +1,6 @@
 Nothing special needs to be done for Dart/Flutter.
 
-## How to setup DAP to debug with Dart
+## How to setup DAP to debug with Dart/Flutter
 Please note that this section has nothing to do with [compiler.nvim](https://github.com/Zeioth/compiler.nvim). I'm documenting this to make your life easier. To debug Dart/Flutter with DAP you have to:
 
 * Install the mason package `dart-debug-adapter`.
