@@ -9,8 +9,9 @@ paru -Syu mingw-w64 dotnet dotnet-sdk mono jdk-openjdk rust go nasm r nuitka pyi
 
 ### Evil corporation Apple MacOS
 ```sh
-brew install mingw-w64 dotnet mono openjdk rust go nasm r pyinstaller python perl lua make &&
-pip install nuitka
+brew tap dart-lang/dart flutter/flutter homebrew/cask &&
+brew install mingw-w64 dotnet mono openjdk rust go nasm r pyinstaller python perl lua dart make &&
+pip install nuitka && brew install --cask dotnet-sdk flutter
 ```
 
 ### Ubuntu / Evil corporation Microsoft Windows (WSL)
