@@ -16,6 +16,7 @@ The default arguments we pass to the compiler of every language are `show warnin
 | ruby | `ruby` | `""` |
 | lua | `lua` | `""` |
 | perl | `perl` | `""` |
+| dart | `dart` | `""` |
 | shell | `sh` | `""` |
 | make | `make` | `""` |
 
