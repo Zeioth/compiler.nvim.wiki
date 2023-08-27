@@ -7,6 +7,7 @@ As you probably know, [compiler.nvim](https://github.com/Zeioth/compiler.nvim) i
 | c# | `csc` or `dotnet` |
 | f# | `dotnet` |
 | java | `javac` |
+| kotlin | `kotlinc` |
 | rust | `rustc` |
 | go | `go build` |
 | asm x86-64 | `nasm` to compile and `mingw-w64` to call the linker `ld` | `-g` |
