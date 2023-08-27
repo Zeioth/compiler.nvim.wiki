@@ -1,7 +1,7 @@
 ## Available options
 Here I explain what every option of the compiler does for Kotlin.
 
-| option | description | command it runs |
+| compiler option | description | command it runs |
 |--|--|--|
 | `Build and run program` | Generate a class per file in `./bin` and run `MainKt.class` | |
 | `Build program` | Generate a class per file in `./bin` | |
