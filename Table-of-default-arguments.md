@@ -8,6 +8,7 @@ The default arguments we pass to the compiler of every language are `show warnin
 | c# | `dotnet` | `""` |
 | f# | `dotnet` | `""` |
 | java | `javac` | `-Xlint:all` |
+| kotlin | `kotlinc` | `` |
 | rust | `rustc` | `-D warnings -g` |
 | go | `go build` | `-a -gcflags='-N -l'` |
 | asm x86-64 | `nasm` to compile and `mingw-w64` to call the linker `ld` | `-g` |
