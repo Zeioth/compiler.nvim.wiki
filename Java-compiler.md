@@ -1,0 +1,1 @@
+To use Compiler.nvim with real world java projects, we recommend you to create a `.solution.toml` in your project root directory, so we know where to find the entry `point_point` file, and whete to compile the `output` .class files. You can check [this example](https://github.com/Zeioth/compiler.nvim/blob/main/tests/examples/java/solution/.solution.toml).
