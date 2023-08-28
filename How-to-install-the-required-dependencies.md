@@ -4,22 +4,22 @@ If you are on Linux, MacOs, or Windows (WLS), you can install all the dependenci
 ### Arch linux
 ```sh
 # You can use any AUR helper
-paru -S mingw-w64 dotnet dotnet-sdk mono jdk-openjdk rust go nasm r nuitka pyinstaller python ruby perl lua dart flutter make
+paru -S mingw-w64 dotnet dotnet-sdk mono jdk-openjdk rust go nasm r nuitka pyinstaller python ruby perl lua dart flutter kotlin make
 ```
 
 ### Evil corporation Apple MacOS
 ```sh
-brew tap dart-lang/dart flutter/flutter homebrew/cask && brew install mingw-w64 dotnet mono openjdk rust go nasm r pyinstaller python perl lua dart make && pip install nuitka && brew install --cask dotnet-sdk flutter
+brew tap dart-lang/dart flutter/flutter homebrew/cask && brew install mingw-w64 dotnet mono openjdk rust go nasm r pyinstaller python perl lua dart kotlin make && pip install nuitka && brew install --cask dotnet-sdk flutter
 ```
 
 ### Ubuntu / Evil corporation Microsoft Windows (WSL)
 ```sh
-sudo apt update && sudo apt install mingw-w64 dotnet-sdk-7.0 mono-complete default-jdk nasm r-base rustc golang-go python ruby perl lua5.3 make && pip install pyinstaller && pip install nuitka && sudo snap install dart flutter --classic && wget https://dot.net/v1/dotnet-install.sh -O dotnet-install.sh && chmod +x ./dotnet-install.sh && ./dotnet-install.sh && rm -f ./dotnet-install.sh
+sudo apt update && sudo apt install mingw-w64 dotnet-sdk-7.0 mono-complete default-jdk nasm r-base rustc golang-go python ruby perl lua5.3 kotlin make && pip install pyinstaller && pip install nuitka && sudo snap install dart flutter --classic && wget https://dot.net/v1/dotnet-install.sh -O dotnet-install.sh && chmod +x ./dotnet-install.sh && ./dotnet-install.sh && rm -f ./dotnet-install.sh
 ```
 
 ### Termux (Android)
 ``` sh
-pkg install -y mingw-w64 dotnet-sdk mono openjdk-17 rust golang nasm r nuitka pyinstaller python ruby perl lua dart flutter make
+pkg install -y mingw-w64 dotnet-sdk mono openjdk-17 rust golang nasm r nuitka pyinstaller python ruby perl lua dart flutter kotlin make
 # Note: If a package is not available on the termux repos, you will have to install it manually (or ignore it, if you don't need it).  This is likely too happen with flutter and dotnet.
 ```
 
