@@ -1,7 +1,7 @@
 Nothing special needs to be done for kotlin.
 
 ## How to configure DAP for java
-Please note that this section has nothing to do with [compiler.nvim](https://github.com/Zeioth/compiler.nvim). I'm documenting this to make your life easier. To debug java with DAP you have to:
+Please note that this section has nothing to do with [compiler.nvim](https://github.com/Zeioth/compiler.nvim). I'm documenting this to make your life easier. To debug kotlin with DAP you have to:
 
 * Install `kotlin-debug-adapter` using Mason.
 * Setup DAP for kotlin.
