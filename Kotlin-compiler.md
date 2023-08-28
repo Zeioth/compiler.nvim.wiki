@@ -20,7 +20,7 @@ You can leverage `.solution.toml` to generate a APK and run it on a virtual mach
 `This section is currenly WIP`
 
 ## Working with Android Studio projects
-Android studio projects don't have a deterministic `entry_point` file. This means for real world projects you will have to create a `.solution.toml` file in your project root directory. Check [how to create a solution file](https://github.com/Zeioth/Compiler.nvim/wiki/solution-examples). You can find a example kotlin solution file [here](https://github.com/Zeioth/compiler.nvim/blob/main/tests/examples/kotlin/solution/.solution.toml). Adapt it to your project structure, `:cd` the root directory, and you will be able to run all compiler.nvim commands correctly.
+Android studio projects don't have a deterministic `entry_point` file. This means for real world projects you will have to create a `.solution.toml` file in your project root directory. Check [how to create a solution file](https://github.com/Zeioth/Compiler.nvim/wiki/solution-examples). You can find a example kotlin solution file [here](https://github.com/Zeioth/compiler.nvim/blob/main/tests/examples/kotlin/solution/.solution.toml). Modify the solution file as you need, `:cd` the root directory, and you will be able to run all compiler.nvim commands correctly.
 
 ## Working with Maven/Grapl packages
 Same as the former.
