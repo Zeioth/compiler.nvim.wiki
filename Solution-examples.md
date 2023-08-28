@@ -119,5 +119,5 @@ executable = "> /dev/null 2>&1; /path/to/my/program"
 
 This only applies to `C#` and `java`: All other languages will always run `executable` directly on the terminal.
 
-## Examples solution files for all languages
+## Example solution files for all languages
 You can find example `.solution.toml` files for every language [here](https://github.com/Zeioth/compiler.nvim/tree/main/tests/examples) under `<your_language>/solution/.solution.toml`.
