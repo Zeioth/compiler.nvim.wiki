@@ -18,3 +18,9 @@ Here I explain what every option of the compiler does for Kotlin.
 You can leverage `.solution.toml` to generate a APK and run it on a virtual machine when working with an Android Studio project.
 
 `This section is currenly WIP`
+
+## Working with Android Studio projects
+Android studio projects don't have a deterministic entry point. This mean for real world projects you will have to create a `.solution.toml` file in your project root directory. You can find a example [here](https://github.com/Zeioth/compiler.nvim/blob/main/tests/examples/kotlin/solution/.solution.toml)
+
+## Working with Maven/Grapl packages
+Same as the former.
