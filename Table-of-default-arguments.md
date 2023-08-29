@@ -6,6 +6,7 @@ The default arguments we pass to the compiler of every language are `show warnin
 | c++ | `g++` | `-Wall -g` |
 | c# | `csc` | `-warn:4 /debug` |
 | c# | `dotnet` | `""` |
+| visual basic dotnet | `dotnet` | `""` |
 | f# | `dotnet` | `""` |
 | java | `javac` | `-Xlint:all` |
 | kotlin | `kotlinc` | `""` |
