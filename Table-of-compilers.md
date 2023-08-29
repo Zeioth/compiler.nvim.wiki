@@ -5,6 +5,7 @@ As you probably know, [compiler.nvim](https://github.com/Zeioth/compiler.nvim) i
 | c | `gcc` |
 | c++ | `g++` |
 | c# | `csc` or `dotnet` |
+| visual basic dotnet | `dotnet` |
 | f# | `dotnet` |
 | java | `javac` |
 | kotlin | `kotlinc` |
