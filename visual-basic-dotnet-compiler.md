@@ -1,4 +1,4 @@
-You MUST have a `.vsproj` project file in your current working directory in order for the visual basic dotnet compiler to work correctly. The available options for the F# compiler are
+You MUST have a `.vsproj` project file in your current working directory in order for the visual basic dotnet compiler to work correctly. The available options for the visual basic dotnet compiler are
 
 
 * `Dotnet build and run`
