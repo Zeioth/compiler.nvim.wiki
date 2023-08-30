@@ -1,4 +1,4 @@
-You can install all the dependencies for [compiler.nvim](https://github.com/Zeioth/compiler.nvim) with the next commands.
+You can install all the dependencies for compiler.nvim with the next commands.
 
 - [arch](#arch-linux)
 - [macos](#evil-corporation-Apple-MacOS)
