@@ -11,6 +11,7 @@ As you probably know, [compiler.nvim](https://github.com/Zeioth/compiler.nvim) i
 | kotlin | `kotlinc` |
 | rust | `rustc` |
 | go | `go build` |
+| zig | `zig build run` and `zig build`|
 | asm x86-64 | `nasm` to compile and `mingw-w64` to call the linker `ld` | `-g` |
 | r | `Rscript` |
 | python | `python` (interpreted), `nuitka3` (machine code), `pyinstaller` (bytecode)|
