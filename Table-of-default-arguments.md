@@ -12,6 +12,7 @@ The default arguments we pass to the compiler of every language are `show warnin
 | kotlin | `kotlinc` | `""` |
 | rust | `rustc` | `-D warnings -g` |
 | go | `go build` | `-a -gcflags='-N -l'` |
+| zig | `zig` | Because zig uses its own building system, there is no way to pass compiler arguments to zig using compiler.nvim, for border cases use the terminal instead. |
 | asm x86-64 | `nasm` to compile and `mingw-w64` to call the linker `ld` | `-g` |
 | r | `Rscript` | `""` |
 | python | `python` (interpreted), `nuitka` (machine code), `pyinstaller` (bytecode) | `""` (interpreted), `--warn-implicit-exceptions --warn-unusual-code` (machine code), `--log-level WARN --python-option W` (bytecode) |
