@@ -1,4 +1,4 @@
-When coding Dart you will see options to compile both Dart and Flutter.
+While coding Dart you will see options to compile both Dart and Flutter.
 
 ## Dart
 `Dart` can be `interpreted` or `compiled` to machine code.
