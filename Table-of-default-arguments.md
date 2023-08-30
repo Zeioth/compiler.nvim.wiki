@@ -5,9 +5,10 @@ The default arguments we pass to the compiler of every language are `show warnin
 | c | `gcc` | `-Wall -g` |
 | c++ | `g++` | `-Wall -g` |
 | c# | `csc` | `-warn:4 /debug` |
-| c# | `dotnet` | `""` |
-| visual basic dotnet | `dotnet` | `""` |
-| f# | `dotnet` | `""` |
+| c# | `dotnet` | `""` for csc. Because dotnet requires you to use its own building system, there is no way to pass compiler arguments to dotnet using compiler.nvim: For border cases, use the terminal instead. |
+| f# | `dotnet` | Because dotnet requires you to use its own building system, there is no way to pass compiler arguments to dotnet using compiler.nvim: For border cases, use the terminal instead.  |
+| visual basic dotnet | `dotnet` | Because dotnet requires you to use its own building system, there is no way to pass compiler arguments to dotnet using compiler.nvim: For border cases, use the terminal instead. |
+| f# | `dotnet` | Because dotnet requires you to use its own building system, there is no way to pass compiler arguments to dotnet using compiler.nvim: For border cases, use the terminal instead. |
 | java | `javac` | `-Xlint:all` |
 | kotlin | `kotlinc` | `""` |
 | rust | `rustc` | `-D warnings -g` |
