@@ -17,7 +17,7 @@ arguments = "/debug"
 
 After compiling your program you will see the file `<your_exe_name>.pdb` beside your executable. This proves you are compiling in debug mode.
 
-## How to setup DAP to debug with C#
+## How to setup DAP to debug with non dotnet C#
 Please note that this section has nothing to do with [compiler.nvim](https://github.com/Zeioth/compiler.nvim). I'm documenting this to make your life easier. To debug C# with DAP you have to:
 
 * Install the package `netcoredbg` in your system
