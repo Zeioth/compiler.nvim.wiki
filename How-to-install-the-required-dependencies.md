@@ -1,5 +1,10 @@
-If you are on Linux, MacOs, or Windows (WLS), you can install all the dependencies for [compiler.nvim](https://github.com/Zeioth/compiler.nvim) with the next command.
+You can install all the dependencies for [compiler.nvim](https://github.com/Zeioth/compiler.nvim) with the next commands.
 
+- [arch](#arch-linux)
+- [macos](#evil-corporation-Apple-MacOS)
+- [ubuntu and windows](#ubuntu--evil-corporation-microsoft-windows-wsl)
+- [android](#termux-android)
+- [checking you did it well](#checking-all-is-ok)
 
 ### Arch linux
 ```sh
@@ -23,7 +28,7 @@ pkg install -y mingw-w64 dotnet-sdk mono openjdk-17 rust golang nasm r nuitka py
 # Note: If a package is not available on the termux repos, you will have to install it manually (or ignore it, if you don't need it).  This is likely too happen with flutter and dotnet.
 ```
 
-### How can I check if I have all the dependencies?
+### Checking you did it well
 
 ```lua
 :lua require("compiler") -- To ensure compiler.nvim is loaded
