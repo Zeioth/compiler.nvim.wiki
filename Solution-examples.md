@@ -28,7 +28,7 @@ Where every [entry] represents a program to compile
 | Option | Description |
 |--|--|
 | [SOLUTION] | Anything inside the brackets will be ignored. But keeping the the default name [SOLUTION] is recommended. |
-| executable | Path to a program to execute after the compilation finishes. It can be used multiple times. Any key containing the word "executable" will be detected. For example: `executable1` or `my_executable_one`. |
+| executable | Path to a program to execute after the compilation finishes. It can be used multiple times. Any key containing the word "executable" will be detected. For example: `executable1`, `executable2`... |
 
 Please, respect the syntax of the config file, as we intentionally do not parse errors in order to keep the compiler code simple.
 
