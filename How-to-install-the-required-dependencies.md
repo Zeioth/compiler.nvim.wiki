@@ -4,7 +4,7 @@ You can install all the dependencies for [compiler.nvim](https://github.com/Zeio
 - [macos](#evil-corporation-Apple-MacOS)
 - [ubuntu and windows](#ubuntu--evil-corporation-microsoft-windows-wsl)
 - [android](#termux-android)
-- [checking you did it well](#checking-all-is-ok)
+- [checking you did it well](#checking-you-did-it-well)
 
 ### Arch linux
 ```sh
