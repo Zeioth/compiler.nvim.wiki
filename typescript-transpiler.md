@@ -5,7 +5,7 @@ The typescript transpiler convert your code to javascript using `tsc` and then i
 # Considerations when using `build solution`
 
 * By using a `.solution.toml` file, you can pass custom arguments to `tsc` if you want. 
-* We don't recommend you having a `tsconfig.json` file in your working directory if you are gonna use the `build solution` option (it's redundant).
+* We don't recommend you to have a `tsconfig.json` file in your project directory if you are gonna use the `build solution` option (it's redundant).
 * But if you have to, make sure you set `arguments = ""`. The reason is the arguments defined in `.solution.toml` prevail over the ones defined in `tsconfig.json`.
 
 Aditionally, if you are gonna overwrite the default arguments, it is mandatory you set `--outDir`, or the transpiler will fail.
