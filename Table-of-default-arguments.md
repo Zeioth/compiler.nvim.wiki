@@ -22,7 +22,7 @@ The default arguments we pass to the compiler of every language are `show warnin
 | perl | `perl` | `""` |
 | dart | `dart`  or `flutter` | `""` |
 | dart | `dart`  or `flutter` | `""` |
-| typescript | `tsc` and `node` | `"--dirOut /dist"` |
+| typescript | `tsc` and `node` | `"--dirOut /dist"` (tsc) |
 | javascript | `node` | `""` |
 | shell | `sh` | `""` |
 | make | `make` | `""` |
