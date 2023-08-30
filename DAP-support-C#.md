@@ -12,7 +12,7 @@ Create a `.solution.toml` file in your working directory. Then pass the `-debug`
 [HelloWorld]
 entry_point = "/path/to/my/entry_point_file/main.cs"
 output = "/path/where/the/program/will/be/written/hello_world"
-arguments = "-debug"
+arguments = "/debug"
 ```
 
 After compiling your program you will see the file `<your_exe_name>.pdb` beside your executable. This proves you are compiling in debug mode.
@@ -56,4 +56,4 @@ Congratulations, now you can compile and debug C#.
 ## Important for you to know
 * Note that mason installs the debugger for you. You don't need to install any system dependency.
 * If you find any issue while configuring DAP, run `:DapSetLogLevel trace` and `:DapShowLog` to find the reason.
-* **Update 11/08/2023:** Passing `arguments` in a `.solution.toml` file is not required anymore, as by default [Compiler.nvim](https://github.com/Zeioth/compiler.nvim) now passes the `/debug` argument to the C compiler (`csc`) to enable debug mode. But if you create a `.solution.toml` file in your project you will still have to set the argument manually, as that will overwrite the default compiler arguments with your own.
+* **Update 11/08/2023:** Programs compile in debug mode by default now. But if you are defining your own `arguments` in the `.solution.toml` file of your project, you will still have to set the `/debug` argument manually, as defining your own arguments will overwrite the default ones.
