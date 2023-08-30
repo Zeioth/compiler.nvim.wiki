@@ -20,6 +20,8 @@ As you probably know, [compiler.nvim](https://github.com/Zeioth/compiler.nvim) i
 | perl | `perl` |
 | dart | `dart` or `flutter` |.
 | shell | `sh` |
+| typescript | `tsc` and `node` |
+| javascript | `node` |
 | make | `make` |
 
 If you want to use a different compiler, you can fork the project and edit your language in `/compiler/languages/` or creating a `Makefile`.
