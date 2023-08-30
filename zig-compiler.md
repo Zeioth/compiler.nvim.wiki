@@ -1,6 +1,6 @@
 It order to use [Compiler.nvim](https://github.com/Zeioth/compiler.nvim) with zig, you must initialize your project directory with `zig init-exe` or `zig init-lib`.
 
-![screenshot_2023-08-30_10-26-20_405237831](https://github.com/Zeioth/compiler.nvim/assets/3357792/070e1ba0-e616-4595-b697-f925794f7e74)
+![screenshot_2023-08-30_18-10-36_366772974](https://github.com/Zeioth/compiler.nvim/assets/3357792/f1c54dcb-97a5-4fb4-98cc-56871897438b)
 
 Then you will be able to use it
 
