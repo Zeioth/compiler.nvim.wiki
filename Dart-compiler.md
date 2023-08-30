@@ -1,4 +1,4 @@
-[Compiler.nvim](https://github.com/Zeioth/compiler.nvim) uses the same adapter for Dart/Flutter.
+When coding java you will see options to compile both Dart and Flutter.
 
 ## Dart
 `Dart` can be `interpreted` or `compiled` to machine code.
