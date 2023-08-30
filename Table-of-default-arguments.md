@@ -21,6 +21,9 @@ The default arguments we pass to the compiler of every language are `show warnin
 | lua | `lua` | `""` |
 | perl | `perl` | `""` |
 | dart | `dart`  or `flutter` | `""` |
+| dart | `dart`  or `flutter` | `""` |
+| typescript | `tsc` and `node` | `"--dirOut /dist"` |
+| javascript | `node` | `"--dirOut /dist"` |
 | shell | `sh` | `""` |
 | make | `make` | `""` |
 
