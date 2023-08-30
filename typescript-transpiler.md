@@ -1,4 +1,4 @@
-The typescript transpiler runs the command `tsc` to convert the files to javascript, and then it run the entry point using `node`. 
+The typescript transpiler convert your code to javascript using `tsc` and it run it with node. This can be used to develop standalone typescript applications (which doesn't mean you should, but some times it's useful).
 
 ![screenshot_2023-08-30_14-24-58_986996926](https://github.com/Zeioth/compiler.nvim/assets/3357792/547b0515-8ea5-41a8-b312-638a6ecbd9a6)
 
