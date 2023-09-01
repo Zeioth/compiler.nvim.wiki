@@ -29,7 +29,7 @@ other_command:
   <mycode>
 ```
 
-We do it by using the neovim command `:make other_command` as this is not directly supported by [compiler.nvim](https://github.com/Zeioth/compiler.nvim). You can also use the plugin [makeit.nvim](https://github.com/Zeioth/makeit.nvim/blob/main/README.md).
+We do it by using the neovim command `:make other_command` as this is not directly supported by [compiler.nvim](https://github.com/Zeioth/compiler.nvim). You can also use the plugin [makeit.nvim](https://github.com/Zeioth/makeit.nvim).
 
 ## Building systems support
 **Let me be clear**: [Compiler.nvim](https://github.com/Zeioth/compiler.nvim) do **NOT** support building systems.
