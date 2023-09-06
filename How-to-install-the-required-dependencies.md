@@ -24,9 +24,9 @@ sudo apt update && sudo apt install mingw-w64 dotnet-sdk-7.0 mono-complete defau
 
 ### Termux (Android)
 ``` sh
-pkg install -y mingw-w64 dotnet-sdk mono openjdk-17 rust golang nasm r nuitka pyinstaller python ruby perl lua dart flutter kotlin make
-# Note: If a package is not available on the termux repos, you will have to install it manually (or ignore it, if you don't need it).  This is likely too happen with flutter and dotnet.
+pkg install -y clang binutils openjdk-17 rust golang nasm python ruby perl lua53 dart kotlin make mono && pip install nuitka pyinstaller
 ```
+You will have to manually install flutter, r, and dotnet as there is currently no termux package for them.
 
 ### Checking you did it well
 
