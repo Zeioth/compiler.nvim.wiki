@@ -14,3 +14,4 @@ Example of using `Run REPL`:
 ## Considerations
 * `Mix run` require you to `:cd` your elixir project root dir before using it.
 * `Run this file` can only run single file scripts and it can't resolve dependencies. But you don't need to create a mix project to use it. So use it as scratchpad along with `Run REPL`.
+* Don't hesitate to use the terminal to use the other mix commands when you need them.
