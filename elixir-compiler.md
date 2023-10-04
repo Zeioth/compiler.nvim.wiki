@@ -12,6 +12,6 @@ Example of using `Run REPL`
 ![screenshot_2023-10-04_19-27-28_744174013](https://github.com/Zeioth/compiler.nvim/assets/3357792/4b6f4463-5adb-414b-9a7d-56be9f16cfec)
 
 ## Considerations
-* `Mix run` require you to `:cd` your root dir before using it.
+* `Mix run` require you to `:cd` your proj root dir before using it.
 * `Run this file` does `elixir -r current_file`. You don't need to initialize a mix project to use this option. So use it as playground along with `Run REPL`.
 * Don't hesitate to open the terminal and run the other available mix commands if you need them.
