@@ -7,6 +7,7 @@ The default arguments we pass to the compiler of every language are `show warnin
 | c++ | `g++` | `-Wall -g` |
 | c# | `csc` or `dotnet` | `-warn:4 /debug` for csc. For dotnet it requires you to use its own building system, there is no way to pass compiler arguments to dotnet using compiler.nvim: For border cases, use the terminal instead. |
 | dart | `dart`  or `flutter` | `""` |
+| elixir | `elixir` or `mix` | `""` |
 | f# | `dotnet` | Because dotnet requires you to use its own building system, there is no way to pass compiler arguments to dotnet using compiler.nvim: For border cases, use the terminal instead.  |
 | go | `go build` | `-a -gcflags='-N -l'` |
 | java | `javac` | `-Xlint:all` |
