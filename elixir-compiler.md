@@ -14,4 +14,4 @@ Example of using `Run REPL`
 ## Considerations
 * `Mix run` require you to `:cd` your elixir project root dir before using it.
 * `Run this file` does `elixir -r current_file`. You don't need to initialize a mix project to use this option. So use it as playground along with `Run REPL`.
-* Don't hesitate to open the terminal and run the other available mix commands if you need them. Elixir is a quite flexible language.
+* Don't hesitate to open the terminal and run the other available mix commands if you need them.
