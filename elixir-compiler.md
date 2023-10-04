@@ -1,4 +1,4 @@
-It order to use [Compiler.nvim](https://github.com/Zeioth/compiler.nvim) with elixir, you must initialize your project directory with `mix my-proj-name`.
+It order to use [Compiler.nvim](https://github.com/Zeioth/compiler.nvim) with elixir, you must initialize your project directory with `mix proj-name`.
 
 
 ![screenshot_2023-10-04_19-22-38_175228509](https://github.com/Zeioth/compiler.nvim/assets/3357792/585c7c96-c378-449c-91df-f7492840be83)
