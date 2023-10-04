@@ -7,7 +7,7 @@ Please note that this section has nothing to do with [compiler.nvim](https://git
 * `:cd` your project root before running DAP. 
 * Note that on elixir projects, your program code is in `./lib`, a dir above that you have the project root.
 
-Here you have an example of how to configure DAP for Dart/Flutter
+Here you have an example of how to configure DAP for elixir
 
 ```lua
 local dap = require("dap")
