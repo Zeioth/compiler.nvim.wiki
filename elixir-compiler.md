@@ -5,7 +5,7 @@ It order to use [Compiler.nvim](https://github.com/Zeioth/compiler.nvim) with el
 
 Then you will be able to use it
 
-![screenshot_2023-10-04_19-31-16_886148270](https://github.com/Zeioth/compiler.nvim/assets/3357792/40626278-e478-4127-88a9-defc9df927f4)
+![screenshot_2023-10-04_19-43-23_014772045](https://github.com/Zeioth/compiler.nvim/assets/3357792/58a86839-b4d5-4a98-9ce6-60e4f98fccf2)
 
 Example of using `Run REPL`:
 
