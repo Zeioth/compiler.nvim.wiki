@@ -12,5 +12,5 @@ Example of using `Run REPL`:
 ![screenshot_2023-10-04_19-27-28_744174013](https://github.com/Zeioth/compiler.nvim/assets/3357792/4b6f4463-5adb-414b-9a7d-56be9f16cfec)
 
 ## Considerations
-* `Mix run` require you to `:cd` the directory of your elixir project before first.
-* `Run this file` can only run single file scripts. It can't resolve dependencies. But it don't require creating a mix project.
+* `Mix run` require you to `:cd` your elixir project root dir before using it.
+* `Run this file` can only run single file scripts and it can't resolve dependencies. But you don't need to create a mix project to use it.
