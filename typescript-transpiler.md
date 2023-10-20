@@ -1,4 +1,4 @@
-The typescript transpiler can be used to run Node programs.
+The Typescript transpiler can be used to run Node programs.
 
 ![screenshot_2023-10-21_00-42-32_222255525](https://github.com/Zeioth/compiler.nvim/assets/3357792/8ed0e513-9c69-4562-80be-65297955b3e2)
 
