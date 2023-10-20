@@ -9,22 +9,22 @@ You can install all the dependencies with the next commands.
 ### Arch linux
 ```sh
 # You can use any AUR helper
-paru -S mingw-w64 dotnet dotnet-sdk mono jdk-openjdk rust go nasm r nuitka pyinstaller python ruby perl lua dart flutter kotlin elixir make
+paru -S mingw-w64 dotnet dotnet-sdk mono jdk-openjdk rust go nasm r nuitka pyinstaller python ruby perl lua dart flutter kotlin elixir npm nodejs typescript make
 ```
 
 ### Evil corporation Apple MacOS
 ```sh
-brew tap dart-lang/dart flutter/flutter homebrew/cask && brew install mingw-w64 dotnet mono openjdk rust go nasm r pyinstaller python perl lua dart kotlin elixir make && pip install nuitka && brew install --cask dotnet-sdk flutter
+brew tap dart-lang/dart flutter/flutter homebrew/cask && brew install mingw-w64 dotnet mono openjdk rust go nasm r pyinstaller python perl lua dart kotlin elixir node typescript make && pip install nuitka && brew install --cask dotnet-sdk flutter
 ```
 
 ### Ubuntu / Evil corporation Microsoft Windows (WSL)
 ```sh
-sudo apt update && sudo apt install mingw-w64 dotnet-sdk-7.0 mono-complete default-jdk nasm r-base rustc golang-go python ruby perl lua5.3 kotlin elixir make && pip install pyinstaller && pip install nuitka && sudo snap install dart flutter --classic && wget https://dot.net/v1/dotnet-install.sh -O dotnet-install.sh && chmod +x ./dotnet-install.sh && ./dotnet-install.sh && rm -f ./dotnet-install.sh
+sudo apt update && sudo apt install mingw-w64 dotnet-sdk-7.0 mono-complete default-jdk nasm r-base rustc golang-go python ruby perl lua5.3 kotlin elixir nodejs npm make && sudo npm install -g typescript && pip install pyinstaller && pip install nuitka && sudo snap install dart flutter --classic && wget https://dot.net/v1/dotnet-install.sh -O dotnet-install.sh && chmod +x ./dotnet-install.sh && ./dotnet-install.sh && rm -f ./dotnet-install.sh
 ```
 
 ### Termux (Android)
 ``` sh
-pkg install -y clang binutils openjdk-17 rust golang nasm python ruby perl lua53 dart kotlin make elixir mono && pip install nuitka pyinstaller
+pkg install -y clang binutils openjdk-17 rust golang nasm python ruby perl lua53 dart kotlin make elixir nodejs mono && npm install -g typescript && pip install nuitka pyinstaller
 ```
 You will have to manually install flutter, r, and dotnet as there is currently no termux package for them.
 
