@@ -1,9 +1,11 @@
-The typescript transpiler convert your code to javascript using `tsc` and then it run it with `node`. This can be used to develop standalone typescript applications (which doesn't mean you should, but some times it's useful).
+The typescript compiler can be used to run Node programs.
 
-![screenshot_2023-08-30_14-24-58_986996926](https://github.com/Zeioth/compiler.nvim/assets/3357792/547b0515-8ea5-41a8-b312-638a6ecbd9a6)
+![screenshot_2023-10-21_00-42-32_222255525](https://github.com/Zeioth/compiler.nvim/assets/3357792/8ed0e513-9c69-4562-80be-65297955b3e2)
 
-## Considerations when using `build solution`
-By using a `.solution.toml` file, you can pass custom arguments to `tsc` if you want. But if you are already using a `tsconfig.json` to pass the arguments to `tsc`, make sure you set `arguments = ""` in your `.solution.toml` file because the arguments will prevail over anything you set on the `tsconfig.json` file.
+## Troubleshooting
+You must follow the conventions from node projects. This mean having the next files on your working directory
 
-## Other considerations
-Defining `output` on `.solution.toml` is not normally necessary on interpreted languages to be able to use `Build solution`, but typescript is special in that sense, because it requires to be transpiled. So it is necessary on this case: [You can find a example here](https://github.com/Zeioth/compiler.nvim/blob/main/tests/examples/typescript/solution/.solution.toml).
+* `tsconfig.json` Here you specify the Node version and ECMA version of the code you want to compile.
+* `package.json`: This file is necessary to run `NPM install` and `NPM start`.
+
+You can find examples of both [here](https://github.com/Zeioth/compiler.nvim/blob/main/tests/examples/typescript/npm/tsconfig.json) and [here](https://github.com/Zeioth/compiler.nvim/blob/main/tests/examples/typescript/npm/package.json).
