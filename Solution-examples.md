@@ -4,7 +4,6 @@ In this section I'm gonna cover how to use [compiler.nvim](https://github.com/Ze
 Create a `.solution.toml` file in your working directory by using this template:
 
 ```toml
-# Optional comments
 [HelloWorld]
 entry_point = "/path/to/my/entry_point_file/main.c"
 output = "/path/where/the/program/will/be/written/hello_world"
@@ -35,6 +34,7 @@ Please, respect the syntax of the config file, as we intentionally do not parse 
 ## EXAMPLE 1 - Building more than one program
 Here we are doing the same, but our solution compile multiple programs in parallel. One of them passes arguments to the compiler. Also the solution won't be executed afterwards, as it doesn't include the special section `[SOLUTION]` to specify the `executable` (see previous section).
 ```toml
+# Optional comments
 [HelloWorld]
 entry_point = "/path/to/my/entry_point_file/main.c"
 output = "/path/where/the/program/will/be/written/hello_world"
