@@ -13,7 +13,8 @@ When you open the compiler you will see the option to run it
 
 
 And this is the result
-![screenshot_2023-06-20_18-27-21_842079606](https://github.com/Zeioth/Compiler.nvim/assets/3357792/c6f44f36-f3bf-485a-b493-9ecb2a7d9f4e)
+![screenshot_2023-10-30_21-45-14_720764086](https://github.com/Zeioth/compiler.nvim/assets/3357792/aaa7ca17-bc3f-4cce-a507-f4580dc06b0f)
+
 
 In the same way you can run hello world, you can execute any command necessary to build your program.
 
