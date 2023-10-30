@@ -9,12 +9,10 @@ hello:
   echo "Hello, World"
 ```
 When you open the compiler you will see the option to run it
-![screenshot_2023-10-30_21-02-23_535709798](https://github.com/Zeioth/compiler.nvim/assets/3357792/ca9bbbc8-2d15-4558-af1c-8c36b48e775d)
-
+![screenshot_2023-10-31_00-55-16_370533289](https://github.com/Zeioth/compiler.nvim/assets/3357792/5c631e0d-3e2a-4282-9791-9d1313f29fa4)
 
 And this is the result
-![screenshot_2023-10-30_21-45-14_720764086](https://github.com/Zeioth/compiler.nvim/assets/3357792/aaa7ca17-bc3f-4cce-a507-f4580dc06b0f)
-
+![screenshot_2023-10-31_00-55-22_742539119](https://github.com/Zeioth/compiler.nvim/assets/3357792/d5e9faad-579a-44e7-9054-6188f58dc2a1)
 
 In the same way you can run hello world, you can execute any command necessary to build your program.
 
