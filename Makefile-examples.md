@@ -21,4 +21,5 @@ In the same way you can run hello world, you can execute any command necessary t
 ## Support for other build automation tools
 In the same way, if you have any of the next files in your current working directory, they will be displayed in [Compiler.nvim](https://github.com/Zeioth/compiler.nvim):
 
-> This feature is currently work in progress, please come back later.
+* `Makefile`
+* `CmakeLists.txt`
