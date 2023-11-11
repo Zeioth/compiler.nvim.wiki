@@ -1,4 +1,4 @@
-When [compiler.nvim](https://github.com/Zeioth/Compiler.nvim) detects a `Makefile` in your current working directory, its options will be listed. You can test it with this example.
+When [compiler.nvim](https://github.com/Zeioth/Compiler.nvim) detects a `Makefile` in the current working directory, Telescope will be populated with all its entries.
 
 ## Hello world
 Create a Makefile in your working directory and copy/paste this:
