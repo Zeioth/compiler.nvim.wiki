@@ -1,4 +1,4 @@
-In this section I'm gonna cover how to do use [compiler.nvim](https://github.com/Zeioth/Compiler.nvim) to run custom commands.
+When [compiler.nvim](https://github.com/Zeioth/Compiler.nvim) detects a `Makefile` in your current directory, its options will be listed. You can test it with this example.
 
 ## Hello world
 Create a Makefile in your working directory and copy/paste this:
