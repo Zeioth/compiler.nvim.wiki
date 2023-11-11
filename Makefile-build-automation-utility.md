@@ -15,8 +15,3 @@ And this is the result
 ![screenshot_2023-10-31_00-55-22_742539119](https://github.com/Zeioth/compiler.nvim/assets/3357792/d5e9faad-579a-44e7-9054-6188f58dc2a1)
 
 In the same way you can run hello world, you can execute any command necessary to build your program.
-
-## Supported build automation tools
-If you have any of the next files in your current working directory, they will be displayed in [Compiler.nvim](https://github.com/Zeioth/compiler.nvim):
-
-* `./Makefile`, `./CmakeLists.txt`
