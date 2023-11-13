@@ -37,9 +37,9 @@ In the same way you can run hello world, you can execute any command necessary t
 
 | global | defaut value |
 |--|--|
+| `CMAKE_CLEAN_FIRST` | false |
 | `CMAKE_BUILD_DIR` | ./build |
 | `CMAKE_BUILD_TYPE` | "" |
-| `CMAKE_CLEAN_FIRST` | false |
 
 Example:
 > let g:CMAKE_BUILD_TYPE='Release'
