@@ -1,4 +1,4 @@
-When [compiler.nvim](https://github.com/Zeioth/Compiler.nvim) detects a one of the files `gradlew`, `bauild.gradle.kts`, or `build.gradle` file in the current working directory (by priority of detection), Telescope will be populated with all its `task` entries.
+When [compiler.nvim](https://github.com/Zeioth/Compiler.nvim) detects a one of the files `gradlew`, `build.gradle.kts`, or `build.gradle` file in the current working directory (by priority of detection), Telescope will be populated with all its `task` entries.
 
 ## Hello world
 Create a build.gradle file in your working directory and copy/paste this:
