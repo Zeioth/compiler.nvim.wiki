@@ -20,7 +20,7 @@ When you open the compiler you will see the option to run it
 ![screenshot_2023-11-13_23-36-37_628173599](https://github.com/Zeioth/compiler.nvim/assets/3357792/c78bc2d7-f9c2-4951-9fdb-e8e849c63bed)
 
 And this is the result
-![screenshot_2023-11-13_23-36-45_228039483](https://github.com/Zeioth/compiler.nvim/assets/3357792/a4d7fbf8-8393-467f-b8b9-df34fefee910)
+![screenshot_2023-11-13_23-41-12_672880397](https://github.com/Zeioth/compiler.nvim/assets/3357792/da42bac3-8c51-4b58-bd16-66255f8a12b6)
 
 In the same way you can run hello world, you can execute any command necessary to build your program.
 
