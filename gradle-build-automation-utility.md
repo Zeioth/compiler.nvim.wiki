@@ -1,0 +1,37 @@
+When [compiler.nvim](https://github.com/Zeioth/Compiler.nvim) detects a one of the files `gradlew`, `bauild.gradle.kts`, or `build.gradle` file in the current working directory (by priority of detection), Telescope will be populated with all its `task` entries.
+
+## Hello world
+Create a build.gradle file in your working directory and copy/paste this:
+```groovy
+// Example of a task
+task hello_world {
+    doLast {
+        println 'Hello, World!'
+    }
+}
+
+// Example of a custom task to run all tasks
+task build_all {
+    dependsOn hello_world
+}
+```
+
+When you open the compiler you will see the option to run it
+![screenshot_2023-11-13_23-36-37_628173599](https://github.com/Zeioth/compiler.nvim/assets/3357792/c78bc2d7-f9c2-4951-9fdb-e8e849c63bed)
+
+And this is the result
+![screenshot_2023-11-13_23-36-37_628173599](https://github.com/Zeioth/compiler.nvim/assets/3357792/438f70a2-0e56-468b-95a3-a0d5fb874fdb)
+
+In the same way you can run hello world, you can execute any command necessary to build your program.
+
+## More info
+(optionally) You can define the next globals
+
+| global | defaut value |
+|--|--|
+| `GRADLE_BUILD_TYPE` | "" |
+
+Example:
+> let g:GRADLE_BUILD_TYPE='release'
+
+Globals persist between Neovim sessions.
