@@ -1,34 +1,27 @@
 When [compiler.nvim](https://github.com/Zeioth/Compiler.nvim) detects a `CMakeLists.txt` file in the current working directory, Telescope will be populated with all its `add_executable` and `add_custom_target` entries.
 
 ## Hello world
-Create a CMakeLists.txt file in your working directory and copy/paste this:
-```cmake
-cmake_minimum_required(VERSION 3.5)
-
-# Example of a target
-project(HelloWorld)
-add_executable(hello_world main.cpp)
-
-# Example of custom target to run all tasks
-add_custom_target(build_all)
-add_dependencies(build_all hello_world)
-```
-
-Now let's create the file we are building on the example above: Create `main.cpp` in the same directory.
-```cpp
-#include <iostream>
-
-int main() {
-    std::cout << "Hello, World!" << std::endl;
-    return 0;
+Create a package.json file in your working directory and copy/paste this:
+```json
+{
+  "name": "hello-world-app",
+  "version": "1.0.0",
+  "scripts": {
+    "start": "node index.js"
+  }
 }
 ```
 
+Now let's create the file we are building on the example above: Create `index.js` in the same directory.
+```javascript
+console.log("Hello, World!");
+```
+
 When you open the compiler you will see the option to run it
-![screenshot_2023-11-02_00-00-12_901709390](https://github.com/Zeioth/compiler.nvim/assets/3357792/d2a33997-0c5e-4f53-b511-7f34d61e5ce3)
+![screenshot_2023-11-18_03-15-22_046195642](https://github.com/Zeioth/compiler.nvim/assets/3357792/6eb9009b-8308-41d1-b297-0e7ea1f0a496)
 
 And this is the result
-![screenshot_2023-11-02_01-40-02_298225055](https://github.com/Zeioth/compiler.nvim/assets/3357792/34b4e0ef-29be-421c-b9c1-03315f24c943)
+![screenshot_2023-11-18_03-16-00_517985199](https://github.com/Zeioth/compiler.nvim/assets/3357792/d3295c15-3660-4d66-8d10-d3f2f6fba3a4)
 
 In the same way you can run hello world, you can execute any command necessary to build your program.
 
@@ -37,11 +30,9 @@ In the same way you can run hello world, you can execute any command necessary t
 
 | global | defaut value |
 |--|--|
-| `CMAKE_CLEAN_FIRST` | false |
-| `CMAKE_BUILD_DIR` | ./build |
-| `CMAKE_BUILD_TYPE` | "" |
+| `NODE_PACKAGE_MANAGER` | yarn |
 
 Example:
-> let g:CMAKE_BUILD_TYPE='Release'
+> let g:NODE_PACKAGE_MANAGER='npm'
 
 Globals persist between Neovim sessions.
