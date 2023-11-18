@@ -35,6 +35,6 @@ In the same way you can run hello world, you can execute any command necessary t
 Example:
 > let g:NODEJS_PACKAGE_MANAGER='yarn'
 
-`Accepted values are npm and yarn`
+`Accepted values are 'npm' and 'yarn'`
 
 Globals persist between Neovim sessions.
