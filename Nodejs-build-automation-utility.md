@@ -28,13 +28,11 @@ In the same way you can run hello world, you can execute any command necessary t
 ## More info
 (optionally) You can define the next globals
 
-| global | defaut value |
-|--|--|
-| `NODEJS_PACKAGE_MANAGER` | npm |
+| global | defaut value | accepted values |
+|--|--|--|
+| `NODEJS_PACKAGE_MANAGER` | npm | `npm`, `yarn` |
 
 Example:
 > let g:NODEJS_PACKAGE_MANAGER='yarn'
-
-`Accepted values are 'npm' and 'yarn'`
 
 Globals persist between Neovim sessions.
