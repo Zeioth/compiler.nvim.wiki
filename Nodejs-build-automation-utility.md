@@ -30,9 +30,9 @@ In the same way you can run hello world, you can execute any command necessary t
 
 | global | defaut value |
 |--|--|
-| `NODE_PACKAGE_MANAGER` | yarn |
+| `NODE_PACKAGE_MANAGER` | npm |
 
 Example:
-> let g:NODE_PACKAGE_MANAGER='npm'
+> let g:NODE_PACKAGE_MANAGER='yarn'
 
 Globals persist between Neovim sessions.
