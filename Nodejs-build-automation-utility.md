@@ -18,10 +18,10 @@ console.log("Hello, World!");
 ```
 
 When you open the compiler you will see the option to run it
-![screenshot_2023-11-18_03-15-22_046195642](https://github.com/Zeioth/compiler.nvim/assets/3357792/6eb9009b-8308-41d1-b297-0e7ea1f0a496)
+![screenshot_2023-11-18_04-03-36_077009168](https://github.com/Zeioth/compiler.nvim/assets/3357792/89224303-e3af-47e5-a177-cf35d235fd42)
 
 And this is the result
-![screenshot_2023-11-18_03-16-00_517985199](https://github.com/Zeioth/compiler.nvim/assets/3357792/d3295c15-3660-4d66-8d10-d3f2f6fba3a4)
+![screenshot_2023-11-18_04-03-26_249266649](https://github.com/Zeioth/compiler.nvim/assets/3357792/58d4e46a-1f4e-4204-999e-f2c09b47cbd0)
 
 In the same way you can run hello world, you can execute any command necessary to build your program.
 
