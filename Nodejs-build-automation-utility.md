@@ -1,4 +1,4 @@
-When [compiler.nvim](https://github.com/Zeioth/Compiler.nvim) detects a `package.json` file in the current working directory, Telescope will be populated with all its `add_executable` and `add_custom_target` entries.
+When [compiler.nvim](https://github.com/Zeioth/Compiler.nvim) detects a `package.json` file in the current working directory, Telescope will be populated with all its `script` entries.
 
 ## Hello world
 Create a package.json file in your working directory and copy/paste this:
@@ -34,5 +34,6 @@ In the same way you can run hello world, you can execute any command necessary t
 
 Example:
 > let g:NODEJS_PACKAGE_MANAGER='yarn'
+> Accepted values are `npm` and `yarn`.
 
 Globals persist between Neovim sessions.
