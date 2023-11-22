@@ -7,4 +7,4 @@ In this section I describe in which situation you should use every option of the
 `Build solution` Is the option you use to tell [Compiler.nvim](https://github.com/Zeioth/compiler.nvim) the `entry_point` and `output` of one or more of your program (or many programs). You can do it by creating a `.solution.toml` file in your working directory. You can do it [this way](https://github.com/Zeioth/compiler.nvim#creating-a-solution-optional).
 
 ## Build automation utilities usage
-Instead of using a `.solution.toml` file, you might prefer to use `make`, `cmake`, `gradle` or any other build automation utility to compile and run your code. You can do it [this way](https://github.com/Zeioth/compiler.nvim#build-automation-utilities-optional).
+Instead of using a `.solution.toml` file, you can use `make`, `cmake`, `gradle` or any other build automation utility to compile and run your code. You can do it [this way](https://github.com/Zeioth/compiler.nvim#build-automation-utilities-optional).
