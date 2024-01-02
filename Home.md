@@ -8,7 +8,7 @@ Welcome to the Compiler.nvim wiki!
 
 * [When to use every option](https://github.com/Zeioth/compiler.nvim/wiki/When-to-use-every-option)
 * [Solution examples](https://github.com/Zeioth/Compiler.nvim/wiki/solution-examples)
-* [Makefile examples](https://github.com/Zeioth/Compiler.nvim/wiki/makefile-examples)
+* [Build automation utilities examples](https://github.com/Zeioth/compiler.nvim#build-automation-utilities-optional)
 
 ## Aditional info
 
