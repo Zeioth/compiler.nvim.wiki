@@ -21,6 +21,7 @@ As you probably know, [compiler.nvim](https://github.com/Zeioth/compiler.nvim) i
 | ruby | `ruby` |
 | rust | `rustc` |
 | shell | `sh` |
+| shell | `swiftc` |
 | typescript | `tsc` and `node` |
 | visual basic dotnet | `dotnet` |
 | zig | `zig build run` and `zig build`|
