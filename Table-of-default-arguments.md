@@ -21,7 +21,7 @@ The default arguments we pass to the compiler of every language are `show warnin
 | ruby | `ruby` | `""` |
 | rust | `rustc` | `-D warnings -g` |
 | shell | `sh` | `""` |
-| swift | `swiftc` | `"-warn-swift3-objc-inference -g"` |
+| swift | `swiftc` | `"-warn-swift3-objc-inference-minimal -g"` |
 | typescript | `tsc` and `node` | `"--dirOut /dist"` (tsc) |
 | visual basic dotnet | `dotnet` | Because dotnet requires you to use its own building system, there is no way to pass compiler arguments to dotnet using compiler.nvim: For border cases, use the terminal instead. |
 | zig | `zig` | Because zig requires you to use its own building system, there is no way to pass compiler arguments to zig using compiler.nvim: For border cases, use the terminal instead. |
