@@ -9,22 +9,28 @@ You can install all the dependencies with the next commands.
 ### Arch linux
 ```sh
 # You can use any AUR helper
-paru -S mingw-w64 dotnet-runtime dotnet-sdk mono jdk-openjdk rust go nasm r nuitka pyinstaller python ruby perl lua dart flutter kotlin elixir npm nodejs typescript make
+paru -S mingw-w64 dotnet-runtime dotnet-sdk mono jdk-openjdk rust go nasm r nuitka pyinstaller python ruby perl lua dart flutter kotlin elixir npm nodejs typescript swift-bin make
 ```
 
 ### Evil corporation Apple MacOS
 ```sh
-brew tap dart-lang/dart flutter/flutter homebrew/cask && brew install mingw-w64 dotnet mono openjdk rust go nasm r pyinstaller python perl lua dart kotlin elixir node typescript make && pip install nuitka && brew install --cask dotnet-sdk flutter
+brew tap dart-lang/dart flutter/flutter homebrew/cask && brew install mingw-w64 dotnet mono openjdk rust go nasm r pyinstaller python perl lua dart kotlin elixir node typescript swift make && pip install nuitka && brew install --cask dotnet-sdk flutter
 ```
 
 ### Ubuntu / Evil corporation Microsoft Windows (WSL)
 ```sh
-sudo apt update && sudo apt install mingw-w64 dotnet-sdk-7.0 mono-complete default-jdk nasm r-base rustc golang-go python ruby perl lua5.3 kotlin elixir nodejs npm make && sudo npm install -g typescript && pip install pyinstaller && pip install nuitka && sudo snap install dart flutter --classic && wget https://dot.net/v1/dotnet-install.sh -O dotnet-install.sh && chmod +x ./dotnet-install.sh && ./dotnet-install.sh && rm -f ./dotnet-install.sh
+sudo apt update && sudo apt install mingw-w64 dotnet-sdk-7.0 mono-complete default-jdk nasm r-base rustc golang-go python ruby perl lua5.3 kotlin elixir nodejs npm make && sudo npm install -g typescript && pip install pyinstaller && pip install nuitka && sudo snap install dart flutter --classic
+
+# Extra command to install dotnet
+wget https://dot.net/v1/dotnet-install.sh -O dotnet-install.sh && chmod +x ./dotnet-install.sh && ./dotnet-install.sh && rm -f ./dotnet-install.sh
+
+# Extra command to install swift
+wget https://swift.org/builds/swift-5.5-release/ubuntu2004/swift-5.5-RELEASE/swift-5.5-RELEASE-ubuntu20.04.tar.gz && tar -xzf swift-5.5-RELEASE-ubuntu20.04.tar.gz && sudo mv swift-5.5-RELEASE-ubuntu20.04 /opt/swift && export PATH=/opt/swift/usr/bin:"${PATH}" && swift --version
 ```
 
 ### Termux (Android)
 ``` sh
-pkg install -y clang binutils openjdk-17 rust golang nasm python ruby perl lua53 dart kotlin make elixir nodejs mono && npm install -g typescript && pip install nuitka pyinstaller
+pkg install -y clang binutils openjdk-17 rust golang nasm python ruby perl lua53 dart kotlin make elixir nodejs mono swift && npm install -g typescript && pip install nuitka pyinstaller
 ```
 You will have to manually install flutter, r, and dotnet as there is currently no termux package for them.
 
