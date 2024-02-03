@@ -98,7 +98,7 @@ arguments = "-L/my/project/dependencies -l:*.so"
 Please note that:
 * You are passing the dependencies directly to the compiler, so the argument you need to pass will be different depending the language. You can check the compiler your current language use [here](https://github.com/Zeioth/Compiler.nvim/wiki/table-of-compilers).
 * Dependencies will normally have the format `.so` or `.dll` and are treated in a different way than your normal program source files by the compiler.
-* Real world projects will often use a `building system` (cmake, cargo, maven...), or a dotnet project file like `.csproj` to manage dependencies. If that's the case, use it instead of [compiler.nvim](https://github.com/Zeioth/Compiler.nvim).
+* Real world projects will often use a `build automation utility` (cmake, cargo, maven...), or a dotnet project file like `.csproj` to manage dependencies. If that's the case, check how to use it [here](https://github.com/Zeioth/compiler.nvim?tab=readme-ov-file#build-automation-utilities-optional).
 
 
 ## TIP - `Build solution` without creating a `.solution.toml` file
