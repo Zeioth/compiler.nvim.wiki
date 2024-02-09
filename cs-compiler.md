@@ -10,6 +10,6 @@ If your project has a `.csproj` file, use the options `Build & run dotfile` or `
 
 In case you need to add nuget packages to your project, or other advanced operations, use the command `dotnet --help` on the terminal.
 
-![screenshot_2023-08-06_18-35-27_936653487](https://github.com/Zeioth/compiler.nvim/assets/3357792/c29eca9b-c32a-4719-ab6e-30e9ec082b67)
+![screenshot_2024-02-09_17-25-59_428300715](https://github.com/Zeioth/compiler.nvim/assets/3357792/19e4f312-d599-484a-866c-b9e7722dd5f1)
 
 Be aware by default `dotnet` do not make the executable distributeable. If you want to distribute your program to be able to run it in a different machine, you will have to run `dotnet publish` on the terminal. Then you will find the resulting `.exe` under `./bin/net8.0/publish`.
