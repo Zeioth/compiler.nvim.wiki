@@ -9,7 +9,7 @@ You can install all the dependencies with the next commands.
 ### Arch linux
 ```sh
 # You can use any AUR helper
-paru -S mingw-w64 dotnet-runtime dotnet-sdk mono jdk-openjdk rust go nasm r nuitka pyinstaller python ruby perl lua dart flutter kotlin elixir npm nodejs typescript swift-bin make
+paru -S mingw-w64 dotnet-runtime dotnet-sdk aspnet-runtime-bin mono jdk-openjdk rust go nasm r nuitka pyinstaller python ruby perl lua dart flutter kotlin elixir npm nodejs typescript swift-bin make
 ```
 
 ### Evil corporation Apple MacOS
