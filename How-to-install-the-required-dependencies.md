@@ -39,7 +39,7 @@ You will have to manually install flutter, r, and dotnet as there is currently n
 * If you are on a Linux distro but it is not listed here, you can still use [compiler.nvim](https://github.com/Zeioth/compiler.nvim), but you will have to search for the package equivalents of your distro. An easy way to do this is to ask chatgpt or similar to convert the package names to your distro.
 
 ### The list of shame
-Certain packages don't exist on certain distros (yet). So you won't be able to use their compiler unless you find a way install them manually.
+Certain distros don't ship certain packages (yet). So you won't be able to use those compilers unless you find a way install them manually.
 
 | OS     | missing packages  |
 |--------|-------------------|
