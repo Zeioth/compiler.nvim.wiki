@@ -10,6 +10,7 @@ You can install all the dependencies with the next commands.
 ```
 # You can use any AUR helper
 paru -S --needed "mingw-w64-gcc" "dotnet-runtime" "dotnet-sdk" "aspnet-runtime" "mono" "jdk-openjdk" "dart" "kotlin" "elixir" "npm" "nodejs" "typescript" "make" "go" "nasm" "r" "nuitka" "python" "ruby" "perl" "lua" "pyinstaller" "swift-language"
+```
 
 ### Evil corporation Apple MacOS
 ```sh
