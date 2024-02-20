@@ -24,7 +24,7 @@ sudo apt update; sudo apt install --install-if-missing "mingw-w64" "dotnet8" "mo
 
 ### Termux (Android)
 ``` sh
-pkg install -y clang binutils openjdk-17 rust golang nasm python ruby perl lua53 dart kotlin make elixir nodejs mono swift && npm install -g typescript && pip install nuitka
+pkg update; pkg install "tur-repo"; pkg install "mono" "openjdk-17" "dart" "kotlin" "elixir" "nodejs" "make" "rust" "golang" "nasm" "python" "ruby" "perl" "liblua52" "swift" "binutils-libs" "gcc-default" "doxygen"; pip install "Nuitka"; npm install -g "jest" "typescript"
 ```
 You will have to manually install flutter, r, and dotnet as there is currently no termux package for them.
 
