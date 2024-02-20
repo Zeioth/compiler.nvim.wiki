@@ -41,6 +41,6 @@ You will have to manually install flutter, r, and dotnet as there is currently n
 ### The list of shame
 Certain distros don't ship certain packages (yet). So you won't be able to use those compilers unless you find a way install them manually.
 
-| OS     | missing packages  |
-|--------|-------------------|
-| Ubuntu | pyinstaller |
+| OS     | missing packages   |
+|--------|--------------------|
+| Ubuntu | pyinstaller, swift |
