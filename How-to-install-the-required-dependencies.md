@@ -14,7 +14,7 @@ paru -S --needed "mingw-w64-gcc" "dotnet-runtime" "dotnet-sdk" "aspnet-runtime" 
 
 ### Evil corporation Apple MacOS
 ```sh
-sudo brew install "mingw-w64" "dotnet" "mono" "openjdk" "dart-sdk" "kotlin" "elixir" "node" "typescript" "make" "rustup-init" "rust" "go" "nasm" "r" "ruby" "perl" "lua" "swift" "pyinstaller" "doxygen"; sudo brew install --cask "dotnet-sdk" "flutter"; sudo pip install "Nuitka"
+sudo brew install "mingw-w64" "dotnet" "mono" "openjdk" "dart-sdk" "kotlin" "elixir" "node" "typescript" "make" "rustup-init" "rust" "go" "nasm" "r" "ruby" "perl" "lua" "swift" "pyinstaller" "doxygen"; sudo brew install --cask "dotnet-sdk" "flutter"; pip install "Nuitka"
 ```
 
 ### Ubuntu / Evil corporation Microsoft Windows (WSL)
