@@ -42,4 +42,4 @@ Certain distros don't ship certain packages (yet). So you won't be able to use t
 
 | OS     | missing packages  |
 |--------|-------------------|
-| Ubuntu | dart, pyinstaller |
+| Ubuntu | pyinstaller |
