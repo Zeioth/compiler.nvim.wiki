@@ -4,6 +4,7 @@ You can install all the dependencies with the next commands.
 - [macos](#evil-corporation-Apple-MacOS)
 - [ubuntu and windows](#ubuntu--evil-corporation-microsoft-windows-wsl)
 - [android](#termux-android)
+- [fedora](#fedora)
 - [checking you did it well](#checking-you-did-it-well)
 
 ### Arch linux
