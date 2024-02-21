@@ -19,7 +19,7 @@ sudo brew install "mingw-w64" "dotnet" "mono" "openjdk" "dart-sdk" "kotlin" "eli
 
 ### Ubuntu / Evil corporation Microsoft Windows (WSL)
 ```sh
-sudo apt update; sudo apt install --install-if-missing "mingw-w64" "dotnet8" "monodevelop" "java-common" "nasm" "r-base" "rustup" "rustc" "golang" "python" "ruby" "perl" "lua5.3" "kotlin" "elixir" "make" "nodejs" "npm" "node-typescript" "nuitka"; pip install "pyinstall"; sudo snap install --classic "flutter"
+sudo apt update; sudo apt install --install-if-missing "mingw-w64" "dotnet8" "monodevelop" "java-common" "nasm" "r-base" "rustup" "rustc" "golang" "python" "ruby" "perl" "lua5.3" "kotlin" "elixir" "make" "nodejs" "npm" "node-typescript" "nuitka"; pip install "pyinstaller"; sudo snap install --classic "flutter"
 ```
 
 ### Termux (Android)
