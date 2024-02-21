@@ -28,6 +28,11 @@ pkg update; pkg install "tur-repo"; pkg install "mono" "openjdk-17" "dart" "kotl
 ```
 You will have to manually install flutter, r, and dotnet as there is currently no termux package for them.
 
+### Fedora
+```sh
+sudo dnf install rustup mingw64-gcc binutils dotnet6.0 dotnet-runtime-6.0 dotnet-sdk-6.0 aspnetcore-runtime-6.0 mono-complete java-21-openjdk elixir nodejs npm typescript make golang nasm R-rlang ruby perl lua swift-lang; pip install "Nuitka" "pyinstaller"; npm install -g "typescript"
+```
+
 ### Checking you did it well
 
 ```lua
