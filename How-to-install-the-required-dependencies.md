@@ -47,7 +47,8 @@ sudo dnf install rustup mingw64-gcc binutils dotnet6.0 dotnet-runtime-6.0 dotnet
 ### The list of shame
 Certain distros don't ship certain packages (yet). So you won't be able to use those compilers unless you find a way install them manually.
 
-| OS     | missing packages   |
-|--------|--------------------|
-| Ubuntu | pyinstaller, swift |
-| Termux | flutter, r, dotnet |
+| OS     | missing packages      |
+|--------|-----------------------|
+| Ubuntu | pyinstaller, swift    |
+| Termux | flutter, r, dotnet    |
+| Fedora | dart, flutter, kotlin |
