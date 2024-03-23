@@ -40,6 +40,6 @@ In the same way you can run hello world, you can execute any command necessary t
 | `MESON_BUILD_TYPE` | debug |
 
 Example:
-> let g:MESON_BUILD_TYPE='Release'
+> let g:MESON_BUILD_TYPE='release'
 
 Globals persist between Neovim sessions.
