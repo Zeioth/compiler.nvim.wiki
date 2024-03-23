@@ -37,7 +37,7 @@ In the same way you can run hello world, you can execute any command necessary t
 |--|--|
 | `MESON_CLEAN_FIRST` | false |
 | `MESON_BUILD_ROOT` | ./build |
-| `MESON_BUILD_TYPE` | "debug" |
+| `MESON_BUILD_TYPE` | debug |
 
 Example:
 > let g:MESON_BUILD_TYPE='Release'
