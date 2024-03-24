@@ -58,7 +58,7 @@ arguments = ""
 entry_point = "/path/to/my/entry_point_file/other_script.sh --cookie box --output yummy"
 arguments = ""
 
-# We also allow:
+# Also allowed:
 # entry_point = "$current_buffer"
 ```
 
