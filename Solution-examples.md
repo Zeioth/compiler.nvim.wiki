@@ -57,6 +57,8 @@ arguments = ""
 [MyOtherCoolScript]
 entry_point = "/path/to/my/entry_point_file/other_script.sh --cookie box --output yummy"
 arguments = ""
+
+# We also allow entry_point = "$current_buffer"
 ```
 
 By doing this, it is possible to pass arguments to your scripts. Interpreted languages don't need to be compiled, so anything you pass to `entry_point` will be executed directly.
