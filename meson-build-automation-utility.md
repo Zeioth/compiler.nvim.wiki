@@ -36,7 +36,7 @@ In the same way you can run hello world, you can execute any command necessary t
 | global | defaut value |
 |--|--|
 | `MESON_CLEAN_FIRST` | false |
-| `MESON_BUILD_ROOT` | ./build |
+| `MESON_BUILD_DIR` | ./build |
 | `MESON_BUILD_TYPE` | debug |
 
 Example:
