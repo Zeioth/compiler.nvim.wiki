@@ -9,7 +9,7 @@ project('HelloWorld', 'cpp')
 hello_world = executable('hello_world', 'main.cpp')
 
 # Example of custom target to run all tasks
-build_all_target = custom_target('build_all', command: 'echo', output: 'echo', input: [hello_world])
+build_all = custom_target('build_all', command: 'echo', output: 'echo', input: [hello_world])
 ```
 
 Now let's create the file we are building on the example above: Create `main.cpp` in the same directory.
