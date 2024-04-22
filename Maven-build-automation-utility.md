@@ -1,4 +1,4 @@
-You can run your Maven project by creating a `Makefile` like this in the working directory of your project.
+You can run your `Maven` project by creating a `Makefile` like this in the working directory of your project.
 
 ```make
 maven_compile_and_run:
