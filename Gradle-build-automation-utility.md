@@ -16,6 +16,21 @@ task build_all {
 }
 ```
 
+or this, if you preffer using a build.gradle.kts file
+```kotlin
+// Example of a task
+tasks.register("hello_world") {
+    doLast {
+        println("Hello, World!")
+    }
+}
+
+// Example of a custom task to run all tasks
+tasks.register("build_all") {
+    dependsOn("hello_world")
+}
+```
+
 When you open the compiler you will see the option to run it
 ![screenshot_2023-11-13_23-36-37_628173599](https://github.com/Zeioth/compiler.nvim/assets/3357792/c78bc2d7-f9c2-4951-9fdb-e8e849c63bed)
 
