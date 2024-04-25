@@ -1,7 +1,7 @@
 When [compiler.nvim](https://github.com/Zeioth/Compiler.nvim) detects one of the files `gradlew`, `build.gradle.kts`, or `build.gradle` file in the current working directory (by priority of detection), Telescope will be populated with all its `task` entries.
 
 ## Hello world
-Create a build.gradle file in your working directory and copy/paste this:
+Create a groovy `build.gradle` file in your working directory and copy/paste this:
 ```groovy
 // Example of a task
 task hello_world {
@@ -16,7 +16,7 @@ task build_all {
 }
 ```
 
-Or this instead, if you are using a kotlin build.gradle.kts file:
+Or this instead, if you are using a kotlin `build.gradle.kts` file:
 ```kotlin
 // Example of a task
 tasks.register("hello_world") {
