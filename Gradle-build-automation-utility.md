@@ -37,4 +37,4 @@ Example:
 Globals persist between Neovim sessions.
 
 ## FAQ
-* **I can't see the tasks added by gradle plugins:** We only parse tasks defined in your gradle file as specified above.
+* **I can't see the tasks added by gradle plugins:** We only parse the tasks YOU defined in your gradle file as specified above. We don't parse plugins.
