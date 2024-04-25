@@ -16,7 +16,7 @@ task build_all {
 }
 ```
 
-or this, if you preffer using a build.gradle.kts file
+Or this instead, if you are using a kotlin build.gradle.kts file:
 ```kotlin
 // Example of a task
 tasks.register("hello_world") {
