@@ -8,6 +8,7 @@ As you probably know, [compiler.nvim](https://github.com/Zeioth/compiler.nvim) i
 | c# | `csc` or `dotnet` |
 | dart | `dart` or `flutter` |
 | elixir | `mix run` |
+| fortran | `fpm run` |
 | f# | `dotnet` |
 | go | `go build` |
 | java | `javac` |
