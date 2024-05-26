@@ -52,3 +52,7 @@ Certain distros don't ship certain packages (yet). So you won't be able to use t
 | Ubuntu | pyinstaller, swift    |
 | Termux | flutter, r, dotnet    |
 | Fedora | dart, flutter, kotlin |
+
+Also for the next legacy languages, you will have to install the dependencies manually.
+
+* [Fortran](https://github.com/Zeioth/compiler.nvim/wiki/fortran-compiler)
