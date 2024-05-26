@@ -47,12 +47,9 @@ sudo dnf install "rustup" "mingw64-gcc" "binutils" "dotnet6.0" "dotnet-runtime-6
 ### The list of shame
 Certain distros don't ship certain packages (yet). So you won't be able to use those compilers unless you find a way install them manually.
 
-| OS     | missing packages      |
-|--------|-----------------------|
-| Ubuntu | pyinstaller, swift    |
-| Termux | flutter, r, dotnet    |
-| Fedora | dart, flutter, kotlin |
-
-Also for the next legacy languages, you will have to install the dependencies manually.
-
-* [Fortran](https://github.com/Zeioth/compiler.nvim/wiki/fortran-compiler)
+| OS     | missing packages           |
+|--------|----------------------------|
+| MacOS  | fpm                        |
+| Ubuntu | pyinstaller, swift, fpm    |
+| Termux | flutter, r, dotnet, fpm    |
+| Fedora | dart, flutter, kotlin, fpm |
