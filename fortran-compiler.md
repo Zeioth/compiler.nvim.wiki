@@ -5,4 +5,4 @@ Because `fortran` is a very niche programming language, we don't enforce users t
 paru -S gcc-fortran fortran-fpm-bin
 ```
 
-This is a example. Use the equivalent packages of your distro.
+This is an example. Use the equivalent packages of your distro.
