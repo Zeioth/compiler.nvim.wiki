@@ -7,23 +7,22 @@ paru -S gcc-fortran fortran-fpm-bin
 
 ## Evil corporation Apple MacOS
 ```sh
-brew install --cask simply-fortran && \
-brew tap fortran-lang/fortran && \
-brew install fpm 
+brew install gcc && \
+brew tap fortran-lang/fortran && brew install fpm
 ```
 
 ## Ubuntu / Evil corporation Microsoft Windows (WSL)
 ```sh
 # fpm is not available yet, you will have to download it manually.
-apt install flang
+apt install gcc-defaults
 ```
 ## Termux (Android)
 ```sh
 # fpm is not available yet, you will have to download it manually.
-apt install flang
+apt install gcc
 ```
 ## Fedora
 ```sh
 # fpm is not available yet, you will have to download it manually.
-apt install flang
+apt install gcc-gfortran
 ```
