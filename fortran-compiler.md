@@ -19,7 +19,7 @@ apt install gcc-defaults
 ## Termux (Android)
 ```sh
 # fpm is not available yet, you will have to download it manually.
-apt install gcc
+apt install gcc-default
 ```
 ## Fedora
 ```sh
