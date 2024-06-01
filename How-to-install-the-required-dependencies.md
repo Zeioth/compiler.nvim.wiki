@@ -10,7 +10,7 @@ You can install all the dependencies with the next commands.
 ### Arch linux
 ```sh
 # You can use any AUR helper
-paru -S --needed "gcc" "binutils" "gcc-fortran" "dotnet-runtime" "dotnet-sdk" "aspnet-runtime" "mono" "jdk-openjdk" "dart" "kotlin" "elixir" "npm" "nodejs" "typescript" "make" "go" "nasm" "r" "nuitka" "python" "ruby" "perl" "lua" "pyinstaller" "swift-language"
+paru -S --needed "gcc" "binutils" "dotnet-runtime" "dotnet-sdk" "aspnet-runtime" "mono" "jdk-openjdk" "dart" "kotlin" "elixir" "npm" "nodejs" "typescript" "make" "go" "nasm" "r" "nuitka" "python" "ruby" "perl" "lua" "pyinstaller" "swift-language" "flutter-bin" "gcc-fortran" "fortran-fpm-bin"
 ```
 
 ### Evil corporation Apple MacOS
@@ -31,7 +31,7 @@ You will have to manually install flutter, r, and dotnet as there is currently n
 
 ### Fedora
 ```sh
-sudo dnf install "rustup" "gcc" "binutils" "gcc-gfortran" "dotnet6.0" "dotnet-runtime-6.0" "dotnet-sdk-6.0" "aspnetcore-runtime-6.0" "mono-complete" "java-21-openjdk" "elixir" "nodejs" "npm" "typescript" "make" "golang" "nasm" "R-rlang" "ruby" "perl" "lua" "swift-lang"; pip install "Nuitka" "pyinstaller"; npm install -g "typescript"
+sudo dnf install "rustup" "gcc" "binutils" "dotnet6.0" "dotnet-runtime-6.0" "dotnet-sdk-6.0" "aspnetcore-runtime-6.0" "mono-complete" "java-21-openjdk" "elixir" "nodejs" "npm" "typescript" "make" "golang" "nasm" "R-rlang" "ruby" "perl" "lua" "swift-lang" "gcc-gfortran"; pip install "Nuitka" "pyinstaller"; npm install -g "typescript"
 ```
 
 ### Checking you did it well
