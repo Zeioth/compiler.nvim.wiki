@@ -76,7 +76,7 @@ output = "/path/where/the/program/will/be/written/hello_world"
 arguments = "-Wall"
 
 [SOLUTION]
-executable = "/program/to/execute/after/the/solution/has/compiled/my_program --MyCoolArgument=\"/$home\""
+executable = "/program/to/execute/after/the/solution/has/compiled/my_program --MyCoolArgument=\"/$HOME\""
 ```
 
 If you are on an interpreted language, you would do the same, but arguments are for the interpreter, and program arguments are passed directly to the entry point
