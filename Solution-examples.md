@@ -88,7 +88,7 @@ arguments = "bash"
 ```
 As you can see, by passing `"bash"` we are deciding what interpreter is gonna run the script. If you don't specify it, it will use your default interpreter. For other interpreted languages like `lua`, `perl`, `ruby`... arguments will be passed directly to their default interpreter.
 
-Finally, note that in case you need to surround an argument in `""`, you must do it with `\"\"` as in the next example
+In case you need to surround an argument in `""`, you must do it with `\"\"` as in the next example
 ```toml
 [MyScript]
 entry_point = "/path/to/my/entry_point_file/main.c"
