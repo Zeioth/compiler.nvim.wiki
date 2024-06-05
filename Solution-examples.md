@@ -76,7 +76,7 @@ output = "/path/where/the/program/will/be/written/hello_world"
 arguments = "-Wall"
 
 [SOLUTION]
-executable = "/program/to/execute/after/the/solution/has/compiled/my_program --MyCoolArgument=42"
+executable = "/program/to/execute/after/the/solution/has/compiled/my_program --MyCoolArgument=\"./some/path\""
 ```
 
 If you are on an interpreted language, you would do the same, but arguments are for the interpreter, and program arguments are passed directly to the entry point
@@ -87,14 +87,6 @@ entry_point = "/path/to/my/entry_point_file/my_script.sh --some-argument=cool"
 arguments = "bash"
 ```
 As you can see, by passing `"bash"` we are deciding what interpreter is gonna run the script. If you don't specify it, it will use your default interpreter. For other interpreted languages like `lua`, `perl`, `ruby`... arguments will be passed directly to their default interpreter.
-
-In case you need to surround an argument in `""`, you must do it with `\"\"` as in the next example
-```toml
-[MyScript]
-entry_point = "/path/to/my/entry_point_file/main.c"
-output = "/path/where/the/program/will/be/written/hello_world"
-arguments = "exampleArg=\"$home/mydir\""
-```
 
 ## EXAMPLE 4 - Passing dependencies
 In this example we are passing all C dependencies in the ./dependencies directory
