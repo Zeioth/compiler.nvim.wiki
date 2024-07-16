@@ -10,6 +10,7 @@ The default arguments we pass to the compiler of every language are `show warnin
 | elixir | `mix` | `""` |
 | fortran | `fpm` | `""` |
 | f# | `dotnet` | Because dotnet requires you to use its own building system, there is no way to pass compiler arguments to dotnet using compiler.nvim: For border cases, use the terminal instead.  |
+| gleam | `gleam build` | Because gleam requires you to use its own building system, there is no way to pass compiler arguments to gleam using compiler.nvim: For border cases, use the terminal instead.  |
 | go | `go build` | `-a -gcflags='-N -l'` |
 | java | `javac` | `-Xlint:all` |
 | javascript | `node` | `""` |
