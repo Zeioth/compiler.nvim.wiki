@@ -10,6 +10,7 @@ As you probably know, [compiler.nvim](https://github.com/Zeioth/compiler.nvim) i
 | elixir | `mix run` |
 | fortran | `fpm run` |
 | f# | `dotnet` |
+| gleam | `gleam build` |
 | go | `go build` |
 | java | `javac` |
 | javascript | `node` |
