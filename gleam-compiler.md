@@ -1,4 +1,4 @@
-It order to use [Compiler.nvim](https://github.com/Zeioth/compiler.nvim) with gleam, you must initialize your project directory with `gleam new <project-name>`.
+It order to use [Compiler.nvim](https://github.com/Zeioth/compiler.nvim) with gleam, you must initialize your project directory with `gleam new`.
 
 ![screenshot_2023-08-30_18-10-36_366772974](https://github.com/Zeioth/compiler.nvim/assets/3357792/f1c54dcb-97a5-4fb4-98cc-56871897438b)
 
